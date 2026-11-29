@@ -1498,6 +1498,15 @@
 - Human-in-the-loop approvals
 - Budgeting and observability
 
+### <a name="agent-barn"></a>[Agent Barn](https://github.com/aai-labs/agent-barn)
+**Self-hosted AI agent control plane**
+
+⭐ 114 · 🍴 7 · 🛠️ Python · 🏷️ Agent Platform · 📅 209d · [📈 Star History](https://star-history.com/#aai-labs/agent-barn&Date)
+
+- Multi-channel agent front ends (Slack, Teams, Telegram, Discord, email)
+- Full audit record of conversations, tool calls, logs, and costs
+- Runs Hermes and OpenClaw runtimes on your own Kubernetes via Helm
+
 ### <a name="agentgpt"></a>[AgentGPT](https://github.com/reworkd/AgentGPT)
 **🤖 Assemble, configure, and deploy autonomous AI Agents in your browser.**
 
@@ -1527,4 +1536,3 @@
 - Open-source framework
 - Autonomous AI agent infrastructure
 - Lifecycle management (build, manage, and run)
-
