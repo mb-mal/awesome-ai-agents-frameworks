@@ -147,5 +147,6 @@
   "voidmatcha/e2e-skills": "Skills",
   "akaihola/playwright-py-skill": "Skills",
   "manykarim/robotframework-agentskills": "Skills",
-  "mavka-ai/unit-tests-skills": "Skills"
+  "mavka-ai/unit-tests-skills": "Skills",
+  "addyosmani/agent-skills": "Skills"
 }
