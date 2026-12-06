@@ -152,5 +152,6 @@
   "obra/superpowers": "Skills",
   "google/skills": "Skills",
   "microsoft/skills": "Skills",
-  "aws/agent-toolkit-for-aws": "Skills"
+  "aws/agent-toolkit-for-aws": "Skills",
+  "cloudflare/skills": "Skills"
 }
