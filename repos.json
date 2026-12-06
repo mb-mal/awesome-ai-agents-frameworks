@@ -148,6 +148,7 @@
     "akaihola/playwright-py-skill",
     "manykarim/robotframework-agentskills",
     "mavka-ai/unit-tests-skills",
-    "addyosmani/agent-skills"
+    "addyosmani/agent-skills",
+    "obra/superpowers"
   ]
 }
