@@ -153,6 +153,7 @@
     "google/skills",
     "microsoft/skills",
     "aws/agent-toolkit-for-aws",
-    "cloudflare/skills"
+    "cloudflare/skills",
+    "NVIDIA/SkillSpector"
   ]
 }

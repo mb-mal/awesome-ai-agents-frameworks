@@ -153,5 +153,6 @@
   "google/skills": "Skills",
   "microsoft/skills": "Skills",
   "aws/agent-toolkit-for-aws": "Skills",
-  "cloudflare/skills": "Skills"
+  "cloudflare/skills": "Skills",
+  "NVIDIA/SkillSpector": "Cybersecurity"
 }
