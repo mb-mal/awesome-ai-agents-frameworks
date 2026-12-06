@@ -137,5 +137,15 @@
   "data-privacy-stack/presidio": "Cybersecurity",
   "GenAI-Security-Project/agent-control-standard": "Cybersecurity",
   "basicmachines-co/basic-memory": "Agent Memory",
-  "getzep/graphiti": "Agent Memory"
+  "getzep/graphiti": "Agent Memory",
+  "testdino-hq/playwright-skill": "Skills",
+  "KahlilR23/cypress-agent-skill": "Skills",
+  "petrkindlmann/qa-skills": "Skills",
+  "fugazi/test-automation-skills-agents": "Skills",
+  "tahseen137/qa-patrol": "Skills",
+  "mauricio2093/playwright-audit-skill": "Skills",
+  "voidmatcha/e2e-skills": "Skills",
+  "akaihola/playwright-py-skill": "Skills",
+  "manykarim/robotframework-agentskills": "Skills",
+  "mavka-ai/unit-tests-skills": "Skills"
 }

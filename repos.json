@@ -137,6 +137,16 @@
     "data-privacy-stack/presidio",
     "basicmachines-co/basic-memory",
     "getzep/graphiti",
-    "GenAI-Security-Project/agent-control-standard"
+    "GenAI-Security-Project/agent-control-standard",
+    "testdino-hq/playwright-skill",
+    "KahlilR23/cypress-agent-skill",
+    "petrkindlmann/qa-skills",
+    "fugazi/test-automation-skills-agents",
+    "tahseen137/qa-patrol",
+    "mauricio2093/playwright-audit-skill",
+    "voidmatcha/e2e-skills",
+    "akaihola/playwright-py-skill",
+    "manykarim/robotframework-agentskills",
+    "mavka-ai/unit-tests-skills"
   ]
 }
