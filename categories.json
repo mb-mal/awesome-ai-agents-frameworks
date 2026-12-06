@@ -151,5 +151,6 @@
   "addyosmani/agent-skills": "Skills",
   "obra/superpowers": "Skills",
   "google/skills": "Skills",
-  "microsoft/skills": "Skills"
+  "microsoft/skills": "Skills",
+  "aws/agent-toolkit-for-aws": "Skills"
 }
