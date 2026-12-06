@@ -150,6 +150,7 @@
     "mavka-ai/unit-tests-skills",
     "addyosmani/agent-skills",
     "obra/superpowers",
-    "google/skills"
+    "google/skills",
+    "microsoft/skills"
   ]
 }
