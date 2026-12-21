@@ -2,166 +2,166 @@
 
 [EN](README.md) | [RU](README_RU.md) | **ZH**
 
-*Last updated: 2026-12-20 06:02:13*
+*Last updated: 2026-12-21 06:00:40*
 
 | 排名 | 框架 | 星标 | 类别 | 许可证 | 语言 | 问题 | 更新 | 变化 |
 | :--- | :--- | ---: | :--- | :---: | :---: | :---: | :---: | :---: |
-| 1 | [**`openclaw`**](#openclaw) | 396,473 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 10688 / 0 / 10688 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B45-2eb872?style=flat-square) |
-| 2 | [**`hermes-agent`**](#hermes-agent) | 274,649 | Agent Framework |  | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 57749 / 0 / 57749 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B308-2eb872?style=flat-square) |
-| 3 | [**`opencode`**](#opencode) | 234,582 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 4514 / 0 / 4514 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B280-2eb872?style=flat-square) |
-| 4 | [**`n8n`**](#n8n) | 214,712 | Workflow Automation |  | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 1150 / 0 / 1150 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B91-2eb872?style=flat-square) |
-| 5 | [**`ollama`**](#ollama) | 190,793 | LLM Runtime | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 5258 / 0 / 5258 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B127-2eb872?style=flat-square) |
-| 6 | [**`AutoGPT`**](#autogpt) | 188,628 | Agent Platform |  | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 878 / 0 / 878 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B18-2eb872?style=flat-square) |
-| 7 | [**`dify`**](#dify) | 163,364 | Workflow Automation |  | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1662 / 0 / 1662 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B53-2eb872?style=flat-square) |
-| 8 | [**`open-webui`**](#open-webui) | 161,551 | Chat Interface |  | ![](https://img.shields.io/badge/-Svelte-3178c6?style=flat-square) | 175 / 0 / 175 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B85-2eb872?style=flat-square) |
-| 9 | [**`claude-code`**](#claude-code) | 159,797 | Coding |  | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 12661 / 0 / 12661 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B140-2eb872?style=flat-square) |
-| 10 | [**`langchain`**](#langchain) | 150,972 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 854 / 0 / 854 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B38-2eb872?style=flat-square) |
-| 11 | [**`llama.cpp`**](#llama.cpp) | 139,916 | LLM Runtime | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-C++-3178c6?style=flat-square) | 3254 / 0 / 3254 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B121-2eb872?style=flat-square) |
-| 12 | [**`pi`**](#pi) | 127,810 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 330 / 0 / 330 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B105-2eb872?style=flat-square) |
-| 13 | [**`agent-skills`**](#agent-skills) | 125,827 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-JavaScript-3178c6?style=flat-square) | 115 / 0 / 115 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B161-2eb872?style=flat-square) |
-| 14 | [**`paperclip`**](#paperclip) | 123,163 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 6937 / 0 / 6937 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B190-2eb872?style=flat-square) |
-| 15 | [**`vllm`**](#vllm) | 99,165 | LLM Runtime | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 13244 / 0 / 13244 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B42-2eb872?style=flat-square) |
-| 16 | [**`worldmonitor`**](#worldmonitor) | 95,778 | Intelligence Monitoring | ![](https://img.shields.io/badge/-AGPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 378 / 0 / 378 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B148-2eb872?style=flat-square) |
-| 17 | [**`ragflow`**](#ragflow) | 95,709 | RAG | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 1264 / 0 / 1264 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B21-2eb872?style=flat-square) |
-| 18 | [**`deer-flow`**](#deer-flow) | 86,638 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1127 / 0 / 1127 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B27-2eb872?style=flat-square) |
-| 19 | [**`strix`**](#strix) | 81,235 | Cybersecurity | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 770 / 0 / 770 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B176-2eb872?style=flat-square) |
-| 20 | [**`DeepTutor`**](#deeptutor) | 68,313 | Education | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 508 / 0 / 508 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B127-2eb872?style=flat-square) |
-| 21 | [**`crewAI`**](#crewai) | 62,067 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1480 / 0 / 1480 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B37-2eb872?style=flat-square) |
-| 22 | [**`multica`**](#multica) | 61,001 | Multi-Agent |  | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 2497 / 0 / 2497 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B61-2eb872?style=flat-square) |
-| 23 | [**`airi`**](#airi) | 52,483 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 330 / 0 / 330 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B41-2eb872?style=flat-square) |
-| 24 | [**`nanobot`**](#nanobot) | 50,878 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 637 / 0 / 637 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B18-2eb872?style=flat-square) |
-| 25 | [**`AstrBot`**](#astrbot) | 48,605 | Agent Framework | ![](https://img.shields.io/badge/-AGPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1371 / 0 / 1371 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B32-2eb872?style=flat-square) |
-| 26 | [**`LibreChat`**](#librechat) | 48,394 | Chat Interface | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 1040 / 0 / 1040 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B25-2eb872?style=flat-square) |
-| 27 | [**`langgraph`**](#langgraph) | 46,534 | Agent Orchestration | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 551 / 0 / 551 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B35-2eb872?style=flat-square) |
-| 28 | [**`agno`**](#agno) | 43,555 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 2151 / 0 / 2151 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B6-2eb872?style=flat-square) |
-| 29 | [**`oh-my-pi`**](#oh-my-pi) | 41,499 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 2038 / 0 / 2038 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B70-2eb872?style=flat-square) |
-| 30 | [**`CopilotKit`**](#copilotkit) | 39,344 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 459 / 0 / 459 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B17-2eb872?style=flat-square) |
-| 31 | [**`onyx`**](#onyx) | 33,865 | Chat Interface |  | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 689 / 0 / 689 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B6-2eb872?style=flat-square) |
-| 32 | [**`graphiti`**](#graphiti) | 33,689 | Agent Memory | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 602 / 0 / 602 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B17-2eb872?style=flat-square) |
-| 33 | [**`deepagents`**](#deepagents) | 32,113 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 258 / 0 / 258 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B15-2eb872?style=flat-square) |
-| 34 | [**`gpt-researcher`**](#gpt-researcher) | 31,252 | Research | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 78 / 0 / 78 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B15-2eb872?style=flat-square) |
-| 35 | [**`smolagents`**](#smolagents) | 30,905 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 739 / 0 / 739 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B11-2eb872?style=flat-square) |
-| 36 | [**`crush`**](#crush) | 29,787 | Coding |  | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 622 / 0 / 622 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B24-2eb872?style=flat-square) |
-| 37 | [**`mlflow`**](#mlflow) | 29,300 | MLOps | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1317 / 0 / 1317 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B6-2eb872?style=flat-square) |
-| 38 | [**`kilocode`**](#kilocode) | 28,349 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 1186 / 0 / 1186 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B6-2eb872?style=flat-square) |
-| 39 | [**`openwork`**](#openwork) | 24,828 | Coding |  | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 478 / 0 / 478 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B7-2eb872?style=flat-square) |
-| 40 | [**`opik`**](#opik) | 23,674 | Observability | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Java-3178c6?style=flat-square) | 216 / 0 / 216 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B14-2eb872?style=flat-square) |
-| 41 | [**`prime-agent`**](#prime-agent) | 23,220 | Coding |  | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 120 / 0 / 120 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B47-2eb872?style=flat-square) |
-| 42 | [**`ag-ui`**](#ag-ui) | 23,139 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 744 / 0 / 744 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B58-2eb872?style=flat-square) |
-| 43 | [**`OpenJarvis`**](#openjarvis) | 22,873 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 147 / 0 / 147 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B196-2eb872?style=flat-square) |
-| 44 | [**`pydantic-ai`**](#pydantic-ai) | 21,806 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 2901 / 0 / 2901 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B19-2eb872?style=flat-square) |
-| 45 | [**`agent-zero`**](#agent-zero) | 20,191 | Agent Framework |  | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 45 / 0 / 45 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B9-2eb872?style=flat-square) |
-| 46 | [**`eliza`**](#eliza) | 19,997 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 6563 / 0 / 6563 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B5-2eb872?style=flat-square) |
-| 47 | [**`OpenSandbox`**](#opensandbox) | 18,532 | Sandbox | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 361 / 0 / 361 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B7-2eb872?style=flat-square) |
-| 48 | [**`qm`**](#qm) | 16,685 | Agent Platform | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 1455 / 0 / 1455 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B8-2eb872?style=flat-square) |
-| 49 | [**`eigent`**](#eigent) | 16,039 | Agent Platform | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 263 / 0 / 263 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B7-2eb872?style=flat-square) |
-| 50 | [**`agent-orchestrator`**](#agent-orchestrator) | 16,024 | Multi-Agent | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 2359 / 0 / 2359 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B23-2eb872?style=flat-square) |
-| 51 | [**`E2B`**](#e2b) | 15,301 | Sandbox | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 145 / 0 / 145 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B9-2eb872?style=flat-square) |
-| 52 | [**`BrowserOS`**](#browseros) | 14,747 | Browser Agent | ![](https://img.shields.io/badge/-AGPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 187 / 0 / 187 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B11-2eb872?style=flat-square) |
-| 53 | [**`MiMo-Code`**](#mimo-code) | 13,813 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 1220 / 0 / 1220 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 54 | [**`presidio`**](#presidio) | 12,407 | Cybersecurity | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 414 / 0 / 414 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B10-2eb872?style=flat-square) |
-| 55 | [**`PraisonAI`**](#praisonai) | 10,560 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 265 / 0 / 265 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B8-2eb872?style=flat-square) |
-| 56 | [**`local-deep-research`**](#local-deep-research) | 9,836 | Research | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 2552 / 0 / 2552 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B7-2eb872?style=flat-square) |
-| 57 | [**`bb`**](#bb) | 6,910 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 1393 / 0 / 1393 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B39-2eb872?style=flat-square) |
-| 58 | [**`openscience`**](#openscience) | 4,495 | Research | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 13 / 0 / 13 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
-| 59 | [**`OpenIntelligentUI`**](#openintelligentui) | 4,463 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 105 / 0 / 105 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B36-2eb872?style=flat-square) |
-| 60 | [**`fx`**](#fx) | 4,390 | Coding | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Zig-3178c6?style=flat-square) | 487 / 0 / 487 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B8-2eb872?style=flat-square) |
-| 61 | [**`SoL-Pi`**](#sol-pi) | 3,756 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 97 / 0 / 97 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B5-2eb872?style=flat-square) |
-| 62 | [**`goclaw`**](#goclaw) | 3,741 | Agent Framework |  | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 284 / 0 / 284 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
-| 63 | [**`moltis`**](#moltis) | 3,025 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 116 / 0 / 116 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B6-2eb872?style=flat-square) |
-| 64 | [**`PolyStrata`**](#polystrata) | 2,941 | LLM Runtime | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-C++-3178c6?style=flat-square) | 101 / 0 / 101 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B47-2eb872?style=flat-square) |
-| 65 | [**`TokenWise`**](#tokenwise) | 2,308 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 16 / 0 / 16 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B2-2eb872?style=flat-square) |
-| 66 | [**`cccc`**](#cccc) | 1,385 | Multi-Agent | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 26 / 0 / 26 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
-| 67 | [**`langsmith-cli`**](#langsmith-cli) | 82 | Observability | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 58 / 0 / 58 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 68 | [**`taskade`**](#taskade) | 74 | Workspace |  | ![](https://img.shields.io/badge/-N/A-3178c6?style=flat-square) | 2 / 0 / 2 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 69 | [**`e2e-skills`**](#e2e-skills) | 31 | Skills | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 2 / 0 / 2 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 70 | [**`superpowers`**](#superpowers) | 340,972 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Shell-3178c6?style=flat-square) | 242 / 0 / 242 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B443-2eb872?style=flat-square) |
-| 71 | [**`deepseek-harness`**](#deepseek-harness) | 297,686 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B368-2eb872?style=flat-square) |
-| 72 | [**`CLI-Anything`**](#cli-anything) | 74,818 | Tool Integration | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 443 / 0 / 443 | ![](https://img.shields.io/badge/-29d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B167-2eb872?style=flat-square) |
-| 73 | [**`openinterpreter`**](#openinterpreter) | 69,101 | Computer Control | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 39 / 0 / 39 | ![](https://img.shields.io/badge/-5d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B8-2eb872?style=flat-square) |
-| 74 | [**`llama_index`**](#llama_index) | 53,308 | RAG | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1799 / 0 / 1799 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B11-2eb872?style=flat-square) |
-| 75 | [**`openhuman`**](#openhuman) | 43,247 | Agent Framework | ![](https://img.shields.io/badge/-GPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 325 / 0 / 325 | ![](https://img.shields.io/badge/-4d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B22-2eb872?style=flat-square) |
-| 76 | [**`QwenPaw`**](#qwenpaw) | 38,553 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1328 / 0 / 1328 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B22-2eb872?style=flat-square) |
-| 77 | [**`pentagi`**](#pentagi) | 36,577 | Cybersecurity | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 96 / 0 / 96 | ![](https://img.shields.io/badge/-12d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B48-2eb872?style=flat-square) |
-| 78 | [**`picoclaw`**](#picoclaw) | 30,220 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 35 / 0 / 35 | ![](https://img.shields.io/badge/-23d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
-| 79 | [**`SkillSpector`**](#skillspector) | 30,079 | Cybersecurity | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 349 / 0 / 349 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B58-2eb872?style=flat-square) |
-| 80 | [**`haystack`**](#haystack) | 27,282 | RAG | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 174 / 0 / 174 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B13-2eb872?style=flat-square) |
-| 81 | [**`skills`**](#skills) | 26,295 | Skills | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 53 / 0 / 53 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B40-2eb872?style=flat-square) |
-| 82 | [**`adk-python`**](#adk-python) | 22,738 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 658 / 0 / 658 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B19-2eb872?style=flat-square) |
-| 83 | [**`DB-GPT`**](#db-gpt) | 20,428 | Data | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 593 / 0 / 593 | ![](https://img.shields.io/badge/-3d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B5-2eb872?style=flat-square) |
-| 84 | [**`owl`**](#owl) | 20,204 | Multi-Agent |  | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 124 / 0 / 124 | ![](https://img.shields.io/badge/-5d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
-| 85 | [**`camel`**](#camel) | 18,145 | Multi-Agent | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 739 / 0 / 739 | ![](https://img.shields.io/badge/-3d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B5-2eb872?style=flat-square) |
-| 86 | [**`FreeToken`**](#freetoken) | 18,098 | LLM Runtime | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 519 / 0 / 519 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B32-2eb872?style=flat-square) |
-| 87 | [**`DeepCode`**](#deepcode) | 16,939 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 104 / 0 / 104 | ![](https://img.shields.io/badge/-3d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B3-2eb872?style=flat-square) |
-| 88 | [**`semantica`**](#semantica) | 15,132 | Agent Memory | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 163 / 0 / 163 | ![](https://img.shields.io/badge/-5d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B10-2eb872?style=flat-square) |
-| 89 | [**`mini-swe-agent`**](#mini-swe-agent) | 10,700 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 195 / 0 / 195 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B11-2eb872?style=flat-square) |
-| 90 | [**`OpenResearch`**](#openresearch) | 8,877 | Research | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 72 / 0 / 72 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B8-2eb872?style=flat-square) |
-| 91 | [**`agents-cli`**](#agents-cli) | 6,615 | Cloud Tooling | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 15 / 0 / 15 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B6-2eb872?style=flat-square) |
-| 92 | [**`oasis`**](#oasis) | 5,544 | Swarm | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 61 / 0 / 61 | ![](https://img.shields.io/badge/-5d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B2-2eb872?style=flat-square) |
-| 93 | [**`transformerlab-app`**](#transformerlab-app) | 5,196 | Machine Learning | ![](https://img.shields.io/badge/-AGPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-6d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 94 | [**`basic-memory`**](#basic-memory) | 5,034 | Agent Memory | ![](https://img.shields.io/badge/-AGPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 9 / 0 / 9 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B20-2eb872?style=flat-square) |
-| 95 | [**`OpenAgentsControl`**](#openagentscontrol) | 5,001 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 69 / 0 / 69 | ![](https://img.shields.io/badge/-25d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/--1-95a5a6?style=flat-square) |
-| 96 | [**`agency-swarm`**](#agency-swarm) | 4,660 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 7 / 0 / 7 | ![](https://img.shields.io/badge/-4d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
-| 97 | [**`skills`**](#skills) | 4,544 | Skills | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 24 / 0 / 24 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B18-2eb872?style=flat-square) |
-| 98 | [**`ms-agent`**](#ms-agent) | 4,448 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 106 / 0 / 106 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 99 | [**`anthropic-sdk-python`**](#anthropic-sdk-python) | 4,188 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 277 / 0 / 277 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
-| 100 | [**`langroid`**](#langroid) | 4,158 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 54 / 0 / 54 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 101 | [**`agent-toolkit-for-aws`**](#agent-toolkit-for-aws) | 3,847 | Skills | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 125 / 0 / 125 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B2-2eb872?style=flat-square) |
-| 102 | [**`skills`**](#skills) | 3,740 | Skills | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Shell-3178c6?style=flat-square) | 62 / 0 / 62 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
-| 103 | [**`atomic-agent`**](#atomic-agent) | 3,649 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 37 / 0 / 37 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B4-2eb872?style=flat-square) |
-| 104 | [**`beeai-framework`**](#beeai-framework) | 3,468 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 13 / 0 / 13 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
-| 105 | [**`skills`**](#skills) | 3,355 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 96 / 0 / 96 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
-| 106 | [**`MTPLX`**](#mtplx) | 3,045 | LLM Runtime | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 60 / 0 / 60 | ![](https://img.shields.io/badge/-5d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B2-2eb872?style=flat-square) |
-| 107 | [**`waku-agent`**](#waku-agent) | 2,495 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 50 / 0 / 50 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B8-2eb872?style=flat-square) |
-| 108 | [**`ADR`**](#adr) | 2,189 | Cybersecurity | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 51 / 0 / 51 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
-| 109 | [**`Adala`**](#adala) | 1,651 | Data Labeling | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 43 / 0 / 43 | ![](https://img.shields.io/badge/-12d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 110 | [**`Agents`**](#agents) | 1,129 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 112 / 0 / 112 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 111 | [**`agent-second-brain`**](#agent-second-brain) | 532 | Knowledge Management | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 8 / 0 / 8 | ![](https://img.shields.io/badge/-7d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B3-2eb872?style=flat-square) |
-| 112 | [**`playwright-skill`**](#playwright-skill) | 438 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-JavaScript-3178c6?style=flat-square) | 1 / 0 / 1 | ![](https://img.shields.io/badge/-5d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 113 | [**`llm-wiki-v2`**](#llm-wiki-v2) | 361 | RAG | ![](https://img.shields.io/badge/-AGPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 2 / 0 / 2 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 114 | [**`agent-control-standard`**](#agent-control-standard) | 311 | Cybersecurity | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 309 / 0 / 309 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 115 | [**`test-automation-skills-agents`**](#test-automation-skills-agents) | 280 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Java-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-7d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
-| 116 | [**`gollem`**](#gollem) | 203 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 5 / 0 / 5 | ![](https://img.shields.io/badge/-3d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 117 | [**`topsha`**](#topsha) | 149 | Computer Control | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 2 / 0 / 2 | ![](https://img.shields.io/badge/-21d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 118 | [**`Sipp`**](#sipp) | 131 | LLM Runtime | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-22d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 119 | [**`MiroFish`**](#mirofish) | 88,474 | Swarm | ![](https://img.shields.io/badge/-AGPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 279 / 0 / 279 | ![](https://img.shields.io/badge/-65d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B68-2eb872?style=flat-square) |
-| 120 | [**`MetaGPT`**](#metagpt) | 71,814 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 180 / 0 / 180 | ![](https://img.shields.io/badge/-332d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B18-2eb872?style=flat-square) |
-| 121 | [**`autogen`**](#autogen) | 62,009 | Multi-Agent | ![](https://img.shields.io/badge/-CC--BY--4.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1168 / 0 / 1168 | ![](https://img.shields.io/badge/-37d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B3-2eb872?style=flat-square) |
-| 122 | [**`aider`**](#aider) | 50,538 | Coding | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 2070 / 0 / 2070 | ![](https://img.shields.io/badge/-211d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B15-2eb872?style=flat-square) |
-| 123 | [**`UI-TARS-desktop`**](#ui-tars-desktop) | 39,604 | Computer Control | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 491 / 0 / 491 | ![](https://img.shields.io/badge/-72d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B2-2eb872?style=flat-square) |
-| 124 | [**`DeepSeek-Reasonix`**](#deepseek-reasonix) | 35,918 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 738 / 0 / 738 | ![](https://img.shields.io/badge/-37d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/--9-95a5a6?style=flat-square) |
-| 125 | [**`ChatDev`**](#chatdev) | 34,989 | Multi-Agent | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 133 / 0 / 133 | ![](https://img.shields.io/badge/-43d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 126 | [**`letta`**](#letta) | 25,776 | Agent Memory | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-N/A-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-62d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B5-2eb872?style=flat-square) |
-| 127 | [**`babyagi`**](#babyagi) | 22,363 | Task Automation |  | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 29 / 0 / 29 | ![](https://img.shields.io/badge/-323d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
-| 128 | [**`swarm`**](#swarm) | 22,335 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 42 / 0 / 42 | ![](https://img.shields.io/badge/-248d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B6-2eb872?style=flat-square) |
-| 129 | [**`DeepResearch`**](#deepresearch) | 20,224 | Research | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 105 / 0 / 105 | ![](https://img.shields.io/badge/-295d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B2-2eb872?style=flat-square) |
-| 130 | [**`openfang`**](#openfang) | 18,303 | Agent Platform | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 141 / 0 / 141 | ![](https://img.shields.io/badge/-170d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B2-2eb872?style=flat-square) |
-| 131 | [**`hexstrike-ai`**](#hexstrike-ai) | 15,855 | Cybersecurity | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 138 / 0 / 138 | ![](https://img.shields.io/badge/-138d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B527-2eb872?style=flat-square) |
-| 132 | [**`AutoResearchClaw`**](#autoresearchclaw) | 15,104 | Research | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 30 / 0 / 30 | ![](https://img.shields.io/badge/-123d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B5-2eb872?style=flat-square) |
-| 133 | [**`llmware`**](#llmware) | 14,822 | RAG | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 103 / 0 / 103 | ![](https://img.shields.io/badge/-79d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B2-2eb872?style=flat-square) |
-| 134 | [**`ironclaw`**](#ironclaw) | 12,725 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 1568 / 0 / 1568 | ![](https://img.shields.io/badge/-40d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B3-2eb872?style=flat-square) |
-| 135 | [**`ml-intern`**](#ml-intern) | 10,744 | Machine Learning | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-58d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/--3-95a5a6?style=flat-square) |
-| 136 | [**`T3MP3ST`**](#t3mp3st) | 7,448 | Cybersecurity | ![](https://img.shields.io/badge/-AGPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 22 / 0 / 22 | ![](https://img.shields.io/badge/-102d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B32-2eb872?style=flat-square) |
-| 137 | [**`ClawTeam`**](#clawteam) | 5,567 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 35 / 0 / 35 | ![](https://img.shields.io/badge/-224d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B3-2eb872?style=flat-square) |
-| 138 | [**`tinyagi`**](#tinyagi) | 3,640 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 72 / 0 / 72 | ![](https://img.shields.io/badge/-264d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 139 | [**`LocalAGI`**](#localagi) | 2,024 | Agent Platform | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 68 / 0 / 68 | ![](https://img.shields.io/badge/-48d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
-| 140 | [**`sgr-agent-core`**](#sgr-agent-core) | 1,131 | Reasoning | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 27 / 0 / 27 | ![](https://img.shields.io/badge/-94d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 141 | [**`LabClaw`**](#labclaw) | 1,096 | Research |  | ![](https://img.shields.io/badge/-N/A-3178c6?style=flat-square) | 4 / 0 / 4 | ![](https://img.shields.io/badge/-275d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 142 | [**`pool`**](#pool) | 459 | Coding |  | ![](https://img.shields.io/badge/-N/A-3178c6?style=flat-square) | 38 / 0 / 38 | ![](https://img.shields.io/badge/-123d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
-| 143 | [**`qa-skills`**](#qa-skills) | 372 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-JavaScript-3178c6?style=flat-square) | 2 / 0 / 2 | ![](https://img.shields.io/badge/-33d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B2-2eb872?style=flat-square) |
-| 144 | [**`NeuralDeskApp`**](#neuraldeskapp) | 332 | Agent Framework |  | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 21 / 0 / 21 | ![](https://img.shields.io/badge/-218d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 145 | [**`codebuddy`**](#codebuddy) | 142 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 18 / 0 / 18 | ![](https://img.shields.io/badge/-114d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 146 | [**`Choir`**](#choir) | 119 | Multi-Agent | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 4 / 0 / 4 | ![](https://img.shields.io/badge/-63d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 147 | [**`unit-tests-skills`**](#unit-tests-skills) | 76 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Shell-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-87d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 148 | [**`robotframework-agentskills`**](#robotframework-agentskills) | 41 | Skills | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1 / 0 / 1 | ![](https://img.shields.io/badge/-42d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 149 | [**`playwright-py-skill`**](#playwright-py-skill) | 5 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 13 / 0 / 13 | ![](https://img.shields.io/badge/-41d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 150 | [**`cypress-agent-skill`**](#cypress-agent-skill) | 4 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Shell-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-287d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 151 | [**`SkillOS`**](#skillos) | 1 | Governance | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-323d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 152 | [**`qa-patrol`**](#qa-patrol) | 1 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-N/A-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-306d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 153 | [**`playwright-audit-skill`**](#playwright-audit-skill) | 1 | Skills |  | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-274d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 154 | [**`AgentGPT`**](#agentgpt) | 36,263 | Agent Platform | ![](https://img.shields.io/badge/-GPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 219 / 0 / 219 | ![](https://img.shields.io/badge/-600d-e74c3c?style=flat-square) | ![](https://img.shields.io/badge/--1-95a5a6?style=flat-square) |
-| 155 | [**`storm`**](#storm) | 32,069 | Research | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 132 / 0 / 132 | ![](https://img.shields.io/badge/-445d-e74c3c?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
-| 156 | [**`SuperAGI`**](#superagi) | 17,764 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 269 / 0 / 269 | ![](https://img.shields.io/badge/-696d-e74c3c?style=flat-square) | ![](https://img.shields.io/badge/-%2B3-2eb872?style=flat-square) |
+| 1 | [**`openclaw`**](#openclaw) | 396,540 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 10665 / 0 / 10665 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B67-2eb872?style=flat-square) |
+| 2 | [**`hermes-agent`**](#hermes-agent) | 274,958 | Agent Framework |  | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 57991 / 0 / 57991 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B309-2eb872?style=flat-square) |
+| 3 | [**`opencode`**](#opencode) | 234,867 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 4608 / 0 / 4608 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B285-2eb872?style=flat-square) |
+| 4 | [**`n8n`**](#n8n) | 214,809 | Workflow Automation |  | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 1141 / 0 / 1141 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B97-2eb872?style=flat-square) |
+| 5 | [**`ollama`**](#ollama) | 190,904 | LLM Runtime | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 5295 / 0 / 5295 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B111-2eb872?style=flat-square) |
+| 6 | [**`AutoGPT`**](#autogpt) | 188,653 | Agent Platform |  | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 882 / 0 / 882 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B25-2eb872?style=flat-square) |
+| 7 | [**`dify`**](#dify) | 163,431 | Workflow Automation |  | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1674 / 0 / 1674 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B67-2eb872?style=flat-square) |
+| 8 | [**`claude-code`**](#claude-code) | 159,928 | Coding |  | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 12738 / 0 / 12738 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B131-2eb872?style=flat-square) |
+| 9 | [**`langchain`**](#langchain) | 151,011 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 854 / 0 / 854 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B39-2eb872?style=flat-square) |
+| 10 | [**`llama.cpp`**](#llama.cpp) | 140,026 | LLM Runtime | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-C++-3178c6?style=flat-square) | 3261 / 0 / 3261 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B110-2eb872?style=flat-square) |
+| 11 | [**`pi`**](#pi) | 127,921 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 327 / 0 / 327 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B111-2eb872?style=flat-square) |
+| 12 | [**`paperclip`**](#paperclip) | 123,377 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 6964 / 0 / 6964 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B214-2eb872?style=flat-square) |
+| 13 | [**`vllm`**](#vllm) | 99,229 | LLM Runtime | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 13343 / 0 / 13343 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B64-2eb872?style=flat-square) |
+| 14 | [**`worldmonitor`**](#worldmonitor) | 95,888 | Intelligence Monitoring | ![](https://img.shields.io/badge/-AGPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 379 / 0 / 379 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B110-2eb872?style=flat-square) |
+| 15 | [**`ragflow`**](#ragflow) | 95,740 | RAG | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 1226 / 0 / 1226 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B31-2eb872?style=flat-square) |
+| 16 | [**`deer-flow`**](#deer-flow) | 86,659 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1120 / 0 / 1120 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B21-2eb872?style=flat-square) |
+| 17 | [**`DeepTutor`**](#deeptutor) | 68,474 | Education | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 534 / 0 / 534 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B161-2eb872?style=flat-square) |
+| 18 | [**`crewAI`**](#crewai) | 62,095 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1549 / 0 / 1549 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B28-2eb872?style=flat-square) |
+| 19 | [**`multica`**](#multica) | 61,106 | Multi-Agent |  | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 2523 / 0 / 2523 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B105-2eb872?style=flat-square) |
+| 20 | [**`airi`**](#airi) | 52,497 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 330 / 0 / 330 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B14-2eb872?style=flat-square) |
+| 21 | [**`nanobot`**](#nanobot) | 50,903 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 637 / 0 / 637 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B25-2eb872?style=flat-square) |
+| 22 | [**`AstrBot`**](#astrbot) | 48,644 | Agent Framework | ![](https://img.shields.io/badge/-AGPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1389 / 0 / 1389 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B39-2eb872?style=flat-square) |
+| 23 | [**`LibreChat`**](#librechat) | 48,423 | Chat Interface | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 1037 / 0 / 1037 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B29-2eb872?style=flat-square) |
+| 24 | [**`agno`**](#agno) | 43,567 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 2162 / 0 / 2162 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B12-2eb872?style=flat-square) |
+| 25 | [**`oh-my-pi`**](#oh-my-pi) | 41,599 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 2129 / 0 / 2129 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B100-2eb872?style=flat-square) |
+| 26 | [**`CopilotKit`**](#copilotkit) | 39,355 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 469 / 0 / 469 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B11-2eb872?style=flat-square) |
+| 27 | [**`QwenPaw`**](#qwenpaw) | 38,591 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1335 / 0 / 1335 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B38-2eb872?style=flat-square) |
+| 28 | [**`onyx`**](#onyx) | 33,871 | Chat Interface |  | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 705 / 0 / 705 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B6-2eb872?style=flat-square) |
+| 29 | [**`deepagents`**](#deepagents) | 32,126 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 254 / 0 / 254 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B13-2eb872?style=flat-square) |
+| 30 | [**`smolagents`**](#smolagents) | 30,919 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 635 / 0 / 635 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B14-2eb872?style=flat-square) |
+| 31 | [**`crush`**](#crush) | 29,796 | Coding |  | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 624 / 0 / 624 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B9-2eb872?style=flat-square) |
+| 32 | [**`mlflow`**](#mlflow) | 29,311 | MLOps | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1283 / 0 / 1283 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B11-2eb872?style=flat-square) |
+| 33 | [**`kilocode`**](#kilocode) | 28,362 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 1198 / 0 / 1198 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B13-2eb872?style=flat-square) |
+| 34 | [**`openwork`**](#openwork) | 24,833 | Coding |  | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 476 / 0 / 476 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B5-2eb872?style=flat-square) |
+| 35 | [**`opik`**](#opik) | 23,687 | Observability | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Java-3178c6?style=flat-square) | 233 / 0 / 233 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B13-2eb872?style=flat-square) |
+| 36 | [**`ag-ui`**](#ag-ui) | 23,489 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 749 / 0 / 749 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B350-2eb872?style=flat-square) |
+| 37 | [**`prime-agent`**](#prime-agent) | 23,252 | Coding |  | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 129 / 0 / 129 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B32-2eb872?style=flat-square) |
+| 38 | [**`OpenJarvis`**](#openjarvis) | 23,062 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 144 / 0 / 144 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B189-2eb872?style=flat-square) |
+| 39 | [**`adk-python`**](#adk-python) | 22,758 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 681 / 0 / 681 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B20-2eb872?style=flat-square) |
+| 40 | [**`pydantic-ai`**](#pydantic-ai) | 21,839 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 2980 / 0 / 2980 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B33-2eb872?style=flat-square) |
+| 41 | [**`agent-zero`**](#agent-zero) | 20,198 | Agent Framework |  | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 44 / 0 / 44 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B7-2eb872?style=flat-square) |
+| 42 | [**`OpenSandbox`**](#opensandbox) | 18,544 | Sandbox | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 323 / 0 / 323 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B12-2eb872?style=flat-square) |
+| 43 | [**`qm`**](#qm) | 16,686 | Agent Platform | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 1392 / 0 / 1392 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
+| 44 | [**`agent-orchestrator`**](#agent-orchestrator) | 16,048 | Multi-Agent | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 2435 / 0 / 2435 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B24-2eb872?style=flat-square) |
+| 45 | [**`eigent`**](#eigent) | 16,045 | Agent Platform | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 267 / 0 / 267 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B6-2eb872?style=flat-square) |
+| 46 | [**`E2B`**](#e2b) | 15,312 | Sandbox | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 145 / 0 / 145 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B11-2eb872?style=flat-square) |
+| 47 | [**`BrowserOS`**](#browseros) | 14,764 | Browser Agent | ![](https://img.shields.io/badge/-AGPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 188 / 0 / 188 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B17-2eb872?style=flat-square) |
+| 48 | [**`PraisonAI`**](#praisonai) | 10,564 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 286 / 0 / 286 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B4-2eb872?style=flat-square) |
+| 49 | [**`local-deep-research`**](#local-deep-research) | 9,850 | Research | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 2544 / 0 / 2544 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B14-2eb872?style=flat-square) |
+| 50 | [**`OpenResearch`**](#openresearch) | 8,885 | Research | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 76 / 0 / 76 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B8-2eb872?style=flat-square) |
+| 51 | [**`bb`**](#bb) | 6,940 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 1410 / 0 / 1410 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B30-2eb872?style=flat-square) |
+| 52 | [**`agency-swarm`**](#agency-swarm) | 4,663 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 7 / 0 / 7 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B3-2eb872?style=flat-square) |
+| 53 | [**`openscience`**](#openscience) | 4,501 | Research | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 16 / 0 / 16 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B6-2eb872?style=flat-square) |
+| 54 | [**`fx`**](#fx) | 4,396 | Coding | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Zig-3178c6?style=flat-square) | 530 / 0 / 530 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B6-2eb872?style=flat-square) |
+| 55 | [**`langroid`**](#langroid) | 4,159 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 52 / 0 / 52 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
+| 56 | [**`agent-toolkit-for-aws`**](#agent-toolkit-for-aws) | 3,849 | Skills | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 124 / 0 / 124 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B2-2eb872?style=flat-square) |
+| 57 | [**`SoL-Pi`**](#sol-pi) | 3,754 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 97 / 0 / 97 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/--2-95a5a6?style=flat-square) |
+| 58 | [**`goclaw`**](#goclaw) | 3,743 | Agent Framework |  | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 283 / 0 / 283 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B2-2eb872?style=flat-square) |
+| 59 | [**`moltis`**](#moltis) | 3,029 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 121 / 0 / 121 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B4-2eb872?style=flat-square) |
+| 60 | [**`PolyStrata`**](#polystrata) | 2,997 | LLM Runtime | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-C++-3178c6?style=flat-square) | 114 / 0 / 114 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B56-2eb872?style=flat-square) |
+| 61 | [**`cccc`**](#cccc) | 1,385 | Multi-Agent | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 23 / 0 / 23 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 62 | [**`agent-control-standard`**](#agent-control-standard) | 312 | Cybersecurity | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 306 / 0 / 306 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
+| 63 | [**`langsmith-cli`**](#langsmith-cli) | 82 | Observability | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 58 / 0 / 58 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 64 | [**`taskade`**](#taskade) | 74 | Workspace |  | ![](https://img.shields.io/badge/-N/A-3178c6?style=flat-square) | 2 / 0 / 2 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 65 | [**`superpowers`**](#superpowers) | 341,424 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Shell-3178c6?style=flat-square) | 242 / 0 / 242 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B452-2eb872?style=flat-square) |
+| 66 | [**`deepseek-harness`**](#deepseek-harness) | 298,048 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-3d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B362-2eb872?style=flat-square) |
+| 67 | [**`open-webui`**](#open-webui) | 161,613 | Chat Interface |  | ![](https://img.shields.io/badge/-Svelte-3178c6?style=flat-square) | 192 / 0 / 192 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B62-2eb872?style=flat-square) |
+| 68 | [**`agent-skills`**](#agent-skills) | 125,973 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-JavaScript-3178c6?style=flat-square) | 120 / 0 / 120 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B146-2eb872?style=flat-square) |
+| 69 | [**`strix`**](#strix) | 81,400 | Cybersecurity | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 771 / 0 / 771 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B165-2eb872?style=flat-square) |
+| 70 | [**`openinterpreter`**](#openinterpreter) | 69,110 | Computer Control | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 38 / 0 / 38 | ![](https://img.shields.io/badge/-6d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B9-2eb872?style=flat-square) |
+| 71 | [**`llama_index`**](#llama_index) | 53,316 | RAG | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1822 / 0 / 1822 | ![](https://img.shields.io/badge/-3d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B8-2eb872?style=flat-square) |
+| 72 | [**`langgraph`**](#langgraph) | 46,574 | Agent Orchestration | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 557 / 0 / 557 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B40-2eb872?style=flat-square) |
+| 73 | [**`openhuman`**](#openhuman) | 43,264 | Agent Framework | ![](https://img.shields.io/badge/-GPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 326 / 0 / 326 | ![](https://img.shields.io/badge/-5d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B17-2eb872?style=flat-square) |
+| 74 | [**`pentagi`**](#pentagi) | 36,621 | Cybersecurity | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 96 / 0 / 96 | ![](https://img.shields.io/badge/-13d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B44-2eb872?style=flat-square) |
+| 75 | [**`graphiti`**](#graphiti) | 33,714 | Agent Memory | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 606 / 0 / 606 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B25-2eb872?style=flat-square) |
+| 76 | [**`gpt-researcher`**](#gpt-researcher) | 31,264 | Research | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 105 / 0 / 105 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B12-2eb872?style=flat-square) |
+| 77 | [**`picoclaw`**](#picoclaw) | 30,221 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 37 / 0 / 37 | ![](https://img.shields.io/badge/-24d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
+| 78 | [**`SkillSpector`**](#skillspector) | 30,170 | Cybersecurity | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 353 / 0 / 353 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B91-2eb872?style=flat-square) |
+| 79 | [**`haystack`**](#haystack) | 27,291 | RAG | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 191 / 0 / 191 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B9-2eb872?style=flat-square) |
+| 80 | [**`skills`**](#skills) | 26,362 | Skills | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 54 / 0 / 54 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B67-2eb872?style=flat-square) |
+| 81 | [**`DB-GPT`**](#db-gpt) | 20,428 | Data | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 596 / 0 / 596 | ![](https://img.shields.io/badge/-4d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 82 | [**`owl`**](#owl) | 20,206 | Multi-Agent |  | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 124 / 0 / 124 | ![](https://img.shields.io/badge/-6d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B2-2eb872?style=flat-square) |
+| 83 | [**`eliza`**](#eliza) | 20,002 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 7652 / 0 / 7652 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B5-2eb872?style=flat-square) |
+| 84 | [**`camel`**](#camel) | 18,148 | Multi-Agent | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 739 / 0 / 739 | ![](https://img.shields.io/badge/-4d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B3-2eb872?style=flat-square) |
+| 85 | [**`FreeToken`**](#freetoken) | 18,121 | LLM Runtime | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 520 / 0 / 520 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B23-2eb872?style=flat-square) |
+| 86 | [**`DeepCode`**](#deepcode) | 16,940 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 107 / 0 / 107 | ![](https://img.shields.io/badge/-4d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
+| 87 | [**`semantica`**](#semantica) | 15,144 | Agent Memory | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 164 / 0 / 164 | ![](https://img.shields.io/badge/-6d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B12-2eb872?style=flat-square) |
+| 88 | [**`MiMo-Code`**](#mimo-code) | 13,817 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 1220 / 0 / 1220 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B4-2eb872?style=flat-square) |
+| 89 | [**`presidio`**](#presidio) | 12,425 | Cybersecurity | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 425 / 0 / 425 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B18-2eb872?style=flat-square) |
+| 90 | [**`mini-swe-agent`**](#mini-swe-agent) | 10,716 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 196 / 0 / 196 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B16-2eb872?style=flat-square) |
+| 91 | [**`agents-cli`**](#agents-cli) | 6,619 | Cloud Tooling | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 15 / 0 / 15 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B4-2eb872?style=flat-square) |
+| 92 | [**`oasis`**](#oasis) | 5,548 | Swarm | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 61 / 0 / 61 | ![](https://img.shields.io/badge/-6d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B4-2eb872?style=flat-square) |
+| 93 | [**`transformerlab-app`**](#transformerlab-app) | 5,196 | Machine Learning | ![](https://img.shields.io/badge/-AGPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-7d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 94 | [**`basic-memory`**](#basic-memory) | 5,042 | Agent Memory | ![](https://img.shields.io/badge/-AGPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 14 / 0 / 14 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B8-2eb872?style=flat-square) |
+| 95 | [**`OpenAgentsControl`**](#openagentscontrol) | 5,004 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 69 / 0 / 69 | ![](https://img.shields.io/badge/-26d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B3-2eb872?style=flat-square) |
+| 96 | [**`skills`**](#skills) | 4,566 | Skills | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 24 / 0 / 24 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B22-2eb872?style=flat-square) |
+| 97 | [**`OpenIntelligentUI`**](#openintelligentui) | 4,480 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 105 / 0 / 105 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B17-2eb872?style=flat-square) |
+| 98 | [**`ms-agent`**](#ms-agent) | 4,448 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 106 / 0 / 106 | ![](https://img.shields.io/badge/-3d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 99 | [**`anthropic-sdk-python`**](#anthropic-sdk-python) | 4,198 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 276 / 0 / 276 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B10-2eb872?style=flat-square) |
+| 100 | [**`skills`**](#skills) | 3,747 | Skills | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Shell-3178c6?style=flat-square) | 62 / 0 / 62 | ![](https://img.shields.io/badge/-3d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B7-2eb872?style=flat-square) |
+| 101 | [**`atomic-agent`**](#atomic-agent) | 3,652 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 37 / 0 / 37 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B3-2eb872?style=flat-square) |
+| 102 | [**`beeai-framework`**](#beeai-framework) | 3,468 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 15 / 0 / 15 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 103 | [**`skills`**](#skills) | 3,363 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 96 / 0 / 96 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B8-2eb872?style=flat-square) |
+| 104 | [**`MTPLX`**](#mtplx) | 3,051 | LLM Runtime | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 62 / 0 / 62 | ![](https://img.shields.io/badge/-6d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B6-2eb872?style=flat-square) |
+| 105 | [**`waku-agent`**](#waku-agent) | 2,503 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 50 / 0 / 50 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B8-2eb872?style=flat-square) |
+| 106 | [**`TokenWise`**](#tokenwise) | 2,308 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 16 / 0 / 16 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 107 | [**`ADR`**](#adr) | 2,189 | Cybersecurity | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 51 / 0 / 51 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 108 | [**`Adala`**](#adala) | 1,652 | Data Labeling | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 43 / 0 / 43 | ![](https://img.shields.io/badge/-13d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
+| 109 | [**`Agents`**](#agents) | 1,130 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 112 / 0 / 112 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
+| 110 | [**`agent-second-brain`**](#agent-second-brain) | 539 | Knowledge Management | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 8 / 0 / 8 | ![](https://img.shields.io/badge/-8d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B7-2eb872?style=flat-square) |
+| 111 | [**`playwright-skill`**](#playwright-skill) | 439 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-JavaScript-3178c6?style=flat-square) | 1 / 0 / 1 | ![](https://img.shields.io/badge/-6d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
+| 112 | [**`llm-wiki-v2`**](#llm-wiki-v2) | 362 | RAG | ![](https://img.shields.io/badge/-AGPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 2 / 0 / 2 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
+| 113 | [**`test-automation-skills-agents`**](#test-automation-skills-agents) | 280 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Java-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-8d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 114 | [**`gollem`**](#gollem) | 203 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 5 / 0 / 5 | ![](https://img.shields.io/badge/-4d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 115 | [**`topsha`**](#topsha) | 149 | Computer Control | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 2 / 0 / 2 | ![](https://img.shields.io/badge/-22d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 116 | [**`Sipp`**](#sipp) | 131 | LLM Runtime | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-23d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 117 | [**`e2e-skills`**](#e2e-skills) | 31 | Skills | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 2 / 0 / 2 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 118 | [**`MiroFish`**](#mirofish) | 88,532 | Swarm | ![](https://img.shields.io/badge/-AGPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 280 / 0 / 280 | ![](https://img.shields.io/badge/-66d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B58-2eb872?style=flat-square) |
+| 119 | [**`CLI-Anything`**](#cli-anything) | 75,042 | Tool Integration | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 442 / 0 / 442 | ![](https://img.shields.io/badge/-30d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B224-2eb872?style=flat-square) |
+| 120 | [**`MetaGPT`**](#metagpt) | 71,826 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 179 / 0 / 179 | ![](https://img.shields.io/badge/-333d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B12-2eb872?style=flat-square) |
+| 121 | [**`autogen`**](#autogen) | 62,011 | Multi-Agent | ![](https://img.shields.io/badge/-CC--BY--4.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1168 / 0 / 1168 | ![](https://img.shields.io/badge/-38d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B2-2eb872?style=flat-square) |
+| 122 | [**`aider`**](#aider) | 50,555 | Coding | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 2071 / 0 / 2071 | ![](https://img.shields.io/badge/-212d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B17-2eb872?style=flat-square) |
+| 123 | [**`UI-TARS-desktop`**](#ui-tars-desktop) | 39,603 | Computer Control | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 491 / 0 / 491 | ![](https://img.shields.io/badge/-73d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/--1-95a5a6?style=flat-square) |
+| 124 | [**`DeepSeek-Reasonix`**](#deepseek-reasonix) | 35,916 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 738 / 0 / 738 | ![](https://img.shields.io/badge/-38d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/--2-95a5a6?style=flat-square) |
+| 125 | [**`ChatDev`**](#chatdev) | 34,989 | Multi-Agent | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 133 / 0 / 133 | ![](https://img.shields.io/badge/-44d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 126 | [**`letta`**](#letta) | 25,789 | Agent Memory | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-N/A-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-63d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B13-2eb872?style=flat-square) |
+| 127 | [**`babyagi`**](#babyagi) | 22,363 | Task Automation |  | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 29 / 0 / 29 | ![](https://img.shields.io/badge/-324d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 128 | [**`swarm`**](#swarm) | 22,336 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 42 / 0 / 42 | ![](https://img.shields.io/badge/-249d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
+| 129 | [**`DeepResearch`**](#deepresearch) | 20,225 | Research | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 105 / 0 / 105 | ![](https://img.shields.io/badge/-296d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
+| 130 | [**`openfang`**](#openfang) | 18,303 | Agent Platform | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 141 / 0 / 141 | ![](https://img.shields.io/badge/-171d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 131 | [**`hexstrike-ai`**](#hexstrike-ai) | 16,180 | Cybersecurity | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 141 / 0 / 141 | ![](https://img.shields.io/badge/-139d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B325-2eb872?style=flat-square) |
+| 132 | [**`AutoResearchClaw`**](#autoresearchclaw) | 15,106 | Research | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 30 / 0 / 30 | ![](https://img.shields.io/badge/-124d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B2-2eb872?style=flat-square) |
+| 133 | [**`llmware`**](#llmware) | 14,823 | RAG | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 103 / 0 / 103 | ![](https://img.shields.io/badge/-80d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
+| 134 | [**`ironclaw`**](#ironclaw) | 12,726 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 1568 / 0 / 1568 | ![](https://img.shields.io/badge/-41d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
+| 135 | [**`ml-intern`**](#ml-intern) | 10,744 | Machine Learning | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-59d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 136 | [**`T3MP3ST`**](#t3mp3st) | 7,476 | Cybersecurity | ![](https://img.shields.io/badge/-AGPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 22 / 0 / 22 | ![](https://img.shields.io/badge/-103d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B28-2eb872?style=flat-square) |
+| 137 | [**`ClawTeam`**](#clawteam) | 5,567 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 35 / 0 / 35 | ![](https://img.shields.io/badge/-225d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 138 | [**`tinyagi`**](#tinyagi) | 3,641 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 72 / 0 / 72 | ![](https://img.shields.io/badge/-265d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
+| 139 | [**`LocalAGI`**](#localagi) | 2,023 | Agent Platform | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 68 / 0 / 68 | ![](https://img.shields.io/badge/-49d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/--1-95a5a6?style=flat-square) |
+| 140 | [**`sgr-agent-core`**](#sgr-agent-core) | 1,133 | Reasoning | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 28 / 0 / 28 | ![](https://img.shields.io/badge/-95d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B2-2eb872?style=flat-square) |
+| 141 | [**`LabClaw`**](#labclaw) | 1,096 | Research |  | ![](https://img.shields.io/badge/-N/A-3178c6?style=flat-square) | 4 / 0 / 4 | ![](https://img.shields.io/badge/-276d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 142 | [**`pool`**](#pool) | 459 | Coding |  | ![](https://img.shields.io/badge/-N/A-3178c6?style=flat-square) | 38 / 0 / 38 | ![](https://img.shields.io/badge/-124d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 143 | [**`qa-skills`**](#qa-skills) | 373 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-JavaScript-3178c6?style=flat-square) | 2 / 0 / 2 | ![](https://img.shields.io/badge/-34d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
+| 144 | [**`NeuralDeskApp`**](#neuraldeskapp) | 332 | Agent Framework |  | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 21 / 0 / 21 | ![](https://img.shields.io/badge/-219d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 145 | [**`codebuddy`**](#codebuddy) | 142 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 18 / 0 / 18 | ![](https://img.shields.io/badge/-115d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 146 | [**`Choir`**](#choir) | 119 | Multi-Agent | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 4 / 0 / 4 | ![](https://img.shields.io/badge/-64d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 147 | [**`unit-tests-skills`**](#unit-tests-skills) | 76 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Shell-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-88d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 148 | [**`robotframework-agentskills`**](#robotframework-agentskills) | 41 | Skills | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1 / 0 / 1 | ![](https://img.shields.io/badge/-43d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 149 | [**`playwright-py-skill`**](#playwright-py-skill) | 5 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 13 / 0 / 13 | ![](https://img.shields.io/badge/-42d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 150 | [**`cypress-agent-skill`**](#cypress-agent-skill) | 4 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Shell-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-288d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 151 | [**`SkillOS`**](#skillos) | 1 | Governance | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-324d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 152 | [**`qa-patrol`**](#qa-patrol) | 1 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-N/A-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-307d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 153 | [**`playwright-audit-skill`**](#playwright-audit-skill) | 1 | Skills |  | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-275d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 154 | [**`AgentGPT`**](#agentgpt) | 36,263 | Agent Platform | ![](https://img.shields.io/badge/-GPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 219 / 0 / 219 | ![](https://img.shields.io/badge/-601d-e74c3c?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 155 | [**`storm`**](#storm) | 32,079 | Research | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 132 / 0 / 132 | ![](https://img.shields.io/badge/-446d-e74c3c?style=flat-square) | ![](https://img.shields.io/badge/-%2B10-2eb872?style=flat-square) |
+| 156 | [**`SuperAGI`**](#superagi) | 17,764 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 269 / 0 / 269 | ![](https://img.shields.io/badge/-697d-e74c3c?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
 
 ## 增长趋势
 
@@ -173,7 +173,7 @@
 ### <a name="openclaw"></a>[openclaw](https://github.com/openclaw/openclaw)
 **真正能干实事的 AI。任何操作系统，任何平台。龙虾之道。🦞**
 
-⭐ 396,473 · 🍴 83,253 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#openclaw/openclaw&Date)
+⭐ 396,540 · 🍴 83,253 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#openclaw/openclaw&Date)
 
 - 真正能执行实际任务的AI智能体
 - 支持任何操作系统
@@ -183,7 +183,7 @@
 ### <a name="hermes-agent"></a>[hermes-agent](https://github.com/NousResearch/hermes-agent)
 **与您共同成长的智能体**
 
-⭐ 274,649 · 🍴 62,752 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#NousResearch/hermes-agent&Date)
+⭐ 274,958 · 🍴 62,857 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#NousResearch/hermes-agent&Date)
 
 - 持续进化
 - 个性化适应
@@ -193,7 +193,7 @@
 ### <a name="opencode"></a>[opencode](https://github.com/anomalyco/opencode)
 **开源编程智能体。**
 
-⭐ 234,582 · 🍴 32,276 · 🛠️ Rust · 🏷️ Coding · 📅 Today · [📈 星标历史](https://star-history.com/#anomalyco/opencode&Date)
+⭐ 234,867 · 🍴 32,326 · 🛠️ Rust · 🏷️ Coding · 📅 Today · [📈 星标历史](https://star-history.com/#anomalyco/opencode&Date)
 
 - 开源透明性
 - 自主编程与任务执行
@@ -203,7 +203,7 @@
 ### <a name="n8n"></a>[n8n](https://github.com/n8n-io/n8n)
 **具备原生 AI 能力的 Fair-code 工作流自动化平台。融合可视化搭建与自定义代码，支持自托管或云端部署，内置 400+ 项集成。**
 
-⭐ 214,712 · 🍴 61,896 · 🛠️ TypeScript · 🏷️ Workflow Automation · 📅 Today · [📈 星标历史](https://star-history.com/#n8n-io/n8n&Date)
+⭐ 214,809 · 🍴 61,912 · 🛠️ TypeScript · 🏷️ Workflow Automation · 📅 Today · [📈 星标历史](https://star-history.com/#n8n-io/n8n&Date)
 
 - 原生 AI 工作流自动化能力
 - 可视化构建与自定义代码结合
@@ -213,7 +213,7 @@
 ### <a name="ollama"></a>[ollama](https://github.com/ollama/ollama)
 **快速上手 Inkling、Kimi、GLM、MiniMax、DeepSeek、gpt-oss、Qwen、Gemma 等模型。**
 
-⭐ 190,793 · 🍴 19,723 · 🛠️ Go · 🏷️ LLM Runtime · 📅 Today · [📈 星标历史](https://star-history.com/#ollama/ollama&Date)
+⭐ 190,904 · 🍴 19,757 · 🛠️ Go · 🏷️ LLM Runtime · 📅 Today · [📈 星标历史](https://star-history.com/#ollama/ollama&Date)
 
 - 快速上手，轻松启动和运行大模型
 - 支持多种主流大语言模型
@@ -223,7 +223,7 @@
 ### <a name="autogpt"></a>[AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)
 **AutoGPT 为您提供一支覆盖研究、内容、销售与运营的 AI 专家团队。您可使用托管平台，也可基于自有基础设施与模型接入进行自托管部署。**
 
-⭐ 188,628 · 🍴 45,773 · 🛠️ Python · 🏷️ Agent Platform · 📅 Today · [📈 星标历史](https://star-history.com/#Significant-Gravitas/AutoGPT&Date)
+⭐ 188,653 · 🍴 45,769 · 🛠️ Python · 🏷️ Agent Platform · 📅 Today · [📈 星标历史](https://star-history.com/#Significant-Gravitas/AutoGPT&Date)
 
 - 提供AI专家团队，支持研究、内容、销售和运营工作
 - 提供托管平台服务，开箱即用
@@ -233,27 +233,17 @@
 ### <a name="dify"></a>[dify](https://github.com/langgenius/dify)
 **在统一的协作工作区中构建智能体工作流与 RAG 管道，提供丰富的 AI 模型与工具支持。支持云端、VPC 或自托管部署，助力团队无需重建技术栈，即可从原型迈向生产。**
 
-⭐ 163,364 · 🍴 25,899 · 🛠️ Python · 🏷️ Workflow Automation · 📅 Today · [📈 星标历史](https://star-history.com/#langgenius/dify&Date)
+⭐ 163,431 · 🍴 25,909 · 🛠️ Python · 🏷️ Workflow Automation · 📅 Today · [📈 星标历史](https://star-history.com/#langgenius/dify&Date)
 
 - 构建智能体工作流
 - 快速搭建 RAG 管道
 - 丰富的 AI 模型与工具支持
 - 支持云端、VPC 或自托管灵活部署
 
-### <a name="open-webui"></a>[open-webui](https://github.com/open-webui/open-webui)
-**用户友好型 AI 界面（支持 Ollama、OpenAI API 等）**
-
-⭐ 161,551 · 🍴 23,419 · 🛠️ Svelte · 🏷️ Chat Interface · 📅 Today · [📈 星标历史](https://star-history.com/#open-webui/open-webui&Date)
-
-- 用户友好的交互界面
-- 支持多种模型后端（如 Ollama 和 OpenAI API）
-- 完全本地化部署，保障数据隐私
-- 支持 RAG 检索增强生成与多用户管理
-
 ### <a name="claude-code"></a>[claude-code](https://github.com/anthropics/claude-code)
 **Claude Code 是一款集成于终端的智能体编程工具，能够深度理解代码库，通过自然语言指令执行常规任务、解析复杂代码并管理 Git 工作流，全面提升开发效率。**
 
-⭐ 159,797 · 🍴 24,795 · 🛠️ TypeScript · 🏷️ Coding · 📅 Today · [📈 星标历史](https://star-history.com/#anthropics/claude-code&Date)
+⭐ 159,928 · 🍴 24,818 · 🛠️ TypeScript · 🏷️ Coding · 📅 Today · [📈 星标历史](https://star-history.com/#anthropics/claude-code&Date)
 
 - 终端原生的 AI 编程代理工具
 - 深度理解并分析本地代码库
@@ -263,7 +253,7 @@
 ### <a name="langchain"></a>[langchain](https://github.com/langchain-ai/langchain)
 **智能体工程平台。**
 
-⭐ 150,972 · 🍴 25,343 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#langchain-ai/langchain&Date)
+⭐ 151,011 · 🍴 25,349 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#langchain-ai/langchain&Date)
 
 - 模块化组件
 - 链式工作流构建
@@ -273,7 +263,7 @@
 ### <a name="llama.cpp"></a>[llama.cpp](https://github.com/ggml-org/llama.cpp)
 **基于 C/C++ 的大语言模型推理**
 
-⭐ 139,916 · 🍴 27,460 · 🛠️ C++ · 🏷️ LLM Runtime · 📅 Today · [📈 星标历史](https://star-history.com/#ggml-org/llama.cpp&Date)
+⭐ 140,026 · 🍴 27,520 · 🛠️ C++ · 🏷️ LLM Runtime · 📅 Today · [📈 星标历史](https://star-history.com/#ggml-org/llama.cpp&Date)
 
 - 纯 C/C++ 实现，推理性能卓越
 - 支持多种量化技术，显著降低内存与显存占用
@@ -283,27 +273,17 @@
 ### <a name="pi"></a>[pi](https://github.com/earendil-works/pi)
 **AI 智能体工具包：统一 LLM API、智能体循环、TUI 及编程智能体 CLI**
 
-⭐ 127,810 · 🍴 16,634 · 🛠️ TypeScript · 🏷️ Coding · 📅 Today · [📈 星标历史](https://star-history.com/#badlogic/pi-mono&Date)
+⭐ 127,921 · 🍴 16,643 · 🛠️ TypeScript · 🏷️ Coding · 📅 Today · [📈 星标历史](https://star-history.com/#badlogic/pi-mono&Date)
 
 - 统一的大语言模型 API
 - 智能体循环机制
 - 终端用户界面 (TUI)
 - 编程智能体命令行工具 (CLI)
 
-### <a name="agent-skills"></a>[agent-skills](https://github.com/addyosmani/agent-skills)
-**面向 AI 编码智能体的生产级工程技能**
-
-⭐ 125,827 · 🍴 13,122 · 🛠️ JavaScript · 🏷️ Skills · 📅 Today · [📈 星标历史](https://star-history.com/#addyosmani/agent-skills&Date)
-
-- 提供生产级工程技能，确保代码符合工业标准
-- 专为AI编程智能体设计，即插即用
-- 模块化技能库，便于扩展与复用
-- 内置最佳实践与标准化开发工作流
-
 ### <a name="paperclip"></a>[paperclip](https://github.com/paperclipai/paperclip)
 **广受业界青睐的职场智能体管理开源应用。**
 
-⭐ 123,163 · 🍴 20,575 · 🛠️ TypeScript · 🏷️ Multi-Agent · 📅 Today · [📈 星标历史](https://star-history.com/#paperclipai/paperclip&Date)
+⭐ 123,377 · 🍴 20,605 · 🛠️ TypeScript · 🏷️ Multi-Agent · 📅 Today · [📈 星标历史](https://star-history.com/#paperclipai/paperclip&Date)
 
 - 开源架构
 - 智能体管理
@@ -313,7 +293,7 @@
 ### <a name="vllm"></a>[vllm](https://github.com/vllm-project/vllm)
 **专为大语言模型打造的高吞吐、显存高效型推理与服务引擎。**
 
-⭐ 99,165 · 🍴 26,489 · 🛠️ Python · 🏷️ LLM Runtime · 📅 Today · [📈 星标历史](https://star-history.com/#vllm-project/vllm&Date)
+⭐ 99,229 · 🍴 26,532 · 🛠️ Python · 🏷️ LLM Runtime · 📅 Today · [📈 星标历史](https://star-history.com/#vllm-project/vllm&Date)
 
 - 高吞吐量的推理与服务性能
 - PagedAttention 内存管理技术
@@ -323,7 +303,7 @@
 ### <a name="worldmonitor"></a>[worldmonitor](https://github.com/koala73/worldmonitor)
 **开源实时全球情报仪表板、REST API 与 MCP 服务器——实时呈现地缘政治、冲突、航运咽喉要道、市场动态与国家风险。**
 
-⭐ 95,778 · 🍴 14,657 · 🛠️ TypeScript · 🏷️ Intelligence Monitoring · 📅 Today · [📈 星标历史](https://star-history.com/#koala73/worldmonitor&Date)
+⭐ 95,888 · 🍴 14,674 · 🛠️ TypeScript · 🏷️ Intelligence Monitoring · 📅 Today · [📈 星标历史](https://star-history.com/#koala73/worldmonitor&Date)
 
 - 开源实时全球情报仪表盘
 - 提供REST API和MCP服务器接口
@@ -333,7 +313,7 @@
 ### <a name="ragflow"></a>[ragflow](https://github.com/infiniflow/ragflow)
 **RAGFlow 是一个智能体原生数据库：由检索增强生成（RAG）引擎演进而成的上下文基础设施。**
 
-⭐ 95,709 · 🍴 11,654 · 🛠️ Go · 🏷️ RAG · 📅 Today · [📈 星标历史](https://star-history.com/#infiniflow/ragflow&Date)
+⭐ 95,740 · 🍴 11,661 · 🛠️ Go · 🏷️ RAG · 📅 Today · [📈 星标历史](https://star-history.com/#infiniflow/ragflow&Date)
 
 - 智能体原生数据库，内置检索增强生成（RAG）引擎
 - 深度文档理解，支持多种格式文档的精准解析与分块
@@ -343,27 +323,17 @@
 ### <a name="deer-flow"></a>[deer-flow](https://github.com/bytedance/deer-flow)
 **开源长时程超级智能体（SuperAgent）框架，集研究、编码与创作于一体。依托沙箱、记忆、工具、技能、子智能体与消息网关，可胜任耗时数分钟至数小时的不同层级任务。**
 
-⭐ 86,638 · 🍴 12,314 · 🛠️ Python · 🏷️ Multi-Agent · 📅 Today · [📈 星标历史](https://star-history.com/#bytedance/deer-flow&Date)
+⭐ 86,659 · 🍴 12,323 · 🛠️ Python · 🏷️ Multi-Agent · 📅 Today · [📈 星标历史](https://star-history.com/#bytedance/deer-flow&Date)
 
 - 开源的长时程超级智能体框架
 - 支持研究、编码和创作等多种能力
 - 集成沙箱、记忆、工具、技能、子智能体和消息网关
 - 可处理从几分钟到数小时的不同复杂度任务
 
-### <a name="strix"></a>[strix](https://github.com/usestrix/strix)
-**开源 AI 渗透测试工具，助力发现并修复应用漏洞。**
-
-⭐ 81,235 · 🍴 9,518 · 🛠️ Python · 🏷️ Cybersecurity · 📅 Today · [📈 星标历史](https://star-history.com/#usestrix/strix&Date)
-
-- 开源 AI 渗透测试工具
-- 自动发现应用程序漏洞
-- 提供漏洞修复方案
-- 提升应用系统安全性
-
 ### <a name="deeptutor"></a>[DeepTutor](https://github.com/HKUDS/DeepTutor)
 **DeepTutor：终身个性化辅导。开源文档：https://deeptutor.info**
 
-⭐ 68,313 · 🍴 8,280 · 🛠️ Python · 🏷️ Education · 📅 Today · [📈 星标历史](https://star-history.com/#HKUDS/DeepTutor&Date)
+⭐ 68,474 · 🍴 8,299 · 🛠️ Python · 🏷️ Education · 📅 Today · [📈 星标历史](https://star-history.com/#HKUDS/DeepTutor&Date)
 
 - 终身个性化智能辅导
 - AI驱动的一对一答疑与讲解
@@ -373,7 +343,7 @@
 ### <a name="crewai"></a>[crewAI](https://github.com/crewAIInc/crewAI)
 **用于编排角色扮演型自主 AI 智能体的框架。通过提升协作智能，CrewAI 赋能智能体实现无缝协作，高效应对复杂任务。**
 
-⭐ 62,067 · 🍴 9,583 · 🛠️ Python · 🏷️ Multi-Agent · 📅 Today · [📈 星标历史](https://star-history.com/#crewAIInc/crewAI&Date)
+⭐ 62,095 · 🍴 9,594 · 🛠️ Python · 🏷️ Multi-Agent · 📅 Today · [📈 星标历史](https://star-history.com/#crewAIInc/crewAI&Date)
 
 - 角色扮演型智能体编排
 - 自主AI代理协作
@@ -383,7 +353,7 @@
 ### <a name="multica"></a>[multica](https://github.com/multica-ai/multica)
 **面向编程智能体的团队工作区。将 Antigravity、Claude Code、Codex 等工具接入同一共享看板。支持自托管。**
 
-⭐ 61,001 · 🍴 8,027 · 🛠️ Go · 🏷️ Multi-Agent · 📅 Today · [📈 星标历史](https://star-history.com/#multica-ai/multica&Date)
+⭐ 61,106 · 🍴 8,034 · 🛠️ Go · 🏷️ Multi-Agent · 📅 Today · [📈 星标历史](https://star-history.com/#multica-ai/multica&Date)
 
 - 面向编程智能体的团队协作工作空间
 - 连接 Antigravity、Claude Code、Codex 等多种编程智能体
@@ -393,7 +363,7 @@
 ### <a name="airi"></a>[airi](https://github.com/moeru-ai/airi)
 **💖🧸 自托管、归你所有的 Grok 伴侣，承载二次元老婆与赛博生命灵魂的容器，将其带入我们的世界，志在比肩 Neuro-sama 的高度。支持实时语音聊天，可畅玩 Minecraft 与 Factorio。支持 Web / macOS / Windows 平台。**
 
-⭐ 52,483 · 🍴 5,310 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#moeru-ai/airi&Date)
+⭐ 52,497 · 🍴 5,312 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#moeru-ai/airi&Date)
 
 - 自托管的AI虚拟伴侣，拥有属于你自己的Grok伴侣
 - 承载二次元角色与赛博生命的灵魂容器
@@ -403,7 +373,7 @@
 ### <a name="nanobot"></a>[nanobot](https://github.com/HKUDS/nanobot)
 **您专属的轻量级开源智能体。**
 
-⭐ 50,878 · 🍴 8,830 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#HKUDS/nanobot&Date)
+⭐ 50,903 · 🍴 8,833 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#HKUDS/nanobot&Date)
 
 - 轻量级设计：资源占用少，运行高效快速
 - 开源自由：代码公开透明，支持社区贡献与定制
@@ -413,7 +383,7 @@
 ### <a name="astrbot"></a>[AstrBot](https://github.com/AstrBotDevs/AstrBot)
 **集成多种 IM 平台、大语言模型、插件与 AI 能力的 AI Agent 助手与开发框架。✨**
 
-⭐ 48,605 · 🍴 3,851 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#AstrBotDevs/AstrBot&Date)
+⭐ 48,644 · 🍴 3,851 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#AstrBotDevs/AstrBot&Date)
 
 - 支持多平台接入，兼容QQ、微信、Telegram等主流即时通讯平台
 - 接入多种大语言模型（LLM），可灵活切换和配置
@@ -423,27 +393,17 @@
 ### <a name="librechat"></a>[LibreChat](https://github.com/LibreChat-AI/LibreChat)
 **开源、自托管的 AI 平台。统一接入 OpenAI、Claude、Gemini、DeepSeek、本地模型等众多模型。内置智能体、子智能体、MCP、技能、Artifacts、代码解释器、网络搜索、记忆、项目、定时对话、智能体频道、多模态对话、语音与图像生成，以及安全的多用户访问。所有 AI,人人可用。**
 
-⭐ 48,394 · 🍴 9,988 · 🛠️ TypeScript · 🏷️ Chat Interface · 📅 Today · [📈 星标历史](https://star-history.com/#danny-avila/LibreChat&Date)
+⭐ 48,423 · 🍴 9,990 · 🛠️ TypeScript · 🏷️ Chat Interface · 📅 Today · [📈 星标历史](https://star-history.com/#danny-avila/LibreChat&Date)
 
 - 开源自托管AI平台，支持统一接入OpenAI、Claude、Gemini、DeepSeek及本地模型等多种AI服务
 - 内置智能代理、MCP、代码解释器、网页搜索、记忆与项目等丰富功能
 - 支持多模态聊天及语音与图像生成
 - 提供安全的多用户访问控制
 
-### <a name="langgraph"></a>[langgraph](https://github.com/langchain-ai/langgraph)
-**构建高韧性智能体。**
-
-⭐ 46,534 · 🍴 8,110 · 🛠️ Python · 🏷️ Agent Orchestration · 📅 Today · [📈 星标历史](https://star-history.com/#langchain-ai/langgraph&Date)
-
-- 支持循环图结构
-- 细粒度的状态管理
-- 内置持久化与检查点机制
-- 多智能体编排与协作
-
 ### <a name="agno"></a>[agno](https://github.com/agno-agi/agno)
 **主动式智能体平台**
 
-⭐ 43,555 · 🍴 6,481 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#agno-agi/agno&Date)
+⭐ 43,567 · 🍴 6,484 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#agno-agi/agno&Date)
 
 - 主动式智能体平台，智能体可自主触发并执行任务
 - 内置记忆与知识库，支持检索增强（RAG）
@@ -453,7 +413,7 @@
 ### <a name="oh-my-pi"></a>[oh-my-pi](https://github.com/can1357/oh-my-pi)
 **⌥ 深度集成 IDE 的编码智能体。由 Stencil Labs 打造。**
 
-⭐ 41,499 · 🍴 4,962 · 🛠️ TypeScript · 🏷️ Coding · 📅 Today · [📈 星标历史](https://star-history.com/#can1357/oh-my-pi&Date)
+⭐ 41,599 · 🍴 4,975 · 🛠️ TypeScript · 🏷️ Coding · 📅 Today · [📈 星标历史](https://star-history.com/#can1357/oh-my-pi&Date)
 
 - 智能编码代理，助力高效开发
 - 与 IDE 深度集成，无缝衔接工作流
@@ -463,57 +423,47 @@
 ### <a name="copilotkit"></a>[CopilotKit](https://github.com/CopilotKit/CopilotKit)
 **专为智能体与生成式 UI 打造的前端技术栈。支持 React、Angular、移动端及 Slack 等。AG-UI 协议发起者。**
 
-⭐ 39,344 · 🍴 4,916 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#CopilotKit/CopilotKit&Date)
+⭐ 39,355 · 🍴 4,920 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#CopilotKit/CopilotKit&Date)
 
 - 用于 AI Agent 和生成式 UI 的前端技术栈
 - 支持 React、Angular、移动端及 Slack 等多平台集成
 - AG-UI 协议的创始者与推动者
 - 简化 AI Copilot 功能的开发与集成流程
 
+### <a name="qwenpaw"></a>[QwenPaw](https://github.com/agentscope-ai/QwenPaw)
+**个人 AI 助手：安装便捷，支持本地及云端部署；适配多端聊天应用，具备高度可扩展性。**
+
+⭐ 38,591 · 🍴 3,379 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#agentscope-ai/CoPaw&Date)
+
+- 个人 AI 助手
+- 安装部署简便
+- 支持本地或云端部署
+- 多平台支持与易扩展性
+
 ### <a name="onyx"></a>[onyx](https://github.com/onyx-dot-app/onyx)
 **开源 AI 平台 - 兼容全量大模型的高级 AI 对话系统**
 
-⭐ 33,865 · 🍴 4,839 · 🛠️ Python · 🏷️ Chat Interface · 📅 Today · [📈 星标历史](https://star-history.com/#onyx-dot-app/onyx&Date)
+⭐ 33,871 · 🍴 4,839 · 🛠️ Python · 🏷️ Chat Interface · 📅 Today · [📈 星标历史](https://star-history.com/#onyx-dot-app/onyx&Date)
 
 - 开源 AI 平台
 - 高级 AI 聊天功能
 - 兼容所有大语言模型
 - 支持高级功能扩展
 
-### <a name="graphiti"></a>[graphiti](https://github.com/getzep/graphiti)
-**为 AI 智能体构建实时知识图谱**
-
-⭐ 33,689 · 🍴 3,497 · 🛠️ Python · 🏷️ Agent Memory · 📅 Today · [📈 星标历史](https://star-history.com/#getzep/graphiti&Date)
-
-- 实时增量构建和更新知识图谱，无需批量重算
-- 采用双时态数据模型，追踪实体关系随时间的变化
-- 支持混合检索，结合语义搜索、关键词匹配与图遍历
-- 为AI智能体提供持久化动态记忆与上下文管理
-
 ### <a name="deepagents"></a>[deepagents](https://github.com/langchain-ai/deepagents)
 **开箱即用的智能体开发框架。**
 
-⭐ 32,113 · 🍴 4,572 · 🛠️ Python · 🏷️ Multi-Agent · 📅 Today · [📈 星标历史](https://star-history.com/#langchain-ai/deepagents&Date)
+⭐ 32,126 · 🍴 4,579 · 🛠️ Python · 🏷️ Multi-Agent · 📅 Today · [📈 星标历史](https://star-history.com/#langchain-ai/deepagents&Date)
 
 - 开箱即用
 - 智能体开发框架
 - 功能完备
 - 易于集成与部署
 
-### <a name="gpt-researcher"></a>[gpt-researcher](https://github.com/assafelovic/gpt-researcher)
-**支持任意大模型提供商，针对各类数据开展深度研究的自主智能体。**
-
-⭐ 31,252 · 🍴 4,341 · 🛠️ Python · 🏷️ Research · 📅 Today · [📈 星标历史](https://star-history.com/#assafelovic/gpt-researcher&Date)
-
-- 自主化深度研究代理
-- 支持多源数据检索与分析
-- 兼容主流大语言模型供应商
-- 自动化生成结构化研究报告
-
 ### <a name="smolagents"></a>[smolagents](https://github.com/huggingface/smolagents)
 **🤗 smolagents：一个让智能体以代码形式思考的极简库。**
 
-⭐ 30,905 · 🍴 3,376 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#huggingface/smolagents&Date)
+⭐ 30,919 · 🍴 3,383 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#huggingface/smolagents&Date)
 
 - 以代码为核心的智能体设计
 - 轻量级且极简的架构实现
@@ -523,7 +473,7 @@
 ### <a name="crush"></a>[crush](https://github.com/charmbracelet/crush)
 **优雅的普惠智能体编程 💘**
 
-⭐ 29,787 · 🍴 2,435 · 🛠️ Go · 🏷️ Coding · 📅 Today · [📈 星标历史](https://star-history.com/#charmbracelet/crush&Date)
+⭐ 29,796 · 🍴 2,437 · 🛠️ Go · 🏷️ Coding · 📅 Today · [📈 星标历史](https://star-history.com/#charmbracelet/crush&Date)
 
 - 智能代理驱动的自动化编程
 - 优雅且极具魅力的界面设计
@@ -533,7 +483,7 @@
 ### <a name="mlflow"></a>[mlflow](https://github.com/mlflow/mlflow)
 **面向智能体、大语言模型及机器学习模型的开源 AI 工程化平台。MLflow 助力各类规模的团队在控制成本及管理模型与数据访问的同时，实现生产级 AI 应用的调试、评估、监控与优化。**
 
-⭐ 29,300 · 🍴 6,764 · 🛠️ Python · 🏷️ MLOps · 📅 Today · [📈 星标历史](https://star-history.com/#mlflow/mlflow&Date)
+⭐ 29,311 · 🍴 6,769 · 🛠️ Python · 🏷️ MLOps · 📅 Today · [📈 星标历史](https://star-history.com/#mlflow/mlflow&Date)
 
 - 开源AI工程平台，支持智能体、大语言模型及机器学习模型
 - 提供生产级AI应用的调试、评估、监控与优化功能
@@ -543,7 +493,7 @@
 ### <a name="kilocode"></a>[kilocode](https://github.com/Kilo-Org/kilocode)
 **Kilo 是一站式智能体工程平台。借助最受欢迎的开源编程智能体，加速构建、发布与迭代。**
 
-⭐ 28,349 · 🍴 3,481 · 🛠️ TypeScript · 🏷️ Coding · 📅 Today · [📈 星标历史](https://star-history.com/#kilo-org/kilocode&Date)
+⭐ 28,362 · 🍴 3,486 · 🛠️ TypeScript · 🏷️ Coding · 📅 Today · [📈 星标历史](https://star-history.com/#kilo-org/kilocode&Date)
 
 - 一站式智能代理工程平台
 - 最受欢迎的开源编程代理
@@ -553,7 +503,7 @@
 ### <a name="openwork"></a>[openwork](https://github.com/different-ai/openwork)
 **Claude Cowork 的开源替代方案（由 opencode 提供支持）**
 
-⭐ 24,828 · 🍴 2,553 · 🛠️ TypeScript · 🏷️ Coding · 📅 Today · [📈 星标历史](https://star-history.com/#different-ai/openwork&Date)
+⭐ 24,833 · 🍴 2,555 · 🛠️ TypeScript · 🏷️ Coding · 📅 Today · [📈 星标历史](https://star-history.com/#different-ai/openwork&Date)
 
 - 开源免费的协作平台
 - Claude Cowork 的理想替代方案
@@ -563,47 +513,57 @@
 ### <a name="opik"></a>[opik](https://github.com/comet-ml/opik)
 **通过全方位追踪、自动化评估与生产级仪表盘，调试、评估并监控大模型应用、RAG 系统及智能体工作流。**
 
-⭐ 23,674 · 🍴 2,058 · 🛠️ Java · 🏷️ Observability · 📅 Today · [📈 星标历史](https://star-history.com/#comet-ml/opik&Date)
+⭐ 23,687 · 🍴 2,065 · 🛠️ Java · 🏷️ Observability · 📅 Today · [📈 星标历史](https://star-history.com/#comet-ml/opik&Date)
 
 - 全面的链路追踪
 - 自动化评估
 - LLM 应用与 RAG 系统监控
 - 生产级可视化仪表盘
 
-### <a name="prime-agent"></a>[prime-agent](https://github.com/PrimeIntellect-ai/prime-agent)
-**面向编程工作流与长时自主任务的自我改进型 RLM 智能体。**
-
-⭐ 23,220 · 🍴 2,547 · 🛠️ Rust · 🏷️ Coding · 📅 Today · [📈 星标历史](https://star-history.com/#PrimeIntellect-ai/prime-agent&Date)
-
-- 自我改进能力，可持续优化自身表现
-- 基于 RLM 架构的智能体
-- 专为编码工作流设计
-- 支持长时间运行的自主任务
-
 ### <a name="ag-ui"></a>[ag-ui](https://github.com/ag-ui-protocol/ag-ui)
 **AG-UI：智能体-用户交互协议。将智能体引入前端应用。**
 
-⭐ 23,139 · 🍴 2,054 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#ag-ui-protocol/ag-ui&Date)
+⭐ 23,489 · 🍴 2,071 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#ag-ui-protocol/ag-ui&Date)
 
 - 智能体与用户交互协议
 - 前端应用无缝集成
 - 标准化交互规范
 - 增强 AI 代理交互体验
 
+### <a name="prime-agent"></a>[prime-agent](https://github.com/PrimeIntellect-ai/prime-agent)
+**面向编程工作流与长时自主任务的自我改进型 RLM 智能体。**
+
+⭐ 23,252 · 🍴 2,549 · 🛠️ Rust · 🏷️ Coding · 📅 Today · [📈 星标历史](https://star-history.com/#PrimeIntellect-ai/prime-agent&Date)
+
+- 自我改进能力，可持续优化自身表现
+- 基于 RLM 架构的智能体
+- 专为编码工作流设计
+- 支持长时间运行的自主任务
+
 ### <a name="openjarvis"></a>[OpenJarvis](https://github.com/open-jarvis/OpenJarvis)
 **个人 AI，部署于个人设备。**
 
-⭐ 22,873 · 🍴 5,673 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#open-jarvis/OpenJarvis&Date)
+⭐ 23,062 · 🍴 5,737 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#open-jarvis/OpenJarvis&Date)
 
 - 个人化AI助手
 - 本地化设备运行
 - 严密的隐私保护
 - 跨设备集成支持
 
+### <a name="adk-python"></a>[adk-python](https://github.com/google/adk-python)
+**开源、代码优先的 Python 工具包，助力灵活、可控地构建、评估与部署高级 AI 智能体。**
+
+⭐ 22,758 · 🍴 4,591 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#google/adk-python&Date)
+
+- 开源且代码优先的 Python 工具包
+- 支持复杂 AI 智能体的构建、评估与部署
+- 提供高度的开发灵活性与控制力
+- 专注于 AI Agent 全生命周期的开发流程
+
 ### <a name="pydantic-ai"></a>[pydantic-ai](https://github.com/pydantic/pydantic-ai)
 **Python 如何做 AI。智能体、实时语音、图像生成、嵌入向量。每个模型、每个接口，端到端类型安全。**
 
-⭐ 21,806 · 🍴 3,512 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#pydantic/pydantic-ai&Date)
+⭐ 21,839 · 🍴 3,522 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#pydantic/pydantic-ai&Date)
 
 - AI 智能体开发
 - 实时语音与图像生成
@@ -613,27 +573,17 @@
 ### <a name="agent-zero"></a>[agent-zero](https://github.com/agent0ai/agent-zero)
 **Agent Zero AI 框架**
 
-⭐ 20,191 · 🍴 3,932 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#agent0ai/agent-zero&Date)
+⭐ 20,198 · 🍴 3,929 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#agent0ai/agent-zero&Date)
 
 - 全能型自主智能体框架
 - 具备自我改进与学习能力
 - 支持多智能体协作与通信
 - 强大的工具集成与代码执行
 
-### <a name="eliza"></a>[eliza](https://github.com/elizaOS/eliza)
-**开源智能体操作系统**
-
-⭐ 19,997 · 🍴 5,923 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#elizaOS/eliza&Date)
-
-- 多平台集成（支持 Discord、Twitter 和 Telegram 等）
-- 强大的插件系统与可扩展性
-- 自主记忆管理（支持 RAG 与长期记忆）
-- 支持多种大语言模型（LLMs）与本地模型
-
 ### <a name="opensandbox"></a>[OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)
 **安全、高效、可扩展的 AI 智能体沙箱运行时。**
 
-⭐ 18,532 · 🍴 1,863 · 🛠️ Go · 🏷️ Sandbox · 📅 Today · [📈 星标历史](https://star-history.com/#alibaba/OpenSandbox&Date)
+⭐ 18,544 · 🍴 1,867 · 🛠️ Go · 🏷️ Sandbox · 📅 Today · [📈 星标历史](https://star-history.com/#alibaba/OpenSandbox&Date)
 
 - 安全可靠
 - 高效快速
@@ -643,37 +593,37 @@
 ### <a name="qm"></a>[qm](https://github.com/yc-software/qm)
 **面向团队的多人智能体框架**
 
-⭐ 16,685 · 🍴 2,066 · 🛠️ TypeScript · 🏷️ Agent Platform · 📅 Today · [📈 星标历史](https://star-history.com/#yc-software/qm&Date)
+⭐ 16,686 · 🍴 2,067 · 🛠️ TypeScript · 🏷️ Agent Platform · 📅 Today · [📈 星标历史](https://star-history.com/#yc-software/qm&Date)
 
 - 支持多智能体并行协作与编排
 - 为团队提供共享的智能体运行环境
 - 统一的任务分配与调度管理
 - 实时会话监控与状态同步
 
-### <a name="eigent"></a>[eigent](https://github.com/eigent-ai/eigent)
-**Eigent:Claude Cowork 的开源免费替代方案**
-
-⭐ 16,039 · 🍴 1,896 · 🛠️ TypeScript · 🏷️ Agent Platform · 📅 Today · [📈 星标历史](https://star-history.com/#eigent-ai/eigent&Date)
-
-- 开源免费的 AI 智能体工具
-- Claude Cowork 的开源替代方案
-- 多智能体协作，自动拆解并执行复杂任务
-- 支持本地部署，保障数据隐私与安全
-
 ### <a name="agent-orchestrator"></a>[agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator)
 **规划、运行并监督智能体集群，从任务到 PR 合并全程掌控。桌面端（macOS、Windows、Linux）+ iPhone 与 Android 应用。支持 Claude Code、Codex 等 35+ 编程智能体。**
 
-⭐ 16,024 · 🍴 2,177 · 🛠️ TypeScript · 🏷️ Multi-Agent · 📅 Today · [📈 星标历史](https://star-history.com/#ComposioHQ/agent-orchestrator&Date)
+⭐ 16,048 · 🍴 2,182 · 🛠️ TypeScript · 🏷️ Multi-Agent · 📅 Today · [📈 星标历史](https://star-history.com/#ComposioHQ/agent-orchestrator&Date)
 
 - 规划、运行和监督智能体集群，从任务到合并PR的全流程管理
 - 支持macOS、Windows、Linux桌面端及iPhone和Android移动应用
 - 支持Claude Code、Codex及35+编程智能体
 - 多智能体并行调度与实时监督
 
+### <a name="eigent"></a>[eigent](https://github.com/eigent-ai/eigent)
+**Eigent:Claude Cowork 的开源免费替代方案**
+
+⭐ 16,045 · 🍴 1,895 · 🛠️ TypeScript · 🏷️ Agent Platform · 📅 Today · [📈 星标历史](https://star-history.com/#eigent-ai/eigent&Date)
+
+- 开源免费的 AI 智能体工具
+- Claude Cowork 的开源替代方案
+- 多智能体协作，自动拆解并执行复杂任务
+- 支持本地部署，保障数据隐私与安全
+
 ### <a name="e2b"></a>[E2B](https://github.com/e2b-dev/E2B)
 **面向企业级智能体、集成实战工具的开源安全环境。**
 
-⭐ 15,301 · 🍴 1,226 · 🛠️ Python · 🏷️ Sandbox · 📅 Today · [📈 星标历史](https://star-history.com/#e2b-dev/E2B&Date)
+⭐ 15,312 · 🍴 1,227 · 🛠️ Python · 🏷️ Sandbox · 📅 Today · [📈 星标历史](https://star-history.com/#e2b-dev/E2B&Date)
 
 - 开源
 - 安全沙箱环境
@@ -683,37 +633,17 @@
 ### <a name="browseros"></a>[BrowserOS](https://github.com/browseros-ai/BrowserOS)
 **🌐 专为您的智能体打造的浏览器！**
 
-⭐ 14,747 · 🍴 1,615 · 🛠️ Rust · 🏷️ Browser Agent · 📅 Today · [📈 星标历史](https://star-history.com/#browseros-ai/BrowserOS&Date)
+⭐ 14,764 · 🍴 1,617 · 🛠️ Rust · 🏷️ Browser Agent · 📅 Today · [📈 星标历史](https://star-history.com/#browseros-ai/BrowserOS&Date)
 
 - 为AI智能体打造的专用浏览器
 - 支持智能体自动化执行网页操作任务
 - 本地运行AI模型，注重隐私保护
 - 基于Chromium内核，兼容Chrome扩展生态
 
-### <a name="mimo-code"></a>[MiMo-Code](https://github.com/XiaomiMiMo/MiMo-Code)
-**MiMo Code：模型与智能体协同演进**
-
-⭐ 13,813 · 🍴 1,484 · 🛠️ TypeScript · 🏷️ Coding · 📅 Today · [📈 星标历史](https://star-history.com/#XiaomiMiMo/MiMo-Code&Date)
-
-- 模型与智能体协同演化
-- 自动化代码生成与迭代
-- 闭环自我优化机制
-- 高效的智能体协作框架
-
-### <a name="presidio"></a>[presidio](https://github.com/data-privacy-stack/presidio)
-**开源框架，用于在文本、图像及结构化数据中检测、删除、掩码和匿名化敏感数据（PII）。支持自然语言处理（NLP）、模式匹配及可自定义的处理流水线。**
-
-⭐ 12,407 · 🍴 1,537 · 🛠️ Python · 🏷️ Cybersecurity · 📅 Today · [📈 星标历史](https://star-history.com/#data-privacy-stack/presidio&Date)
-
-- 开源框架，用于检测、编辑、掩码和匿名化敏感数据（PII）
-- 支持处理文本、图像和结构化数据
-- 结合自然语言处理（NLP）和模式匹配技术
-- 提供可自定义的处理管道
-
 ### <a name="praisonai"></a>[PraisonAI](https://github.com/MervinPraison/PraisonAI)
 **面向 AI 智能体团队的开源 Python 框架。可运行于 Telegram、Discord、Slack 或 WhatsApp，支持定时调度与消费上限设置，亦可在本地计算机上完全离线运行。**
 
-⭐ 10,560 · 🍴 1,743 · 🛠️ Python · 🏷️ Multi-Agent · 📅 Today · [📈 星标历史](https://star-history.com/#MervinPraison/PraisonAI&Date)
+⭐ 10,564 · 🍴 1,741 · 🛠️ Python · 🏷️ Multi-Agent · 📅 Today · [📈 星标历史](https://star-history.com/#MervinPraison/PraisonAI&Date)
 
 - 开源Python框架,用于构建AI智能体团队
 - 支持在Telegram、Discord、Slack或WhatsApp中运行
@@ -723,57 +653,87 @@
 ### <a name="local-deep-research"></a>[local-deep-research](https://github.com/LearningCircuit/local-deep-research)
 **SimpleQA 准确率约 95%（如 3090 运行 Qwen3.6-27B）。支持所有本地及云端大模型（llama.cpp、Ollama、Google 等）。集成 10+ 搜索引擎（arXiv、PubMed 及私有文档）。全程本地化与加密。**
 
-⭐ 9,836 · 🍴 1,025 · 🛠️ Python · 🏷️ Research · 📅 Today · [📈 星标历史](https://star-history.com/#LearningCircuit/local-deep-research&Date)
+⭐ 9,850 · 🍴 1,039 · 🛠️ Python · 🏷️ Research · 📅 Today · [📈 星标历史](https://star-history.com/#LearningCircuit/local-deep-research&Date)
 
 - SimpleQA 准确率高达约 95%
 - 支持所有本地及云端大模型
 - 集成 10+ 搜索引擎及私有文档库
 - 全本地运行且数据加密
 
+### <a name="openresearch"></a>[OpenResearch](https://github.com/alphaXiv/OpenResearch)
+**将编码智能体转变为研究智能体**
+
+⭐ 8,885 · 🍴 645 · 🛠️ Rust · 🏷️ Research · 📅 Today · [📈 星标历史](https://star-history.com/#alphaXiv/OpenResearch&Date)
+
+- 将编程智能体转化为研究智能体
+- 自动化信息检索与文献收集
+- 智能分析与研究报告生成
+- 复用现有编程智能体基础设施
+
 ### <a name="bb"></a>[bb](https://github.com/get-bb/bb)
 **自我构建的智能体 IDE**
 
-⭐ 6,910 · 🍴 988 · 🛠️ TypeScript · 🏷️ Multi-Agent · 📅 Today · [📈 星标历史](https://star-history.com/#get-bb/bb&Date)
+⭐ 6,940 · 🍴 988 · 🛠️ TypeScript · 🏷️ Multi-Agent · 📅 Today · [📈 星标历史](https://star-history.com/#get-bb/bb&Date)
 
 - 智能体自我构建与迭代进化
 - 一体化智能体集成开发环境
 - 自动化代码生成与优化
 - 人机协作无缝开发体验
 
+### <a name="agency-swarm"></a>[agency-swarm](https://github.com/VRSEN/agency-swarm)
+**高可靠多智能体编排框架**
+
+⭐ 4,663 · 🍴 1,062 · 🛠️ Python · 🏷️ Multi-Agent · 📅 Today · [📈 星标历史](https://star-history.com/#VRSEN/agency-swarm&Date)
+
+- 可靠的多智能体编排框架
+- 分层代理通信架构
+- 自动化的状态与对话管理
+- 灵活的工具集成与自定义扩展
+
 ### <a name="openscience"></a>[openscience](https://github.com/synthetic-sciences/openscience)
 **面向科学研究的开源 AI 工作台**
 
-⭐ 4,495 · 🍴 565 · 🛠️ TypeScript · 🏷️ Research · 📅 Today · [📈 星标历史](https://star-history.com/#synthetic-sciences/OpenScience&Date)
+⭐ 4,501 · 🍴 565 · 🛠️ TypeScript · 🏷️ Research · 📅 Today · [📈 星标历史](https://star-history.com/#synthetic-sciences/OpenScience&Date)
 
 - 开源透明，可自由定制与扩展
 - AI驱动的智能科研辅助
 - 一体化科学研究工作台
 - 支持多学科数据分析与协作
 
-### <a name="openintelligentui"></a>[OpenIntelligentUI](https://github.com/CopilotKit/OpenIntelligentUI)
-**开源生成式 UI 框架**
-
-⭐ 4,463 · 🍴 458 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#CopilotKit/OpenIntelligentUI&Date)
-
-- 开源生成式UI框架
-- AI驱动的智能界面生成
-- 灵活可扩展的组件架构
-- 快速构建动态用户界面
-
 ### <a name="fx"></a>[fx](https://github.com/vercel-labs/fx)
 **类 Unix 编码智能体**
 
-⭐ 4,390 · 🍴 516 · 🛠️ Zig · 🏷️ Coding · 📅 Today · [📈 星标历史](https://star-history.com/#vercel-labs/fx&Date)
+⭐ 4,396 · 🍴 515 · 🛠️ Zig · 🏷️ Coding · 📅 Today · [📈 星标历史](https://star-history.com/#vercel-labs/fx&Date)
 
 - 遵循 Unix 哲学，专注做好单一任务
 - 支持管道操作，可与其他命令行工具组合使用
 - AI 驱动的代码生成、编辑与重构能力
 - 轻量级终端界面，无缝集成现有开发工作流
 
+### <a name="langroid"></a>[langroid](https://github.com/langroid/langroid)
+**通过多智能体编程驾驭大语言模型**
+
+⭐ 4,159 · 🍴 445 · 🛠️ Python · 🏷️ Multi-Agent · 📅 Today · [📈 星标历史](https://star-history.com/#langroid/langroid&Date)
+
+- 多智能体编程范式
+- 任务编排与协作机制
+- 灵活的状态管理
+- 高度模块化与可扩展性
+
+### <a name="agent-toolkit-for-aws"></a>[agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws)
+**AWS 官方支持的 MCP 服务器、技能和插件，助力 AI 智能体在 AWS 上构建**
+
+⭐ 3,849 · 🍴 532 · 🛠️ Python · 🏷️ Skills · 📅 Today · [📈 星标历史](https://star-history.com/#aws/agent-toolkit-for-aws&Date)
+
+- AWS官方支持运维的MCP服务器
+- 提供开箱即用的AI代理技能
+- 包含丰富的插件扩展生态
+- 帮助AI代理高效地在AWS上构建应用
+
 ### <a name="sol-pi"></a>[SoL-Pi](https://github.com/NVlabs/SoL-Pi)
 **SoL-Pi：扩展自动研究循环，构建高效智能体框架**
 
-⭐ 3,756 · 🍴 307 · 🛠️ Python · 🏷️ Coding · 📅 Today · [📈 星标历史](https://star-history.com/#NVlabs/SoL-Pi&Date)
+⭐ 3,754 · 🍴 307 · 🛠️ Python · 🏷️ Coding · 📅 Today · [📈 星标历史](https://star-history.com/#NVlabs/SoL-Pi&Date)
 
 - 自动化研究循环：系统能够自主执行端到端的研究迭代流程，无需人工干预
 - 大规模可扩展性：支持并行扩展多个自动研究循环，提升研究产出效率
@@ -783,7 +743,7 @@
 ### <a name="goclaw"></a>[goclaw](https://github.com/nextlevelbuilder/goclaw)
 **GoClaw - 基于 Go 语言重构的 OpenClaw，集成多租户隔离、五层安全防护与原生并发能力。在确保安全的前提下，实现 AI 智能体团队的大规模部署。**
 
-⭐ 3,741 · 🍴 1,113 · 🛠️ Go · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#nextlevelbuilder/goclaw&Date)
+⭐ 3,743 · 🍴 1,114 · 🛠️ Go · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#nextlevelbuilder/goclaw&Date)
 
 - 多租户隔离
 - 5层安全防护
@@ -793,7 +753,7 @@
 ### <a name="moltis"></a>[moltis](https://github.com/moltis-org/moltis)
 **基于 Rust 构建的安全持久化个人智能体服务器。单一二进制文件，支持沙箱化执行、多供应商大语言模型、语音、记忆，集成 Telegram、WhatsApp、Discord、Teams 及 MCP 工具。原生安全设计，运行于自有硬件。**
 
-⭐ 3,025 · 🍴 373 · 🛠️ Rust · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#moltis-org/moltis&Date)
+⭐ 3,029 · 🍴 373 · 🛠️ Rust · 🏷️ Agent Framework · 📅 Today · [📈 星标历史](https://star-history.com/#moltis-org/moltis&Date)
 
 - 基于 Rust 构建的高安全性持久化个人代理服务器
 - 支持多种 LLM 供应商、语音交互与持久化记忆功能
@@ -803,22 +763,12 @@
 ### <a name="polystrata"></a>[PolyStrata](https://github.com/simplexai-labs/PolyStrata)
 **在个人电脑上运行大型 AI 模型：通过 Strata 引擎运行 Qwen3.8-Flash-Next，并通过专为 PolyStrata 打造的第二引擎运行 GLM 5.3 Flash、DeepSeek V4 Flash、LFM2.5、Qwen3.6、Ornith 1.5、Gemma 4、Tiel Coder 与 MiniCPM-V。支持 Windows 与 Linux 一键安装，并在本地主机提供 OpenAI/Anthropic API。**
 
-⭐ 2,941 · 🍴 402 · 🛠️ C++ · 🏷️ LLM Runtime · 📅 Today · [📈 星标历史](https://star-history.com/#VecSzn/PolyStrata&Date)
+⭐ 2,997 · 🍴 410 · 🛠️ C++ · 🏷️ LLM Runtime · 📅 Today · [📈 星标历史](https://star-history.com/#VecSzn/PolyStrata&Date)
 
 - 在个人电脑上本地运行大型AI模型
 - 双引擎支持多种主流模型，包括Qwen、GLM、DeepSeek、Gemma等
 - 支持Windows和Linux一键安装
 - 本地提供OpenAI/Anthropic兼容API
-
-### <a name="tokenwise"></a>[TokenWise](https://github.com/HKUDS/TokenWise)
-**TokenWise：自演化上下文，Token 节省高达 50%**
-
-⭐ 2,308 · 🍴 273 · 🛠️ TypeScript · 🏷️ Coding · 📅 Today · [📈 星标历史](https://star-history.com/#HKUDS/FastCode&Date)
-
-- 自我进化的上下文管理机制
-- 最多可节省50%的Token用量
-- 自动压缩并优化上下文内容
-- 持续学习以提升提示效率
 
 ### <a name="cccc"></a>[cccc](https://github.com/ChesterRa/cccc)
 **像群聊一样协调你的编码智能体——已读回执、送达追踪，用手机即可远程操作。一次 pip install，零基础设施。面向生产环境的 7×24 小时工作流编排器。**
@@ -829,6 +779,16 @@
 - 通过手机即可远程操作和管理代理任务
 - 一次 pip 安装即可使用，零基础设施依赖
 - 面向生产环境的编排器，支持 7x24 小时不间断工作流
+
+### <a name="agent-control-standard"></a>[agent-control-standard](https://github.com/GenAI-Security-Project/agent-control-standard)
+**运行时智能体控制的开放标准——跨 AI 智能体框架的声明式钩子、策略执行与可观测性。**
+
+⭐ 312 · 🍴 108 · 🛠️ Python · 🏷️ Cybersecurity · 📅 Today · [📈 星标历史](https://star-history.com/#GenAI-Security-Project/agent-control-standard&Date)
+
+- 开放标准：面向运行时 AI Agent 控制的统一开放标准
+- 声明式钩子：通过 declarative hooks 实现灵活的代理行为控制
+- 策略强制执行：内置策略执行机制，确保代理运行符合规范
+- 跨框架可观测性：支持跨多种 AI Agent 框架的统一可观测性管理
 
 ### <a name="langsmith-cli"></a>[langsmith-cli](https://github.com/langchain-ai/langsmith-cli)
 **以 Coding Agent 为先的 LangSmith 交互 CLI。**
@@ -850,20 +810,10 @@
 - 自动化工作流程
 - 提供文档、应用套件和更新说明
 
-### <a name="e2e-skills"></a>[e2e-skills](https://github.com/voidmatcha/e2e-skills)
-**找出在应用故障时仍能通过的 Playwright 与 Cypress 测试。提供智能体技能、免费扫描器及 GitHub Action。**
-
-⭐ 31 · 🍴 4 · 🛠️ Python · 🏷️ Skills · 📅 Today · [📈 星标历史](https://star-history.com/#voidmatcha/e2e-skills&Date)
-
-- 检测在应用损坏时仍能通过的 Playwright 测试
-- 检测在应用损坏时仍能通过的 Cypress 测试
-- 提供 AI Agent 技能
-- 免费扫描器并集成 GitHub Action
-
 ### <a name="superpowers"></a>[superpowers](https://github.com/obra/superpowers)
 **一套行之有效的智能体技能框架与软件开发方法论。**
 
-⭐ 340,972 · 🍴 30,344 · 🛠️ Shell · 🏷️ Skills · 📅 1d · [📈 星标历史](https://star-history.com/#obra/superpowers&Date)
+⭐ 341,424 · 🍴 30,375 · 🛠️ Shell · 🏷️ Skills · 📅 2d · [📈 星标历史](https://star-history.com/#obra/superpowers&Date)
 
 - 代理式技能框架：为AI编程助手提供可复用的技能模块
 - 内置完整软件开发方法论：涵盖头脑风暴、规划、TDD与调试
@@ -873,27 +823,47 @@
 ### <a name="deepseek-harness"></a>[deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)
 **DeepSeek Harness：万物皆插件。**
 
-⭐ 297,686 · 🍴 37,491 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 2d · [📈 星标历史](https://star-history.com/#deepseek-ai/deepseek-harness&Date)
+⭐ 298,048 · 🍴 37,562 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 3d · [📈 星标历史](https://star-history.com/#deepseek-ai/deepseek-harness&Date)
 
 - 插件化架构：所有功能均以插件形式实现
 - 万物皆插件的设计理念，高度灵活可定制
 - 模块化设计，易于扩展和维护
 - 深度集成 DeepSeek 模型能力
 
-### <a name="cli-anything"></a>[CLI-Anything](https://github.com/HKUDS/CLI-Anything)
-**CLI-Anything：让所有软件实现智能体原生化 -- CLI-Hub: https://clianything.cc/**
+### <a name="open-webui"></a>[open-webui](https://github.com/open-webui/open-webui)
+**用户友好型 AI 界面（支持 Ollama、OpenAI API 等）**
 
-⭐ 74,818 · 🍴 6,869 · 🛠️ Python · 🏷️ Tool Integration · 📅 29d · [📈 星标历史](https://star-history.com/#HKUDS/CLI-Anything&Date)
+⭐ 161,613 · 🍴 23,433 · 🛠️ Svelte · 🏷️ Chat Interface · 📅 1d · [📈 星标历史](https://star-history.com/#open-webui/open-webui&Date)
 
-- 将现有软件转化为 Agent 原生应用
-- 提供丰富的 CLI-Hub 资源库
-- 赋能 AI Agent 跨平台操控各类软件
-- 简化大模型与复杂软件的集成与自动化
+- 用户友好的交互界面
+- 支持多种模型后端（如 Ollama 和 OpenAI API）
+- 完全本地化部署，保障数据隐私
+- 支持 RAG 检索增强生成与多用户管理
+
+### <a name="agent-skills"></a>[agent-skills](https://github.com/addyosmani/agent-skills)
+**面向 AI 编码智能体的生产级工程技能**
+
+⭐ 125,973 · 🍴 13,131 · 🛠️ JavaScript · 🏷️ Skills · 📅 1d · [📈 星标历史](https://star-history.com/#addyosmani/agent-skills&Date)
+
+- 提供生产级工程技能，确保代码符合工业标准
+- 专为AI编程智能体设计，即插即用
+- 模块化技能库，便于扩展与复用
+- 内置最佳实践与标准化开发工作流
+
+### <a name="strix"></a>[strix](https://github.com/usestrix/strix)
+**开源 AI 渗透测试工具，助力发现并修复应用漏洞。**
+
+⭐ 81,400 · 🍴 9,546 · 🛠️ Python · 🏷️ Cybersecurity · 📅 1d · [📈 星标历史](https://star-history.com/#usestrix/strix&Date)
+
+- 开源 AI 渗透测试工具
+- 自动发现应用程序漏洞
+- 提供漏洞修复方案
+- 提升应用系统安全性
 
 ### <a name="openinterpreter"></a>[openinterpreter](https://github.com/openinterpreter/openinterpreter)
 **面向 Kimi K3.1、GLM 5.3 等开放模型的编程智能体**
 
-⭐ 69,101 · 🍴 5,957 · 🛠️ Rust · 🏷️ Computer Control · 📅 5d · [📈 星标历史](https://star-history.com/#openinterpreter/open-interpreter&Date)
+⭐ 69,110 · 🍴 5,957 · 🛠️ Rust · 🏷️ Computer Control · 📅 6d · [📈 星标历史](https://star-history.com/#openinterpreter/open-interpreter&Date)
 
 - AI编程智能体，可自动编写与执行代码
 - 支持开源大语言模型
@@ -903,47 +873,67 @@
 ### <a name="llama_index"></a>[llama_index](https://github.com/run-llama/llama_index)
 **LlamaIndex 是面向 AI 的文档处理平台**
 
-⭐ 53,308 · 🍴 8,857 · 🛠️ Python · 🏷️ RAG · 📅 2d · [📈 星标历史](https://star-history.com/#run-llama/llama_index&Date)
+⭐ 53,316 · 🍴 8,869 · 🛠️ Python · 🏷️ RAG · 📅 3d · [📈 星标历史](https://star-history.com/#run-llama/llama_index&Date)
 
 - 支持多种数据源连接器，可轻松导入API、PDF、数据库等数据
 - 将非结构化文档转换为可查询的向量索引结构
 - 提供强大的检索增强生成（RAG）能力
 - 内置多种查询引擎，支持语义搜索、问答与摘要
 
+### <a name="langgraph"></a>[langgraph](https://github.com/langchain-ai/langgraph)
+**构建高韧性智能体。**
+
+⭐ 46,574 · 🍴 8,126 · 🛠️ Python · 🏷️ Agent Orchestration · 📅 1d · [📈 星标历史](https://star-history.com/#langchain-ai/langgraph&Date)
+
+- 支持循环图结构
+- 细粒度的状态管理
+- 内置持久化与检查点机制
+- 多智能体编排与协作
+
 ### <a name="openhuman"></a>[openhuman](https://github.com/tinyhumansai/openhuman)
 **最快、最经济、最高效的开源智能体框架。一台 10 美元的 VPS 即可运行 500 多个智能体。**
 
-⭐ 43,247 · 🍴 4,249 · 🛠️ Rust · 🏷️ Agent Framework · 📅 4d · [📈 星标历史](https://star-history.com/#tinyhumansai/openhuman&Date)
+⭐ 43,264 · 🍴 4,250 · 🛠️ Rust · 🏷️ Agent Framework · 📅 5d · [📈 星标历史](https://star-history.com/#tinyhumansai/openhuman&Date)
 
 - 最快的开源智能体框架
 - 成本最低且运行高效
 - 支持在10美元VPS上运行500多个智能体
 - 完全开源的代理工具
 
-### <a name="qwenpaw"></a>[QwenPaw](https://github.com/agentscope-ai/QwenPaw)
-**个人 AI 助手：安装便捷，支持本地及云端部署；适配多端聊天应用，具备高度可扩展性。**
-
-⭐ 38,553 · 🍴 3,379 · 🛠️ Python · 🏷️ Agent Framework · 📅 2d · [📈 星标历史](https://star-history.com/#agentscope-ai/CoPaw&Date)
-
-- 个人 AI 助手
-- 安装部署简便
-- 支持本地或云端部署
-- 多平台支持与易扩展性
-
 ### <a name="pentagi"></a>[pentagi](https://github.com/vxcontrol/pentagi)
 **能够执行复杂渗透测试任务的全自主 AI 智能体系统。**
 
-⭐ 36,577 · 🍴 6,047 · 🛠️ Go · 🏷️ Cybersecurity · 📅 12d · [📈 星标历史](https://star-history.com/#vxcontrol/pentagi&Date)
+⭐ 36,621 · 🍴 6,057 · 🛠️ Go · 🏷️ Cybersecurity · 📅 13d · [📈 星标历史](https://star-history.com/#vxcontrol/pentagi&Date)
 
 - 全自主 AI 智能体系统
 - 自动化执行复杂渗透测试
 - 端到端任务处理能力
 - 智能决策与安全评估
 
+### <a name="graphiti"></a>[graphiti](https://github.com/getzep/graphiti)
+**为 AI 智能体构建实时知识图谱**
+
+⭐ 33,714 · 🍴 3,499 · 🛠️ Python · 🏷️ Agent Memory · 📅 1d · [📈 星标历史](https://star-history.com/#getzep/graphiti&Date)
+
+- 实时增量构建和更新知识图谱，无需批量重算
+- 采用双时态数据模型，追踪实体关系随时间的变化
+- 支持混合检索，结合语义搜索、关键词匹配与图遍历
+- 为AI智能体提供持久化动态记忆与上下文管理
+
+### <a name="gpt-researcher"></a>[gpt-researcher](https://github.com/assafelovic/gpt-researcher)
+**支持任意大模型提供商，针对各类数据开展深度研究的自主智能体。**
+
+⭐ 31,264 · 🍴 4,347 · 🛠️ Python · 🏷️ Research · 📅 1d · [📈 星标历史](https://star-history.com/#assafelovic/gpt-researcher&Date)
+
+- 自主化深度研究代理
+- 支持多源数据检索与分析
+- 兼容主流大语言模型供应商
+- 自动化生成结构化研究报告
+
 ### <a name="picoclaw"></a>[picoclaw](https://github.com/sipeed/picoclaw)
 **轻量、极速、随处部署——自动化繁琐任务，释放无限创意。**
 
-⭐ 30,220 · 🍴 4,340 · 🛠️ Go · 🏷️ Agent Framework · 📅 23d · [📈 星标历史](https://star-history.com/#sipeed/picoclaw&Date)
+⭐ 30,221 · 🍴 4,342 · 🛠️ Go · 🏷️ Agent Framework · 📅 24d · [📈 星标历史](https://star-history.com/#sipeed/picoclaw&Date)
 
 - 体积小巧
 - 运行极速
@@ -953,7 +943,7 @@
 ### <a name="skillspector"></a>[SkillSpector](https://github.com/NVIDIA/SkillSpector)
 **AI 智能体技能安全扫描器。在安装 Claude Code、Codex 及 MCP 技能前，检测其中的漏洞、恶意模式、安全风险、提示词注入、数据外泄及供应链风险。**
 
-⭐ 30,079 · 🍴 2,769 · 🛠️ Python · 🏷️ Cybersecurity · 📅 1d · [📈 星标历史](https://star-history.com/#NVIDIA/SkillSpector&Date)
+⭐ 30,170 · 🍴 2,776 · 🛠️ Python · 🏷️ Cybersecurity · 📅 2d · [📈 星标历史](https://star-history.com/#NVIDIA/SkillSpector&Date)
 
 - 检测AI代理技能中的漏洞与恶意模式
 - 识别提示注入与数据外泄等安全风险
@@ -963,7 +953,7 @@
 ### <a name="haystack"></a>[haystack](https://github.com/deepset-ai/haystack)
 **开源 AI 编排框架，旨在构建上下文工程化、生产级的大语言模型应用。支持设计模块化流水线与智能体工作流，实现对检索、路由、记忆和生成的精准控制。适用于可扩展智能体、RAG、多模态应用、语义搜索及对话系统。**
 
-⭐ 27,282 · 🍴 3,624 · 🛠️ Python · 🏷️ RAG · 📅 1d · [📈 星标历史](https://star-history.com/#deepset-ai/haystack&Date)
+⭐ 27,291 · 🍴 3,635 · 🛠️ Python · 🏷️ RAG · 📅 2d · [📈 星标历史](https://star-history.com/#deepset-ai/haystack&Date)
 
 - 开源AI编排框架
 - 模块化流水线与智能体工作流
@@ -973,27 +963,17 @@
 ### <a name="skills"></a>[skills](https://github.com/google/skills)
 **面向 Google 产品与技术的智能体技能**
 
-⭐ 26,295 · 🍴 2,180 · 🛠️ Python · 🏷️ Skills · 📅 1d · [📈 星标历史](https://star-history.com/#google/skills&Date)
+⭐ 26,362 · 🍴 2,191 · 🛠️ Python · 🏷️ Skills · 📅 2d · [📈 星标历史](https://star-history.com/#google/skills&Date)
 
 - 模块化封装，技能独立且可复用
 - 与Google产品和技术深度集成
 - 支持自定义扩展新技能
 - 支持自动发现与动态调用
 
-### <a name="adk-python"></a>[adk-python](https://github.com/google/adk-python)
-**开源、代码优先的 Python 工具包，助力灵活、可控地构建、评估与部署高级 AI 智能体。**
-
-⭐ 22,738 · 🍴 4,584 · 🛠️ Python · 🏷️ Agent Framework · 📅 1d · [📈 星标历史](https://star-history.com/#google/adk-python&Date)
-
-- 开源且代码优先的 Python 工具包
-- 支持复杂 AI 智能体的构建、评估与部署
-- 提供高度的开发灵活性与控制力
-- 专注于 AI Agent 全生命周期的开发流程
-
 ### <a name="db-gpt"></a>[DB-GPT](https://github.com/eosphoros-ai/DB-GPT)
 **开源可控数据智能体产品**
 
-⭐ 20,428 · 🍴 3,067 · 🛠️ Python · 🏷️ Data · 📅 3d · [📈 星标历史](https://star-history.com/#eosphoros-ai/DB-GPT&Date)
+⭐ 20,428 · 🍴 3,069 · 🛠️ Python · 🏷️ Data · 📅 4d · [📈 星标历史](https://star-history.com/#eosphoros-ai/DB-GPT&Date)
 
 - 开源可控的数据智能体框架，支持100%私有化部署，确保数据安全不泄露
 - 内置Text2SQL能力，支持自然语言到SQL的智能转换与数据查询
@@ -1003,17 +983,27 @@
 ### <a name="owl"></a>[owl](https://github.com/camel-ai/owl)
 **🦉 OWL：通过优化劳动力学习，在现实世界任务自动化中提供通用多智能体协助**
 
-⭐ 20,204 · 🍴 2,283 · 🛠️ Python · 🏷️ Multi-Agent · 📅 5d · [📈 星标历史](https://star-history.com/#camel-ai/owl&Date)
+⭐ 20,206 · 🍴 2,284 · 🛠️ Python · 🏷️ Multi-Agent · 📅 6d · [📈 星标历史](https://star-history.com/#camel-ai/owl&Date)
 
 - 多智能体协作系统，支持多个AI智能体协同完成复杂任务
 - 真实世界任务自动化，可处理实际应用场景中的各类工作
 - 优化的劳动力学习机制，持续提升智能体执行效率
 - 通用任务辅助能力，覆盖信息检索、文档处理、代码编写等多种场景
 
+### <a name="eliza"></a>[eliza](https://github.com/elizaOS/eliza)
+**开源智能体操作系统**
+
+⭐ 20,002 · 🍴 5,921 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 1d · [📈 星标历史](https://star-history.com/#elizaOS/eliza&Date)
+
+- 多平台集成（支持 Discord、Twitter 和 Telegram 等）
+- 强大的插件系统与可扩展性
+- 自主记忆管理（支持 RAG 与长期记忆）
+- 支持多种大语言模型（LLMs）与本地模型
+
 ### <a name="camel"></a>[camel](https://github.com/camel-ai/camel)
 **🐫 CAMEL：首个且最佳的多智能体框架。探索智能体规模法则。https://www.camel-ai.org**
 
-⭐ 18,145 · 🍴 2,187 · 🛠️ Python · 🏷️ Multi-Agent · 📅 3d · [📈 星标历史](https://star-history.com/#camel-ai/camel&Date)
+⭐ 18,148 · 🍴 2,187 · 🛠️ Python · 🏷️ Multi-Agent · 📅 4d · [📈 星标历史](https://star-history.com/#camel-ai/camel&Date)
 
 - 首个多智能体框架
 - 探索智能体规模法则
@@ -1023,7 +1013,7 @@
 ### <a name="freetoken"></a>[FreeToken](https://github.com/FlashML-org/FreeToken)
 **FreeToken 将数据中心级模型服务带入桌面端，助您本地快速高效地运行超大规模模型。**
 
-⭐ 18,098 · 🍴 1,797 · 🛠️ Python · 🏷️ LLM Runtime · 📅 1d · [📈 星标历史](https://star-history.com/#FlashML-org/FreeToken&Date)
+⭐ 18,121 · 🍴 1,798 · 🛠️ Python · 🏷️ LLM Runtime · 📅 2d · [📈 星标历史](https://star-history.com/#FlashML-org/FreeToken&Date)
 
 - 将数据中心级模型服务带到桌面端
 - 本地运行超大规模模型
@@ -1033,7 +1023,7 @@
 ### <a name="deepcode"></a>[DeepCode](https://github.com/HKUDS/DeepCode)
 **DeepCode：开放智能体编程（智能体框架 & 循环工程 & 多智能体编排）**
 
-⭐ 16,939 · 🍴 2,213 · 🛠️ Python · 🏷️ Coding · 📅 3d · [📈 星标历史](https://star-history.com/#HKUDS/DeepCode&Date)
+⭐ 16,940 · 🍴 2,214 · 🛠️ Python · 🏷️ Coding · 📅 4d · [📈 星标历史](https://star-history.com/#HKUDS/DeepCode&Date)
 
 - 开放式智能体编程
 - 智能体执行框架
@@ -1043,37 +1033,47 @@
 ### <a name="semantica"></a>[semantica](https://github.com/semantica-agi/semantica)
 **面向可信企业AI的图原生语义层**
 
-⭐ 15,132 · 🍴 1,816 · 🛠️ Python · 🏷️ Agent Memory · 📅 5d · [📈 星标历史](https://star-history.com/#semantica-agi/semantica&Date)
+⭐ 15,144 · 🍴 1,818 · 🛠️ Python · 🏷️ Agent Memory · 📅 6d · [📈 星标历史](https://star-history.com/#semantica-agi/semantica&Date)
 
 - 图原生语义建模：以知识图谱方式原生构建业务语义，精准刻画数据实体间的复杂关联关系
 - 统一语义层：跨异构数据源定义一致的业务指标与术语，消除数据口径分歧
 - 可信血缘追踪：提供端到端的数据溯源与审计能力，保障AI输出透明、可验证
 - 企业级AI赋能：为大模型与AI智能体提供细粒度访问控制的语义上下文，支撑可信企业AI应用
 
+### <a name="mimo-code"></a>[MiMo-Code](https://github.com/XiaomiMiMo/MiMo-Code)
+**MiMo Code：模型与智能体协同演进**
+
+⭐ 13,817 · 🍴 1,484 · 🛠️ TypeScript · 🏷️ Coding · 📅 1d · [📈 星标历史](https://star-history.com/#XiaomiMiMo/MiMo-Code&Date)
+
+- 模型与智能体协同演化
+- 自动化代码生成与迭代
+- 闭环自我优化机制
+- 高效的智能体协作框架
+
+### <a name="presidio"></a>[presidio](https://github.com/data-privacy-stack/presidio)
+**开源框架，用于在文本、图像及结构化数据中检测、删除、掩码和匿名化敏感数据（PII）。支持自然语言处理（NLP）、模式匹配及可自定义的处理流水线。**
+
+⭐ 12,425 · 🍴 1,543 · 🛠️ Python · 🏷️ Cybersecurity · 📅 1d · [📈 星标历史](https://star-history.com/#data-privacy-stack/presidio&Date)
+
+- 开源框架，用于检测、编辑、掩码和匿名化敏感数据（PII）
+- 支持处理文本、图像和结构化数据
+- 结合自然语言处理（NLP）和模式匹配技术
+- 提供可自定义的处理管道
+
 ### <a name="mini-swe-agent"></a>[mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent)
 **仅100行代码的AI智能体，可解决GitHub issue，亦可在命令行中为你助力。极致简洁：无臃肿配置，无巨型monorepo——却在SWE-bench Verified上斩获逾74%的高分！**
 
-⭐ 10,700 · 🍴 1,457 · 🛠️ Python · 🏷️ Coding · 📅 1d · [📈 星标历史](https://star-history.com/#swe-agent/mini-swe-agent&Date)
+⭐ 10,716 · 🍴 1,465 · 🛠️ Python · 🏷️ Coding · 📅 2d · [📈 星标历史](https://star-history.com/#swe-agent/mini-swe-agent&Date)
 
 - 仅100行代码的极简AI智能体
 - 可解决GitHub问题或辅助命令行操作
 - 设计极其简单，无需庞大配置或巨型代码库
 - 在SWE-bench verified基准测试中得分超过74%
 
-### <a name="openresearch"></a>[OpenResearch](https://github.com/alphaXiv/OpenResearch)
-**将编码智能体转变为研究智能体**
-
-⭐ 8,877 · 🍴 644 · 🛠️ Rust · 🏷️ Research · 📅 1d · [📈 星标历史](https://star-history.com/#alphaXiv/OpenResearch&Date)
-
-- 将编程智能体转化为研究智能体
-- 自动化信息检索与文献收集
-- 智能分析与研究报告生成
-- 复用现有编程智能体基础设施
-
 ### <a name="agents-cli"></a>[agents-cli](https://github.com/google/agents-cli)
 **旨在将任何编程助手转变为 Google Cloud AI 智能体创建、评估与部署专家的 CLI 与技能集。**
 
-⭐ 6,615 · 🍴 769 · 🛠️ Python · 🏷️ Cloud Tooling · 📅 1d · [📈 星标历史](https://star-history.com/#google/agents-cli&Date)
+⭐ 6,619 · 🍴 771 · 🛠️ Python · 🏷️ Cloud Tooling · 📅 2d · [📈 星标历史](https://star-history.com/#google/agents-cli&Date)
 
 - 增强编码助手的 AI 代理开发能力
 - 在 Google Cloud 上快速创建 AI 代理
@@ -1083,7 +1083,7 @@
 ### <a name="oasis"></a>[oasis](https://github.com/camel-ai/oasis)
 **🏝️ OASIS：百万级智能体开放式社会交互模拟。**
 
-⭐ 5,544 · 🍴 678 · 🛠️ Python · 🏷️ Swarm · 📅 5d · [📈 星标历史](https://star-history.com/#camel-ai/oasis&Date)
+⭐ 5,548 · 🍴 679 · 🛠️ Python · 🏷️ Swarm · 📅 6d · [📈 星标历史](https://star-history.com/#camel-ai/oasis&Date)
 
 - 百万级智能体规模
 - 开放式社会交互模拟
@@ -1093,7 +1093,7 @@
 ### <a name="transformerlab-app"></a>[transformerlab-app](https://github.com/transformerlab/transformerlab-app)
 **[已归档，不再维护] 面向 AI 研究人员的开源研究环境，支持从本地硬件到 GPU 集群的模型训练、评估与扩展。**
 
-⭐ 5,196 · 🍴 551 · 🛠️ Python · 🏷️ Machine Learning · 📅 6d · [📈 星标历史](https://star-history.com/#transformerlab/transformerlab-app&Date)
+⭐ 5,196 · 🍴 551 · 🛠️ Python · 🏷️ Machine Learning · 📅 7d · [📈 星标历史](https://star-history.com/#transformerlab/transformerlab-app&Date)
 
 - 开源的AI研究环境，专为AI研究人员设计
 - 支持模型训练功能
@@ -1103,7 +1103,7 @@
 ### <a name="basic-memory"></a>[basic-memory](https://github.com/basicmachines-co/basic-memory)
 **真正拥有记忆的 AI 对话，从此无需再向 AI 反复解释你的项目。加入我们的 Discord：https://discord.gg/tyvKNccgqN**
 
-⭐ 5,034 · 🍴 415 · 🛠️ Python · 🏷️ Agent Memory · 📅 1d · [📈 星标历史](https://star-history.com/#basicmachines-co/basic-memory&Date)
+⭐ 5,042 · 🍴 420 · 🛠️ Python · 🏷️ Agent Memory · 📅 2d · [📈 星标历史](https://star-history.com/#basicmachines-co/basic-memory&Date)
 
 - 让AI对话真正具备记忆能力
 - 无需重复向AI解释项目背景
@@ -1113,37 +1113,37 @@
 ### <a name="openagentscontrol"></a>[OpenAgentsControl](https://github.com/darrenhinde/OpenAgentsControl)
 **面向“规划优先”开发工作流与审批制执行的 AI 智能体框架。支持多语言（TypeScript、Python、Go、Rust），集成自动化测试、代码审查及验证，专为 OpenCode 打造。**
 
-⭐ 5,001 · 🍴 395 · 🛠️ TypeScript · 🏷️ Coding · 📅 25d · [📈 星标历史](https://star-history.com/#darrenhinde/OpenAgentsControl&Date)
+⭐ 5,004 · 🍴 394 · 🛠️ TypeScript · 🏷️ Coding · 📅 26d · [📈 星标历史](https://star-history.com/#darrenhinde/OpenAgentsControl&Date)
 
 - 规划优先的开发工作流
 - 基于审批的执行机制
 - 支持 TypeScript、Python、Go 和 Rust 的多语言环境
 - 内置自动测试、代码审查与验证功能
 
-### <a name="agency-swarm"></a>[agency-swarm](https://github.com/VRSEN/agency-swarm)
-**高可靠多智能体编排框架**
-
-⭐ 4,660 · 🍴 1,062 · 🛠️ Python · 🏷️ Multi-Agent · 📅 4d · [📈 星标历史](https://star-history.com/#VRSEN/agency-swarm&Date)
-
-- 可靠的多智能体编排框架
-- 分层代理通信架构
-- 自动化的状态与对话管理
-- 灵活的工具集成与自定义扩展
-
 ### <a name="skills"></a>[skills](https://github.com/NVIDIA/skills)
 **面向 NVIDIA 产品的 Agent 技能与插件——安装至 Claude Code、Codex 等编码智能体，即可端到端运行物理 AI、机器人、仿真、CUDA 及 RAG 工作流。**
 
-⭐ 4,544 · 🍴 642 · 🛠️ Python · 🏷️ Skills · 📅 1d · [📈 星标历史](https://star-history.com/#NVIDIA/skills&Date)
+⭐ 4,566 · 🍴 645 · 🛠️ Python · 🏷️ Skills · 📅 2d · [📈 星标历史](https://star-history.com/#NVIDIA/skills&Date)
 
 - NVIDIA 产品的智能体技能与插件
 - 可安装至 Claude Code、Codex 等编码智能体
 - 支持物理 AI、机器人与仿真工作流
 - 端到端运行 CUDA 与 RAG 工作流
 
+### <a name="openintelligentui"></a>[OpenIntelligentUI](https://github.com/CopilotKit/OpenIntelligentUI)
+**开源生成式 UI 框架**
+
+⭐ 4,480 · 🍴 460 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 1d · [📈 星标历史](https://star-history.com/#CopilotKit/OpenIntelligentUI&Date)
+
+- 开源生成式UI框架
+- AI驱动的智能界面生成
+- 灵活可扩展的组件架构
+- 快速构建动态用户界面
+
 ### <a name="ms-agent"></a>[ms-agent](https://github.com/modelscope/ms-agent)
 **MS-Agent：赋能复杂任务智能体化执行的轻量级框架。**
 
-⭐ 4,448 · 🍴 554 · 🛠️ Python · 🏷️ Agent Framework · 📅 2d · [📈 星标历史](https://star-history.com/#modelscope/ms-agent&Date)
+⭐ 4,448 · 🍴 554 · 🛠️ Python · 🏷️ Agent Framework · 📅 3d · [📈 星标历史](https://star-history.com/#modelscope/ms-agent&Date)
 
 - 轻量级框架
 - 赋能智能体执行
@@ -1153,37 +1153,17 @@
 ### <a name="anthropic-sdk-python"></a>[anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python)
 **None**
 
-⭐ 4,188 · 🍴 969 · 🛠️ Python · 🏷️ Agent Framework · 📅 1d · [📈 星标历史](https://star-history.com/#anthropics/anthropic-sdk-python&Date)
+⭐ 4,198 · 🍴 968 · 🛠️ Python · 🏷️ Agent Framework · 📅 2d · [📈 星标历史](https://star-history.com/#anthropics/anthropic-sdk-python&Date)
 
 - 官方 Python SDK，用于访问 Claude 系列大语言模型 API
-- 支持流式响应，可实时逐条接收模型生成内容
-- 提供完整的类型标注与 Pydantic 模型验证，便于开发调试
-- 支持同步与异步（asyncio）两种调用方式，并内置自动重试与错误处理机制
-
-### <a name="langroid"></a>[langroid](https://github.com/langroid/langroid)
-**通过多智能体编程驾驭大语言模型**
-
-⭐ 4,158 · 🍴 444 · 🛠️ Python · 🏷️ Multi-Agent · 📅 2d · [📈 星标历史](https://star-history.com/#langroid/langroid&Date)
-
-- 多智能体编程范式
-- 任务编排与协作机制
-- 灵活的状态管理
-- 高度模块化与可扩展性
-
-### <a name="agent-toolkit-for-aws"></a>[agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws)
-**AWS 官方支持的 MCP 服务器、技能和插件，助力 AI 智能体在 AWS 上构建**
-
-⭐ 3,847 · 🍴 531 · 🛠️ Python · 🏷️ Skills · 📅 1d · [📈 星标历史](https://star-history.com/#aws/agent-toolkit-for-aws&Date)
-
-- AWS官方支持运维的MCP服务器
-- 提供开箱即用的AI代理技能
-- 包含丰富的插件扩展生态
-- 帮助AI代理高效地在AWS上构建应用
+- 同时支持同步与异步（asyncio）客户端调用方式
+- 支持流式响应（Streaming），可实时获取模型生成内容
+- 内置自动重试机制、超时处理与完善的异常类型
 
 ### <a name="skills"></a>[skills](https://github.com/cloudflare/skills)
 **用于教会智能体如何在 Cloudflare 上进行开发的技能。**
 
-⭐ 3,740 · 🍴 394 · 🛠️ Shell · 🏷️ Skills · 📅 2d · [📈 星标历史](https://star-history.com/#cloudflare/skills&Date)
+⭐ 3,747 · 🍴 395 · 🛠️ Shell · 🏷️ Skills · 📅 3d · [📈 星标历史](https://star-history.com/#cloudflare/skills&Date)
 
 - 为智能体提供 Cloudflare 开发教程与指导
 - 以模块化方式封装知识,按需加载
@@ -1193,7 +1173,7 @@
 ### <a name="atomic-agent"></a>[atomic-agent](https://github.com/AtomicBot-ai/atomic-agent)
 **Atomic Agent 是一款本地优先的 AI 智能体，通过 llama.cpp 在自有设备上运行开放权重模型。**
 
-⭐ 3,649 · 🍴 314 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 1d · [📈 星标历史](https://star-history.com/#AtomicBot-ai/atomic-agent&Date)
+⭐ 3,652 · 🍴 314 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 2d · [📈 星标历史](https://star-history.com/#AtomicBot-ai/atomic-agent&Date)
 
 - 本地优先的AI智能体
 - 运行开放权重模型
@@ -1203,7 +1183,7 @@
 ### <a name="beeai-framework"></a>[beeai-framework](https://github.com/i-am-bee/beeai-framework)
 **使用 Python 和 TypeScript 构建生产级 AI 智能体。**
 
-⭐ 3,468 · 🍴 580 · 🛠️ Python · 🏷️ Agent Framework · 📅 1d · [📈 星标历史](https://star-history.com/#i-am-bee/beeai-framework&Date)
+⭐ 3,468 · 🍴 581 · 🛠️ Python · 🏷️ Agent Framework · 📅 2d · [📈 星标历史](https://star-history.com/#i-am-bee/beeai-framework&Date)
 
 - 支持 Python 和 TypeScript 双语言开发
 - 构建生产级 AI 智能体 (Agents)
@@ -1213,7 +1193,7 @@
 ### <a name="skills"></a>[skills](https://github.com/microsoft/skills)
 **技能、MCP 服务器、自定义智能体与 Agents.md，供 SDK 为编码智能体提供支撑**
 
-⭐ 3,355 · 🍴 394 · 🛠️ TypeScript · 🏷️ Skills · 📅 1d · [📈 星标历史](https://star-history.com/#microsoft/skills&Date)
+⭐ 3,363 · 🍴 395 · 🛠️ TypeScript · 🏷️ Skills · 📅 2d · [📈 星标历史](https://star-history.com/#microsoft/skills&Date)
 
 - 技能系统：提供可复用技能模块以增强编码智能体能力
 - MCP 服务器集成：连接外部工具与数据源以扩展智能体功能
@@ -1223,7 +1203,7 @@
 ### <a name="mtplx"></a>[MTPLX](https://github.com/youssofal/MTPLX)
 **将 MTP 带入 Mac 的项目，现已采用定制 Metal 重新构建。Qwen4-35B-A3B(Qwen 4 35B)在 M5 Ultra 上最高可达 274 tok/s 无损 / 300 S-Mode,M5 Max 上达 203 无损 / 226 S-Mode;同时支持 Flash-Next 125B 与 Inkling 2 Mini。默认无损，S-Mode(--shit-mode)为可选启用。**
 
-⭐ 3,045 · 🍴 240 · 🛠️ Python · 🏷️ LLM Runtime · 📅 5d · [📈 星标历史](https://star-history.com/#youssofal/MTPLX&Date)
+⭐ 3,051 · 🍴 241 · 🛠️ Python · 🏷️ LLM Runtime · 📅 6d · [📈 星标历史](https://star-history.com/#youssofal/MTPLX&Date)
 
 - 基于定制Metal引擎将MTP技术引入Mac平台
 - M5 Ultra上运行Qwen4-35B-A3B速度高达274 tok/s无损/300 S-Mode，M5 Max上达203/226
@@ -1233,17 +1213,27 @@
 ### <a name="waku-agent"></a>[waku-agent](https://github.com/ShenSeanChen/waku-agent)
 **Waku Agent 是一个完全归你所有的开源 AI 智能体框架：涵盖循环、记忆、评估，以及常驻层（事件收件箱、定时器、审批、发件箱），代码始终保持清晰可读。**
 
-⭐ 2,495 · 🍴 497 · 🛠️ Python · 🏷️ Agent Framework · 📅 1d · [📈 星标历史](https://star-history.com/#ShenSeanChen/waku-agent&Date)
+⭐ 2,503 · 🍴 498 · 🛠️ Python · 🏷️ Agent Framework · 📅 2d · [📈 星标历史](https://star-history.com/#ShenSeanChen/waku-agent&Date)
 
 - 开源AI智能体框架，代码完全自主可控
 - 内置智能体运行循环、记忆管理与评估机制
 - 常驻在线层：支持事件收件箱、定时器、审批与发件箱
 - 代码结构清晰可读，易于理解与维护
 
+### <a name="tokenwise"></a>[TokenWise](https://github.com/HKUDS/TokenWise)
+**TokenWise：自演化上下文，Token 节省高达 50%**
+
+⭐ 2,308 · 🍴 273 · 🛠️ TypeScript · 🏷️ Coding · 📅 1d · [📈 星标历史](https://star-history.com/#HKUDS/FastCode&Date)
+
+- 自我进化的上下文管理机制
+- 最多可节省50%的Token用量
+- 自动压缩并优化上下文内容
+- 持续学习以提升提示效率
+
 ### <a name="adr"></a>[ADR](https://github.com/uber/ADR)
 **ADR 通过可观测性、安全基准测试与威胁检测保障企业级 AI 智能体安全，已在 Uber 落地部署。**
 
-⭐ 2,189 · 🍴 238 · 🛠️ Python · 🏷️ Cybersecurity · 📅 1d · [📈 星标历史](https://star-history.com/#uber/ADR&Date)
+⭐ 2,189 · 🍴 239 · 🛠️ Python · 🏷️ Cybersecurity · 📅 2d · [📈 星标历史](https://star-history.com/#uber/ADR&Date)
 
 - 企业AI代理安全防护
 - 可观测性监控
@@ -1253,7 +1243,7 @@
 ### <a name="adala"></a>[Adala](https://github.com/HumanSignal/Adala)
 **Adala：自主数据（标注）智能体框架**
 
-⭐ 1,651 · 🍴 159 · 🛠️ Python · 🏷️ Data Labeling · 📅 12d · [📈 星标历史](https://star-history.com/#HumanSignal/Adala&Date)
+⭐ 1,652 · 🍴 159 · 🛠️ Python · 🏷️ Data Labeling · 📅 13d · [📈 星标历史](https://star-history.com/#HumanSignal/Adala&Date)
 
 - 自主数据标注智能体
 - 迭代学习与自我优化机制
@@ -1263,7 +1253,7 @@
 ### <a name="agents"></a>[Agents](https://github.com/microsoft/Agents)
 **Microsoft 365 Agent SDK 简化构建面向 M365、Teams、Copilot Studio 和 Webchat 等平台的全栈、多渠道、可信智能体。**
 
-⭐ 1,129 · 🍴 352 · 🛠️ TypeScript · 🏷️ Multi-Agent · 📅 1d · [📈 星标历史](https://star-history.com/#microsoft/Agents&Date)
+⭐ 1,130 · 🍴 352 · 🛠️ TypeScript · 🏷️ Multi-Agent · 📅 2d · [📈 星标历史](https://star-history.com/#microsoft/Agents&Date)
 
 - 简化构建全栈智能体
 - 支持多渠道部署
@@ -1273,7 +1263,7 @@
 ### <a name="agent-second-brain"></a>[agent-second-brain](https://github.com/smixs/agent-second-brain)
 **随时待命的对话式第二大脑：将 Telegram 语音笔记转化为 Obsidian 库中的结构化关联知识。基于现有 Claude 订阅，实现 24/7 全天候运行。**
 
-⭐ 532 · 🍴 241 · 🛠️ Python · 🏷️ Knowledge Management · 📅 7d · [📈 星标历史](https://star-history.com/#smixs/agent-second-brain&Date)
+⭐ 539 · 🍴 242 · 🛠️ Python · 🏷️ Knowledge Management · 📅 8d · [📈 星标历史](https://star-history.com/#smixs/agent-second-brain&Date)
 
 - 全天候语音交互的第二大脑
 - Telegram 语音自动转录并同步至 Obsidian
@@ -1283,7 +1273,7 @@
 ### <a name="playwright-skill"></a>[playwright-skill](https://github.com/testdino-hq/playwright-skill)
 **TestDino Playwright 技能：AI 驱动的 Playwright 最佳实践指南，由 testdino.com 打造。**
 
-⭐ 438 · 🍴 72 · 🛠️ JavaScript · 🏷️ Skills · 📅 5d · [📈 星标历史](https://star-history.com/#testdino-hq/playwright-skill&Date)
+⭐ 439 · 🍴 72 · 🛠️ JavaScript · 🏷️ Skills · 📅 6d · [📈 星标历史](https://star-history.com/#testdino-hq/playwright-skill&Date)
 
 - AI 驱动的 Playwright 使用指南
 - 提供自动化测试最佳实践
@@ -1293,27 +1283,17 @@
 ### <a name="llm-wiki-v2"></a>[llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2)
 **面向您的文档与智能体记忆的 LLM 维基，以可打开、可编辑的互链 Markdown 笔记形式呈现。小型分类器决定每项内容的归档位置与合并目标，LLM 仅负责撰写。相比交由 LLM 自行决策，归档可节省 63% 的 LLM token。答案均引用笔记。提供 MCP 服务器、Python 库与 CLI，支持任意提供商或完全本地运行。**
 
-⭐ 361 · 🍴 51 · 🛠️ Python · 🏷️ RAG · 📅 1d · [📈 星标历史](https://star-history.com/#crow-hq/llm-wiki-v2&Date)
+⭐ 362 · 🍴 51 · 🛠️ Python · 🏷️ RAG · 📅 2d · [📈 星标历史](https://star-history.com/#crow-hq/llm-wiki-v2&Date)
 
 - 将文档与智能体记忆整理为可打开编辑的互链Markdown笔记
 - 由小型分类器决定归档与合并，LLM仅负责撰写，比LLM自行决策节省63%的token
 - 回答时会引用相关笔记作为来源
 - 提供MCP服务器、Python库和CLI，支持任意供应商或完全本地运行
 
-### <a name="agent-control-standard"></a>[agent-control-standard](https://github.com/GenAI-Security-Project/agent-control-standard)
-**运行时智能体控制的开放标准——跨 AI 智能体框架的声明式钩子、策略执行与可观测性。**
-
-⭐ 311 · 🍴 108 · 🛠️ Python · 🏷️ Cybersecurity · 📅 1d · [📈 星标历史](https://star-history.com/#GenAI-Security-Project/agent-control-standard&Date)
-
-- 开放标准：面向运行时 AI Agent 控制的统一开放标准
-- 声明式钩子：通过 declarative hooks 实现灵活的代理行为控制
-- 策略强制执行：内置策略执行机制，确保代理运行符合规范
-- 跨框架可观测性：支持跨多种 AI Agent 框架的统一可观测性管理
-
 ### <a name="test-automation-skills-agents"></a>[test-automation-skills-agents](https://github.com/fugazi/test-automation-skills-agents)
 **专为 QA 自动化测试工程师打造的实用智能体、指令与技能库，聚焦面向生产环境的解决方案。**
 
-⭐ 280 · 🍴 55 · 🛠️ Java · 🏷️ Skills · 📅 7d · [📈 星标历史](https://star-history.com/#fugazi/test-automation-skills-agents&Date)
+⭐ 280 · 🍴 55 · 🛠️ Java · 🏷️ Skills · 📅 8d · [📈 星标历史](https://star-history.com/#fugazi/test-automation-skills-agents&Date)
 
 - 专为QA自动化工程师设计的实用资源库
 - 提供智能代理、操作指令和技能集合
@@ -1323,7 +1303,7 @@
 ### <a name="gollem"></a>[gollem](https://github.com/gollem-dev/gollem)
 **支持 MCP 与内置工具的 Go 语言智能体 AI 应用开发框架。**
 
-⭐ 203 · 🍴 15 · 🛠️ Go · 🏷️ Agent Framework · 📅 3d · [📈 星标历史](https://star-history.com/#m-mizutani/gollem&Date)
+⭐ 203 · 🍴 15 · 🛠️ Go · 🏷️ Agent Framework · 📅 4d · [📈 星标历史](https://star-history.com/#m-mizutani/gollem&Date)
 
 - 基于 Go 语言的开发框架
 - 专注于构建智能体 AI 应用
@@ -1333,7 +1313,7 @@
 ### <a name="topsha"></a>[topsha](https://github.com/vakovalskii/topsha)
 **Local Topsha 🐧：专注本地大模型 (GPT-OSS, Qwen, GLM) 的 PC 任务处理 AI 智能体。**
 
-⭐ 149 · 🍴 31 · 🛠️ Python · 🏷️ Computer Control · 📅 21d · [📈 星标历史](https://star-history.com/#vakovalskii/topsha&Date)
+⭐ 149 · 🍴 31 · 🛠️ Python · 🏷️ Computer Control · 📅 22d · [📈 星标历史](https://star-history.com/#vakovalskii/topsha&Date)
 
 - 本地化部署与隐私保护
 - 自动化执行 PC 简单任务
@@ -1343,27 +1323,47 @@
 ### <a name="sipp"></a>[Sipp](https://github.com/noumena-labs/Sipp)
 **AI推理，简洁封装。极速、零依赖的WebGPU运行时，可直接在浏览器中运行GGUF模型。采用对称API设计，无缝实现本地执行与云服务商路由。基于Rust与C++构建。**
 
-⭐ 131 · 🍴 18 · 🛠️ Rust · 🏷️ LLM Runtime · 📅 22d · [📈 星标历史](https://star-history.com/#noumena-labs/Sipp&Date)
+⭐ 131 · 🍴 18 · 🛠️ Rust · 🏷️ LLM Runtime · 📅 23d · [📈 星标历史](https://star-history.com/#noumena-labs/Sipp&Date)
 
 - 零依赖的极速 WebGPU 运行时
 - 直接在浏览器中运行 GGUF 模型
 - 对称 API 无缝支持本地执行与云端路由
 - 基于 Rust 与 C++ 构建
 
+### <a name="e2e-skills"></a>[e2e-skills](https://github.com/voidmatcha/e2e-skills)
+**找出在应用故障时仍能通过的 Playwright 与 Cypress 测试。提供智能体技能、免费扫描器及 GitHub Action。**
+
+⭐ 31 · 🍴 4 · 🛠️ Python · 🏷️ Skills · 📅 1d · [📈 星标历史](https://star-history.com/#voidmatcha/e2e-skills&Date)
+
+- 检测在应用损坏时仍能通过的 Playwright 测试
+- 检测在应用损坏时仍能通过的 Cypress 测试
+- 提供 AI Agent 技能
+- 免费扫描器并集成 GitHub Action
+
 ### <a name="mirofish"></a>[MiroFish](https://github.com/666ghj/MiroFish)
 **极简通用的群体智能引擎，预见万物。**
 
-⭐ 88,474 · 🍴 13,403 · 🛠️ Python · 🏷️ Swarm · 📅 65d · [📈 星标历史](https://star-history.com/#666ghj/MiroFish&Date)
+⭐ 88,532 · 🍴 13,408 · 🛠️ Python · 🏷️ Swarm · 📅 66d · [📈 星标历史](https://star-history.com/#666ghj/MiroFish&Date)
 
 - 简洁易用
 - 通用性强
 - 群体智能引擎
 - 全场景预测能力
 
+### <a name="cli-anything"></a>[CLI-Anything](https://github.com/HKUDS/CLI-Anything)
+**CLI-Anything：让所有软件实现智能体原生化 -- CLI-Hub: https://clianything.cc/**
+
+⭐ 75,042 · 🍴 6,885 · 🛠️ Python · 🏷️ Tool Integration · 📅 30d · [📈 星标历史](https://star-history.com/#HKUDS/CLI-Anything&Date)
+
+- 将现有软件转化为 Agent 原生应用
+- 提供丰富的 CLI-Hub 资源库
+- 赋能 AI Agent 跨平台操控各类软件
+- 简化大模型与复杂软件的集成与自动化
+
 ### <a name="metagpt"></a>[MetaGPT](https://github.com/FoundationAgents/MetaGPT)
 **🌟 多智能体框架：首家 AI 软件公司，迈向自然语言编程**
 
-⭐ 71,814 · 🍴 9,171 · 🛠️ Python · 🏷️ Multi-Agent · 📅 332d · [📈 星标历史](https://star-history.com/#FoundationAgents/MetaGPT&Date)
+⭐ 71,826 · 🍴 9,171 · 🛠️ Python · 🏷️ Multi-Agent · 📅 333d · [📈 星标历史](https://star-history.com/#FoundationAgents/MetaGPT&Date)
 
 - 多智能体协作框架
 - 首家 AI 软件公司概念
@@ -1373,7 +1373,7 @@
 ### <a name="autogen"></a>[autogen](https://github.com/microsoft/autogen)
 **面向智能体 AI 的编程框架**
 
-⭐ 62,009 · 🍴 9,470 · 🛠️ Python · 🏷️ Multi-Agent · 📅 37d · [📈 星标历史](https://star-history.com/#microsoft/autogen&Date)
+⭐ 62,011 · 🍴 9,471 · 🛠️ Python · 🏷️ Multi-Agent · 📅 38d · [📈 星标历史](https://star-history.com/#microsoft/autogen&Date)
 
 - 多智能体对话框架
 - 可定制且可对话的智能体
@@ -1383,7 +1383,7 @@
 ### <a name="aider"></a>[aider](https://github.com/Aider-AI/aider)
 **aider 是终端中的 AI 结对编程工具。**
 
-⭐ 50,538 · 🍴 5,198 · 🛠️ Python · 🏷️ Coding · 📅 211d · [📈 星标历史](https://star-history.com/#Aider-AI/aider&Date)
+⭐ 50,555 · 🍴 5,195 · 🛠️ Python · 🏷️ Coding · 📅 212d · [📈 星标历史](https://star-history.com/#Aider-AI/aider&Date)
 
 - 终端集成 AI 结对编程
 - 直接编辑本地源代码文件
@@ -1393,7 +1393,7 @@
 ### <a name="ui-tars-desktop"></a>[UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop)
 **开源多模态 AI 智能体技术栈：连接前沿 AI 模型与智能体基础设施**
 
-⭐ 39,604 · 🍴 4,085 · 🛠️ TypeScript · 🏷️ Computer Control · 📅 72d · [📈 星标历史](https://star-history.com/#bytedance/UI-TARS-desktop&Date)
+⭐ 39,603 · 🍴 4,085 · 🛠️ TypeScript · 🏷️ Computer Control · 📅 73d · [📈 星标历史](https://star-history.com/#bytedance/UI-TARS-desktop&Date)
 
 - 开源多模态 AI Agent 栈
 - 连接前沿 AI 模型与 Agent 基础设施
@@ -1403,7 +1403,7 @@
 ### <a name="deepseek-reasonix"></a>[DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix)
 **面向复杂软件工程任务的可靠编程智能体。**
 
-⭐ 35,918 · 🍴 2,645 · 🛠️ Go · 🏷️ Agent Framework · 📅 37d · [📈 星标历史](https://star-history.com/#esengine/reasonix&Date)
+⭐ 35,916 · 🍴 2,645 · 🛠️ Go · 🏷️ Agent Framework · 📅 38d · [📈 星标历史](https://star-history.com/#esengine/reasonix&Date)
 
 - 可靠的编程代理，稳定执行开发任务
 - 擅长处理复杂软件工程任务
@@ -1413,7 +1413,7 @@
 ### <a name="chatdev"></a>[ChatDev](https://github.com/OpenBMB/ChatDev)
 **ChatDev 2.0：基于大模型多智能体协作的全流程开发**
 
-⭐ 34,989 · 🍴 4,375 · 🛠️ Python · 🏷️ Multi-Agent · 📅 43d · [📈 星标历史](https://star-history.com/#OpenBMB/ChatDev&Date)
+⭐ 34,989 · 🍴 4,373 · 🛠️ Python · 🏷️ Multi-Agent · 📅 44d · [📈 星标历史](https://star-history.com/#OpenBMB/ChatDev&Date)
 
 - 基于大语言模型驱动
 - 多智能体协同工作机制
@@ -1423,7 +1423,7 @@
 ### <a name="letta"></a>[letta](https://github.com/letta-ai/letta)
 **有状态智能体平台：具备高级记忆能力，支持持续学习与自我进化的 AI。**
 
-⭐ 25,776 · 🍴 2,707 · 🛠️ N/A · 🏷️ Agent Memory · 📅 62d · [📈 星标历史](https://star-history.com/#letta-ai/letta&Date)
+⭐ 25,789 · 🍴 2,707 · 🛠️ N/A · 🏷️ Agent Memory · 📅 63d · [📈 星标历史](https://star-history.com/#letta-ai/letta&Date)
 
 - 有状态智能体平台
 - 高级记忆系统
@@ -1433,17 +1433,17 @@
 ### <a name="babyagi"></a>[babyagi](https://github.com/yoheinakajima/babyagi)
 **None**
 
-⭐ 22,363 · 🍴 2,833 · 🛠️ Python · 🏷️ Task Automation · 📅 323d · [📈 星标历史](https://star-history.com/#yoheinakajima/babyagi&Date)
+⭐ 22,363 · 🍴 2,833 · 🛠️ Python · 🏷️ Task Automation · 📅 324d · [📈 星标历史](https://star-history.com/#yoheinakajima/babyagi&Date)
 
-- 根据用户目标自动创建、分解和生成新任务
-- 智能任务优先级排序与动态重排
-- 利用AI代理自主执行任务并返回结果
-- 结合向量数据库存储和检索任务上下文记忆
+- AI驱动的自主任务管理系统
+- 自动创建、排序并执行任务列表
+- 利用向量数据库存储任务上下文与结果
+- 基于OpenAI API与大型语言模型驱动
 
 ### <a name="swarm"></a>[swarm](https://github.com/openai/swarm)
 **探索易用、轻量化多智能体编排的教学框架。由 OpenAI 解决方案团队维护。**
 
-⭐ 22,335 · 🍴 2,370 · 🛠️ Python · 🏷️ Multi-Agent · 📅 248d · [📈 星标历史](https://star-history.com/#openai/swarm&Date)
+⭐ 22,336 · 🍴 2,369 · 🛠️ Python · 🏷️ Multi-Agent · 📅 249d · [📈 星标历史](https://star-history.com/#openai/swarm&Date)
 
 - 教育性框架
 - 轻量级多智能体编排
@@ -1453,7 +1453,7 @@
 ### <a name="deepresearch"></a>[DeepResearch](https://github.com/Alibaba-NLP/DeepResearch)
 **通义深度研究：领先的开源深度研究智能体**
 
-⭐ 20,224 · 🍴 1,545 · 🛠️ Python · 🏷️ Research · 📅 295d · [📈 星标历史](https://star-history.com/#Alibaba-NLP/DeepResearch&Date)
+⭐ 20,225 · 🍴 1,544 · 🛠️ Python · 🏷️ Research · 📅 296d · [📈 星标历史](https://star-history.com/#Alibaba-NLP/DeepResearch&Date)
 
 - 开源深度调研智能体
 - 自动化信息检索与整合
@@ -1463,7 +1463,7 @@
 ### <a name="openfang"></a>[openfang](https://github.com/RightNow-AI/openfang)
 **开源智能体操作系统**
 
-⭐ 18,303 · 🍴 2,276 · 🛠️ Rust · 🏷️ Agent Platform · 📅 170d · [📈 星标历史](https://star-history.com/#RightNow-AI/openfang&Date)
+⭐ 18,303 · 🍴 2,273 · 🛠️ Rust · 🏷️ Agent Platform · 📅 171d · [📈 星标历史](https://star-history.com/#RightNow-AI/openfang&Date)
 
 - 开源开放
 - 多智能体协同
@@ -1473,7 +1473,7 @@
 ### <a name="hexstrike-ai"></a>[hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)
 **HexStrike AI MCP Agents 是一款高级 MCP 服务器，赋能 AI 智能体（Claude、GPT、Copilot 等）自主运行 150 多种网络安全工具，实现自动化渗透测试、漏洞发现、漏洞赏金自动化及安全研究。无缝衔接大语言模型与实战化攻防安全能力。**
 
-⭐ 15,855 · 🍴 3,281 · 🛠️ Python · 🏷️ Cybersecurity · 📅 138d · [📈 星标历史](https://star-history.com/#0x4m4/hexstrike-ai&Date)
+⭐ 16,180 · 🍴 3,319 · 🛠️ Python · 🏷️ Cybersecurity · 📅 139d · [📈 星标历史](https://star-history.com/#0x4m4/hexstrike-ai&Date)
 
 - 支持 150 多种网络安全工具的自主运行
 - 基于 MCP 协议连接 AI 智能体与安全工具
@@ -1483,7 +1483,7 @@
 ### <a name="autoresearchclaw"></a>[AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw)
 **全自主、自进化科研：从灵感到论文。对话想法，即出论文。🦞**
 
-⭐ 15,104 · 🍴 1,738 · 🛠️ Python · 🏷️ Research · 📅 123d · [📈 星标历史](https://star-history.com/#aiming-lab/AutoResearchClaw&Date)
+⭐ 15,106 · 🍴 1,736 · 🛠️ Python · 🏷️ Research · 📅 124d · [📈 星标历史](https://star-history.com/#aiming-lab/AutoResearchClaw&Date)
 
 - 全自动自主研究
 - 从创意到论文全流程覆盖
@@ -1493,7 +1493,7 @@
 ### <a name="llmware"></a>[llmware](https://github.com/llmware-ai/llmware)
 **基于小型专业化模型构建企业级 RAG 流水线的统一框架**
 
-⭐ 14,822 · 🍴 2,914 · 🛠️ Python · 🏷️ RAG · 📅 79d · [📈 星标历史](https://star-history.com/#llmware-ai/llmware&Date)
+⭐ 14,823 · 🍴 2,913 · 🛠️ Python · 🏷️ RAG · 📅 80d · [📈 星标历史](https://star-history.com/#llmware-ai/llmware&Date)
 
 - 统一的企业级RAG构建框架
 - 专注于小型化与专业化模型
@@ -1503,7 +1503,7 @@
 ### <a name="ironclaw"></a>[ironclaw](https://github.com/nearai/ironclaw)
 **IronClaw 是一款专注于隐私、安全与可扩展性的智能体操作系统。**
 
-⭐ 12,725 · 🍴 1,479 · 🛠️ Rust · 🏷️ Agent Framework · 📅 40d · [📈 星标历史](https://star-history.com/#nearai/ironclaw&Date)
+⭐ 12,726 · 🍴 1,479 · 🛠️ Rust · 🏷️ Agent Framework · 📅 41d · [📈 星标历史](https://star-history.com/#nearai/ironclaw&Date)
 
 - 智能体操作系统
 - 隐私保护
@@ -1513,7 +1513,7 @@
 ### <a name="ml-intern"></a>[ml-intern](https://github.com/huggingface/ml-intern)
 **已归档 — ML Intern 已停止维护，请继续使用 HuggingChat。**
 
-⭐ 10,744 · 🍴 1,183 · 🛠️ Python · 🏷️ Machine Learning · 📅 58d · [📈 星标历史](https://star-history.com/#huggingface/ml-intern&Date)
+⭐ 10,744 · 🍴 1,183 · 🛠️ Python · 🏷️ Machine Learning · 📅 59d · [📈 星标历史](https://star-history.com/#huggingface/ml-intern&Date)
 
 - 项目已归档
 - 不再维护
@@ -1523,7 +1523,7 @@
 ### <a name="t3mp3st"></a>[T3MP3ST](https://github.com/elder-plinius/T3MP3ST)
 **自主红队评估平台；多智能体进攻性安全元框架。**
 
-⭐ 7,448 · 🍴 1,593 · 🛠️ TypeScript · 🏷️ Cybersecurity · 📅 102d · [📈 星标历史](https://star-history.com/#elder-plinius/T3MP3ST&Date)
+⭐ 7,476 · 🍴 1,605 · 🛠️ TypeScript · 🏷️ Cybersecurity · 📅 103d · [📈 星标历史](https://star-history.com/#elder-plinius/T3MP3ST&Date)
 
 - 自主化红队平台
 - 多智能体协同架构
@@ -1533,7 +1533,7 @@
 ### <a name="clawteam"></a>[ClawTeam](https://github.com/HKUDS/ClawTeam)
 **ClawTeam：智能体群体智能（一键指令 → 全流程自动化）**
 
-⭐ 5,567 · 🍴 756 · 🛠️ Python · 🏷️ Multi-Agent · 📅 224d · [📈 星标历史](https://star-history.com/#HKUDS/ClawTeam&Date)
+⭐ 5,567 · 🍴 755 · 🛠️ Python · 🏷️ Multi-Agent · 📅 225d · [📈 星标历史](https://star-history.com/#HKUDS/ClawTeam&Date)
 
 - 智能体集群协作
 - 一键式全自动执行
@@ -1543,7 +1543,7 @@
 ### <a name="tinyagi"></a>[tinyagi](https://github.com/TinyAGI/tinyagi)
 **TinyAGI 是面向一人公司的智能体团队编排器（原名 TinyClaw）。**
 
-⭐ 3,640 · 🍴 505 · 🛠️ TypeScript · 🏷️ Multi-Agent · 📅 264d · [📈 星标历史](https://star-history.com/#TinyAGI/tinyagi&Date)
+⭐ 3,641 · 🍴 504 · 🛠️ TypeScript · 🏷️ Multi-Agent · 📅 265d · [📈 星标历史](https://star-history.com/#TinyAGI/tinyagi&Date)
 
 - 多智能体团队编排
 - 赋能“一人公司”运营
@@ -1553,7 +1553,7 @@
 ### <a name="localagi"></a>[LocalAGI](https://github.com/mudler/LocalAGI)
 **LocalAGI 是一款功能强大的自托管 AI Agent 平台，旨在提供极致的隐私保护与灵活性。作为 OpenAI Responses API 的完整替代方案，它具备先进的智能体能力。无需云端，支持在消费级硬件（CPU 和 GPU）上运行本地 AI。**
 
-⭐ 2,024 · 🍴 299 · 🛠️ Go · 🏷️ Agent Platform · 📅 48d · [📈 星标历史](https://star-history.com/#mudler/LocalAGI&Date)
+⭐ 2,023 · 🍴 299 · 🛠️ Go · 🏷️ Agent Platform · 📅 49d · [📈 星标历史](https://star-history.com/#mudler/LocalAGI&Date)
 
 - 私有化部署与极致隐私保护
 - 完美兼容 OpenAI API 接口
@@ -1563,7 +1563,7 @@
 ### <a name="sgr-agent-core"></a>[sgr-agent-core](https://github.com/vamplabAI/sgr-agent-core)
 **模式引导推理 (SGR) 采用由 neuraldeep 社区构建的智能体系统设计。**
 
-⭐ 1,131 · 🍴 182 · 🛠️ Python · 🏷️ Reasoning · 📅 94d · [📈 星标历史](https://star-history.com/#vamplabAI/sgr-agent-core&Date)
+⭐ 1,133 · 🍴 183 · 🛠️ Python · 🏷️ Reasoning · 📅 95d · [📈 星标历史](https://star-history.com/#vamplabAI/sgr-agent-core&Date)
 
 - 模式引导推理 (Schema-Guided Reasoning)
 - 智能体系统设计
@@ -1573,7 +1573,7 @@
 ### <a name="labclaw"></a>[LabClaw](https://github.com/wu-yc/LabClaw)
 **LabClaw – LabOS 运行层（斯坦福-普林斯顿 AI 协同科学家）**
 
-⭐ 1,096 · 🍴 166 · 🛠️ N/A · 🏷️ Research · 📅 275d · [📈 星标历史](https://star-history.com/#wu-yc/LabClaw&Date)
+⭐ 1,096 · 🍴 167 · 🛠️ N/A · 🏷️ Research · 📅 276d · [📈 星标历史](https://star-history.com/#wu-yc/LabClaw&Date)
 
 - LabOS 的核心操作层
 - AI 科学家协同接口
@@ -1583,7 +1583,7 @@
 ### <a name="pool"></a>[pool](https://github.com/poolsideai/pool)
 **pool 是 Poolside 的编码智能体，可在终端中运行，或与任何兼容 ACP 的编辑器集成**
 
-⭐ 459 · 🍴 29 · 🛠️ N/A · 🏷️ Coding · 📅 123d · [📈 星标历史](https://star-history.com/#poolsideai/pool&Date)
+⭐ 459 · 🍴 29 · 🛠️ N/A · 🏷️ Coding · 📅 124d · [📈 星标历史](https://star-history.com/#poolsideai/pool&Date)
 
 - 由Poolside开发的编程智能体
 - 可在终端中直接运行
@@ -1593,7 +1593,7 @@
 ### <a name="qa-skills"></a>[qa-skills](https://github.com/petrkindlmann/qa-skills)
 **50 个 QA 与自动化测试技能，适用于 Claude Code、Codex、Cursor 及任何符合 Agent Skills 标准的运行时。**
 
-⭐ 372 · 🍴 59 · 🛠️ JavaScript · 🏷️ Skills · 📅 33d · [📈 星标历史](https://star-history.com/#petrkindlmann/qa-skills&Date)
+⭐ 373 · 🍴 59 · 🛠️ JavaScript · 🏷️ Skills · 📅 34d · [📈 星标历史](https://star-history.com/#petrkindlmann/qa-skills&Date)
 
 - 提供50个QA与测试自动化技能
 - 支持Claude Code、Codex和Cursor等主流工具
@@ -1603,7 +1603,7 @@
 ### <a name="neuraldeskapp"></a>[NeuralDeskApp](https://github.com/vakovalskii/NeuralDeskApp)
 **多功能、近乎本地且最终合理的助手 🔫**
 
-⭐ 332 · 🍴 51 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 218d · [📈 星标历史](https://star-history.com/#vakovalskii/ValeDesk&Date)
+⭐ 332 · 🍴 51 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 219d · [📈 星标历史](https://star-history.com/#vakovalskii/ValeDesk&Date)
 
 - 多功能集成助手
 - 近乎本地化的数据处理
@@ -1613,7 +1613,7 @@
 ### <a name="codebuddy"></a>[codebuddy](https://github.com/olasunkanmi-SE/codebuddy)
 **自主 AI 软件工程师**
 
-⭐ 142 · 🍴 47 · 🛠️ TypeScript · 🏷️ Coding · 📅 114d · [📈 星标历史](https://star-history.com/#olasunkanmi-SE/codebuddy&Date)
+⭐ 142 · 🍴 47 · 🛠️ TypeScript · 🏷️ Coding · 📅 115d · [📈 星标历史](https://star-history.com/#olasunkanmi-SE/codebuddy&Date)
 
 - 自主编写与生成代码
 - 自动调试与修复漏洞
@@ -1623,7 +1623,7 @@
 ### <a name="choir"></a>[Choir](https://github.com/Weber-GeoML/Choir)
 **面向分布式多智能体自动形式化的开放协议。**
 
-⭐ 119 · 🍴 17 · 🛠️ Python · 🏷️ Multi-Agent · 📅 63d · [📈 星标历史](https://star-history.com/#Weber-GeoML/Choir&Date)
+⭐ 119 · 🍴 17 · 🛠️ Python · 🏷️ Multi-Agent · 📅 64d · [📈 星标历史](https://star-history.com/#Weber-GeoML/Choir&Date)
 
 - 开放协议
 - 分布式架构
@@ -1633,7 +1633,7 @@
 ### <a name="unit-tests-skills"></a>[unit-tests-skills](https://github.com/mavka-ai/unit-tests-skills)
 **用于生成高质量单元测试的 AI 智能体技能——Given-When-Then 测试用例，支持 JUnit 5、Mockito 与 AssertJ。适用于 Claude Code、Cursor 及任何兼容 AGENTS.md 的智能体。**
 
-⭐ 76 · 🍴 12 · 🛠️ Shell · 🏷️ Skills · 📅 87d · [📈 星标历史](https://star-history.com/#mavka-ai/unit-tests-skills&Date)
+⭐ 76 · 🍴 12 · 🛠️ Shell · 🏷️ Skills · 📅 88d · [📈 星标历史](https://star-history.com/#mavka-ai/unit-tests-skills&Date)
 
 - AI 智能体技能，用于生成高质量单元测试
 - 支持 Given-When-Then 模式的测试用例设计
@@ -1643,7 +1643,7 @@
 ### <a name="robotframework-agentskills"></a>[robotframework-agentskills](https://github.com/manykarim/robotframework-agentskills)
 **Robot Framework 智能体技能**
 
-⭐ 41 · 🍴 2 · 🛠️ Python · 🏷️ Skills · 📅 42d · [📈 星标历史](https://star-history.com/#manykarim/robotframework-agentskills&Date)
+⭐ 41 · 🍴 2 · 🛠️ Python · 🏷️ Skills · 📅 43d · [📈 星标历史](https://star-history.com/#manykarim/robotframework-agentskills&Date)
 
 - 为 Robot Framework 提供 AI 智能体（Agent）技能集成
 - 将 Robot Framework 测试关键字封装为智能体可调用的工具
@@ -1653,7 +1653,7 @@
 ### <a name="playwright-py-skill"></a>[playwright-py-skill](https://github.com/akaihola/playwright-py-skill)
 **基于 Playwright 的 Claude Code 浏览器自动化技能。由模型调用——Claude 自主编写并执行定制自动化，用于测试与验证。**
 
-⭐ 5 · 🍴 0 · 🛠️ Python · 🏷️ Skills · 📅 41d · [📈 星标历史](https://star-history.com/#akaihola/playwright-py-skill&Date)
+⭐ 5 · 🍴 0 · 🛠️ Python · 🏷️ Skills · 📅 42d · [📈 星标历史](https://star-history.com/#akaihola/playwright-py-skill&Date)
 
 - 使用 Playwright 实现浏览器自动化
 - 由模型自动调用，无需手动干预
@@ -1663,7 +1663,7 @@
 ### <a name="cypress-agent-skill"></a>[cypress-agent-skill](https://github.com/KahlilR23/cypress-agent-skill)
 **面向 AI 智能体的 Cypress E2E 测试技能——适用于 Claude Code、Codex、OpenClaw、Cursor 等。涵盖选择器、网络拦截、身份认证、CI、预防测试抖动、POM 及 TypeScript。兼容 Cypress 15.x。**
 
-⭐ 4 · 🍴 0 · 🛠️ Shell · 🏷️ Skills · 📅 287d · [📈 星标历史](https://star-history.com/#KahlilR23/cypress-agent-skill&Date)
+⭐ 4 · 🍴 0 · 🛠️ Shell · 🏷️ Skills · 📅 288d · [📈 星标历史](https://star-history.com/#KahlilR23/cypress-agent-skill&Date)
 
 - 支持 Claude Code、Codex、Cursor 等多种主流 AI 编码代理
 - 涵盖选择器、网络请求拦截（stubbing）、登录认证等 E2E 测试核心主题
@@ -1673,7 +1673,7 @@
 ### <a name="skillos"></a>[SkillOS](https://github.com/AlexeyPevz/SkillOS)
 **集成技能、策略、审批、预算与可观测性的私有化 AI 智能体编排框架。**
 
-⭐ 1 · 🍴 1 · 🛠️ Python · 🏷️ Governance · 📅 323d · [📈 星标历史](https://star-history.com/#AlexeyPevz/SkillOS&Date)
+⭐ 1 · 🍴 1 · 🛠️ Python · 🏷️ Governance · 📅 324d · [📈 星标历史](https://star-history.com/#AlexeyPevz/SkillOS&Date)
 
 - 自托管AI智能体编排框架
 - 灵活的技能与策略管理
@@ -1683,7 +1683,7 @@
 ### <a name="qa-patrol"></a>[qa-patrol](https://github.com/tahseen137/qa-patrol)
 **面向 OpenClaw 的 AI 驱动 QA 测试技能：自动化浏览器测试、39 种缺陷模式识别、认证/支付流程验证。**
 
-⭐ 1 · 🍴 0 · 🛠️ N/A · 🏷️ Skills · 📅 306d · [📈 星标历史](https://star-history.com/#tahseen137/qa-patrol&Date)
+⭐ 1 · 🍴 0 · 🛠️ N/A · 🏷️ Skills · 📅 307d · [📈 星标历史](https://star-history.com/#tahseen137/qa-patrol&Date)
 
 - AI 驱动的自动化 QA 测试技能
 - 自动化浏览器测试
@@ -1693,7 +1693,7 @@
 ### <a name="playwright-audit-skill"></a>[playwright-audit-skill](https://github.com/mauricio2093/playwright-audit-skill)
 **基于 Playwright 自动化执行 Web 审计的专业技能，涵盖技术 SEO、性能、无障碍、证据留存与 Markdown 报告。**
 
-⭐ 1 · 🍴 0 · 🛠️ Python · 🏷️ Skills · 📅 274d · [📈 星标历史](https://star-history.com/#mauricio2093/playwright-audit-skill&Date)
+⭐ 1 · 🍴 0 · 🛠️ Python · 🏷️ Skills · 📅 275d · [📈 星标历史](https://star-history.com/#mauricio2093/playwright-audit-skill&Date)
 
 - 使用 Playwright 自动化网页审计流程
 - 覆盖技术 SEO、性能与可访问性检测
@@ -1703,7 +1703,7 @@
 ### <a name="agentgpt"></a>[AgentGPT](https://github.com/reworkd/AgentGPT)
 **🤖 在浏览器中构建、配置并部署自主 AI 智能体。**
 
-⭐ 36,263 · 🍴 9,127 · 🛠️ TypeScript · 🏷️ Agent Platform · 📅 600d · [📈 星标历史](https://star-history.com/#reworkd/AgentGPT&Date)
+⭐ 36,263 · 🍴 9,127 · 🛠️ TypeScript · 🏷️ Agent Platform · 📅 601d · [📈 星标历史](https://star-history.com/#reworkd/AgentGPT&Date)
 
 - 在浏览器中直接组装AI智能体
 - 灵活配置自主智能体参数
@@ -1713,7 +1713,7 @@
 ### <a name="storm"></a>[storm](https://github.com/stanford-oval/storm)
 **基于大语言模型的知识策展系统，支持深度课题研究并生成带有引用文献的详尽报告。**
 
-⭐ 32,069 · 🍴 3,036 · 🛠️ Python · 🏷️ Research · 📅 445d · [📈 星标历史](https://star-history.com/#stanford-oval/storm&Date)
+⭐ 32,079 · 🍴 3,036 · 🛠️ Python · 🏷️ Research · 📅 446d · [📈 星标历史](https://star-history.com/#stanford-oval/storm&Date)
 
 - 大语言模型驱动
 - 自动化主题研究
@@ -1723,7 +1723,7 @@
 ### <a name="superagi"></a>[SuperAGI](https://github.com/TransformerOptimus/SuperAGI)
 **<⚡️> SuperAGI - 开发者优先的开源自主 AI 智能体框架。助力开发者快速、可靠地构建、管理和运行实用的自主智能体。**
 
-⭐ 17,764 · 🍴 2,225 · 🛠️ Python · 🏷️ Agent Framework · 📅 696d · [📈 星标历史](https://star-history.com/#TransformerOptimus/SuperAGI&Date)
+⭐ 17,764 · 🍴 2,225 · 🛠️ Python · 🏷️ Agent Framework · 📅 697d · [📈 星标历史](https://star-history.com/#TransformerOptimus/SuperAGI&Date)
 
 - 开发者优先
 - 开源自主AI智能体框架
