@@ -155,5 +155,6 @@
   "aws/agent-toolkit-for-aws": "Skills",
   "cloudflare/skills": "Skills",
   "NVIDIA/SkillSpector": "Cybersecurity",
-  "NVIDIA/skills": "Skills"
+  "NVIDIA/skills": "Skills",
+  "NVIDIA/NOCA": "Computer Control"
 }

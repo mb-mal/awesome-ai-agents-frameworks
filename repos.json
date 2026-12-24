@@ -155,6 +155,7 @@
     "aws/agent-toolkit-for-aws",
     "cloudflare/skills",
     "NVIDIA/SkillSpector",
-    "NVIDIA/skills"
+    "NVIDIA/skills",
+    "NVIDIA/NOCA"
   ]
 }

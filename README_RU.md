@@ -2,166 +2,167 @@
 
 [EN](README.md) | **RU** | [ZH](README_ZH.md)
 
-*Last updated: 2026-12-24 06:00:41*
+*Last updated: 2026-12-24 23:05:09*
 
 | № | Фреймворк | Звезды | Категория | Лицензия | Язык | Задачи | Обновлен | Изм. |
 | :--- | :--- | ---: | :--- | :---: | :---: | :---: | :---: | :---: |
-| 1 | [**`openclaw`**](#openclaw) | 396,694 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 10016 / 0 / 10016 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B53-2eb872?style=flat-square) |
-| 2 | [**`superpowers`**](#superpowers) | 343,002 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Shell-3178c6?style=flat-square) | 249 / 0 / 249 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B508-2eb872?style=flat-square) |
-| 3 | [**`deepseek-harness`**](#deepseek-harness) | 299,458 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B521-2eb872?style=flat-square) |
-| 4 | [**`hermes-agent`**](#hermes-agent) | 275,815 | Agent Framework |  | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 58575 / 0 / 58575 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B253-2eb872?style=flat-square) |
-| 5 | [**`opencode`**](#opencode) | 235,745 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 4743 / 0 / 4743 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B323-2eb872?style=flat-square) |
-| 6 | [**`n8n`**](#n8n) | 215,233 | Workflow Automation |  | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 1167 / 0 / 1167 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B215-2eb872?style=flat-square) |
-| 7 | [**`ollama`**](#ollama) | 191,230 | LLM Runtime | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 5342 / 0 / 5342 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B120-2eb872?style=flat-square) |
-| 8 | [**`AutoGPT`**](#autogpt) | 188,701 | Agent Platform |  | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 889 / 0 / 889 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B20-2eb872?style=flat-square) |
-| 9 | [**`dify`**](#dify) | 163,615 | Workflow Automation |  | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1722 / 0 / 1722 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B49-2eb872?style=flat-square) |
-| 10 | [**`open-webui`**](#open-webui) | 161,892 | Chat Interface |  | ![](https://img.shields.io/badge/-Svelte-3178c6?style=flat-square) | 282 / 0 / 282 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B100-2eb872?style=flat-square) |
-| 11 | [**`claude-code`**](#claude-code) | 160,270 | Coding |  | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 13078 / 0 / 13078 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B103-2eb872?style=flat-square) |
-| 12 | [**`langchain`**](#langchain) | 151,134 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 871 / 0 / 871 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B21-2eb872?style=flat-square) |
-| 13 | [**`llama.cpp`**](#llama.cpp) | 140,452 | LLM Runtime | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-C++-3178c6?style=flat-square) | 3377 / 0 / 3377 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B155-2eb872?style=flat-square) |
-| 14 | [**`pi`**](#pi) | 129,069 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 340 / 0 / 340 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B427-2eb872?style=flat-square) |
-| 15 | [**`agent-skills`**](#agent-skills) | 126,532 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-JavaScript-3178c6?style=flat-square) | 130 / 0 / 130 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B205-2eb872?style=flat-square) |
-| 16 | [**`paperclip`**](#paperclip) | 124,012 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 6931 / 0 / 6931 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B209-2eb872?style=flat-square) |
-| 17 | [**`vllm`**](#vllm) | 99,461 | LLM Runtime | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 13976 / 0 / 13976 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B88-2eb872?style=flat-square) |
-| 18 | [**`worldmonitor`**](#worldmonitor) | 96,113 | Intelligence Monitoring | ![](https://img.shields.io/badge/-AGPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 391 / 0 / 391 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B60-2eb872?style=flat-square) |
-| 19 | [**`ragflow`**](#ragflow) | 95,841 | RAG | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 1216 / 0 / 1216 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B32-2eb872?style=flat-square) |
-| 20 | [**`deer-flow`**](#deer-flow) | 86,747 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1173 / 0 / 1173 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B31-2eb872?style=flat-square) |
-| 21 | [**`strix`**](#strix) | 81,940 | Cybersecurity | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 785 / 0 / 785 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B167-2eb872?style=flat-square) |
-| 22 | [**`DeepTutor`**](#deeptutor) | 68,958 | Education | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 576 / 0 / 576 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B141-2eb872?style=flat-square) |
-| 23 | [**`crewAI`**](#crewai) | 62,199 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1723 / 0 / 1723 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B48-2eb872?style=flat-square) |
-| 24 | [**`multica`**](#multica) | 61,565 | Multi-Agent |  | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 2453 / 0 / 2453 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B152-2eb872?style=flat-square) |
-| 25 | [**`airi`**](#airi) | 52,563 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 304 / 0 / 304 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B22-2eb872?style=flat-square) |
-| 26 | [**`nanobot`**](#nanobot) | 50,958 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 653 / 0 / 653 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B17-2eb872?style=flat-square) |
-| 27 | [**`AstrBot`**](#astrbot) | 48,753 | Agent Framework | ![](https://img.shields.io/badge/-AGPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1373 / 0 / 1373 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B38-2eb872?style=flat-square) |
-| 28 | [**`LibreChat`**](#librechat) | 48,547 | Chat Interface | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 827 / 0 / 827 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B46-2eb872?style=flat-square) |
-| 29 | [**`agno`**](#agno) | 43,609 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 2165 / 0 / 2165 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B25-2eb872?style=flat-square) |
-| 30 | [**`oh-my-pi`**](#oh-my-pi) | 41,887 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 2144 / 0 / 2144 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B54-2eb872?style=flat-square) |
-| 31 | [**`CopilotKit`**](#copilotkit) | 39,393 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 495 / 0 / 495 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B6-2eb872?style=flat-square) |
-| 32 | [**`QwenPaw`**](#qwenpaw) | 38,700 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1326 / 0 / 1326 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B24-2eb872?style=flat-square) |
-| 33 | [**`onyx`**](#onyx) | 33,910 | Chat Interface |  | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 730 / 0 / 730 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B10-2eb872?style=flat-square) |
-| 34 | [**`deepagents`**](#deepagents) | 32,213 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 259 / 0 / 259 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B40-2eb872?style=flat-square) |
-| 35 | [**`smolagents`**](#smolagents) | 30,950 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 653 / 0 / 653 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B4-2eb872?style=flat-square) |
-| 36 | [**`crush`**](#crush) | 29,832 | Coding |  | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 623 / 0 / 623 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B17-2eb872?style=flat-square) |
-| 37 | [**`mlflow`**](#mlflow) | 29,713 | MLOps | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1292 / 0 / 1292 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B339-2eb872?style=flat-square) |
-| 38 | [**`kilocode`**](#kilocode) | 28,396 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 1214 / 0 / 1214 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B14-2eb872?style=flat-square) |
-| 39 | [**`haystack`**](#haystack) | 27,321 | RAG | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 218 / 0 / 218 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B17-2eb872?style=flat-square) |
-| 40 | [**`skills`**](#skills) | 27,180 | Skills | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 56 / 0 / 56 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B354-2eb872?style=flat-square) |
-| 41 | [**`openwork`**](#openwork) | 24,869 | Coding |  | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 468 / 0 / 468 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B10-2eb872?style=flat-square) |
-| 42 | [**`ag-ui`**](#ag-ui) | 23,875 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 772 / 0 / 772 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B78-2eb872?style=flat-square) |
-| 43 | [**`opik`**](#opik) | 23,705 | Observability | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Java-3178c6?style=flat-square) | 186 / 0 / 186 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B9-2eb872?style=flat-square) |
-| 44 | [**`OpenJarvis`**](#openjarvis) | 23,619 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 166 / 0 / 166 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B169-2eb872?style=flat-square) |
-| 45 | [**`prime-agent`**](#prime-agent) | 23,302 | Coding |  | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 155 / 0 / 155 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B13-2eb872?style=flat-square) |
-| 46 | [**`adk-python`**](#adk-python) | 22,805 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 708 / 0 / 708 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B8-2eb872?style=flat-square) |
-| 47 | [**`pydantic-ai`**](#pydantic-ai) | 21,899 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 3138 / 0 / 3138 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B20-2eb872?style=flat-square) |
-| 48 | [**`DB-GPT`**](#db-gpt) | 20,445 | Data | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 600 / 0 / 600 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B7-2eb872?style=flat-square) |
-| 49 | [**`agent-zero`**](#agent-zero) | 20,217 | Agent Framework |  | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 60 / 0 / 60 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B7-2eb872?style=flat-square) |
-| 50 | [**`eliza`**](#eliza) | 20,009 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 11616 / 0 / 11616 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B4-2eb872?style=flat-square) |
-| 51 | [**`OpenSandbox`**](#opensandbox) | 18,599 | Sandbox | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 333 / 0 / 333 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B21-2eb872?style=flat-square) |
-| 52 | [**`qm`**](#qm) | 16,706 | Agent Platform | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 1445 / 0 / 1445 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B8-2eb872?style=flat-square) |
-| 53 | [**`agent-orchestrator`**](#agent-orchestrator) | 16,153 | Multi-Agent | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 2582 / 0 / 2582 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B35-2eb872?style=flat-square) |
-| 54 | [**`eigent`**](#eigent) | 16,062 | Agent Platform | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 275 / 0 / 275 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
-| 55 | [**`E2B`**](#e2b) | 15,358 | Sandbox | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 155 / 0 / 155 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B21-2eb872?style=flat-square) |
-| 56 | [**`BrowserOS`**](#browseros) | 14,796 | Browser Agent | ![](https://img.shields.io/badge/-AGPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 189 / 0 / 189 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B8-2eb872?style=flat-square) |
-| 57 | [**`MiMo-Code`**](#mimo-code) | 13,803 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 1219 / 0 / 1219 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/--7-95a5a6?style=flat-square) |
-| 58 | [**`presidio`**](#presidio) | 12,481 | Cybersecurity | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 464 / 0 / 464 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B20-2eb872?style=flat-square) |
-| 59 | [**`PraisonAI`**](#praisonai) | 10,617 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 298 / 0 / 298 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B2-2eb872?style=flat-square) |
-| 60 | [**`local-deep-research`**](#local-deep-research) | 9,877 | Research | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 2603 / 0 / 2603 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B9-2eb872?style=flat-square) |
-| 61 | [**`OpenResearch`**](#openresearch) | 8,989 | Research | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 82 / 0 / 82 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B20-2eb872?style=flat-square) |
-| 62 | [**`bb`**](#bb) | 7,032 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 1460 / 0 / 1460 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B26-2eb872?style=flat-square) |
-| 63 | [**`agents-cli`**](#agents-cli) | 6,639 | Cloud Tooling | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 13 / 0 / 13 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B3-2eb872?style=flat-square) |
-| 64 | [**`basic-memory`**](#basic-memory) | 5,073 | Agent Memory | ![](https://img.shields.io/badge/-AGPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 21 / 0 / 21 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B12-2eb872?style=flat-square) |
-| 65 | [**`agency-swarm`**](#agency-swarm) | 4,662 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 13 / 0 / 13 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/--1-95a5a6?style=flat-square) |
-| 66 | [**`OpenIntelligentUI`**](#openintelligentui) | 4,522 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 106 / 0 / 106 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B6-2eb872?style=flat-square) |
-| 67 | [**`openscience`**](#openscience) | 4,510 | Research | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 12 / 0 / 12 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B3-2eb872?style=flat-square) |
-| 68 | [**`ms-agent`**](#ms-agent) | 4,450 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 109 / 0 / 109 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B2-2eb872?style=flat-square) |
-| 69 | [**`fx`**](#fx) | 4,409 | Coding | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Zig-3178c6?style=flat-square) | 572 / 0 / 572 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B3-2eb872?style=flat-square) |
-| 70 | [**`langroid`**](#langroid) | 4,161 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 53 / 0 / 53 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
-| 71 | [**`agent-toolkit-for-aws`**](#agent-toolkit-for-aws) | 3,863 | Skills | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 109 / 0 / 109 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B3-2eb872?style=flat-square) |
-| 72 | [**`SoL-Pi`**](#sol-pi) | 3,764 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 97 / 0 / 97 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
-| 73 | [**`goclaw`**](#goclaw) | 3,746 | Agent Framework |  | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 296 / 0 / 296 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B2-2eb872?style=flat-square) |
-| 74 | [**`beeai-framework`**](#beeai-framework) | 3,470 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 5 / 0 / 5 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 75 | [**`skills`**](#skills) | 3,369 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 99 / 0 / 99 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 76 | [**`PolyStrata`**](#polystrata) | 3,097 | LLM Runtime | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-C++-3178c6?style=flat-square) | 89 / 0 / 89 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B31-2eb872?style=flat-square) |
-| 77 | [**`cccc`**](#cccc) | 1,387 | Multi-Agent | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 22 / 0 / 22 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B2-2eb872?style=flat-square) |
-| 78 | [**`qa-skills`**](#qa-skills) | 377 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-JavaScript-3178c6?style=flat-square) | 2 / 0 / 2 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B2-2eb872?style=flat-square) |
-| 79 | [**`llm-wiki-v2`**](#llm-wiki-v2) | 365 | RAG | ![](https://img.shields.io/badge/-AGPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 2 / 0 / 2 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
-| 80 | [**`langsmith-cli`**](#langsmith-cli) | 82 | Observability | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 58 / 0 / 58 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 81 | [**`taskade`**](#taskade) | 74 | Workspace |  | ![](https://img.shields.io/badge/-N/A-3178c6?style=flat-square) | 3 / 0 / 3 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 82 | [**`e2e-skills`**](#e2e-skills) | 31 | Skills | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 3 / 0 / 3 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 83 | [**`openinterpreter`**](#openinterpreter) | 69,124 | Computer Control | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 39 / 0 / 39 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B8-2eb872?style=flat-square) |
-| 84 | [**`llama_index`**](#llama_index) | 53,371 | RAG | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1883 / 0 / 1883 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B2-2eb872?style=flat-square) |
-| 85 | [**`langgraph`**](#langgraph) | 46,715 | Agent Orchestration | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 556 / 0 / 556 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B45-2eb872?style=flat-square) |
-| 86 | [**`openhuman`**](#openhuman) | 43,303 | Agent Framework | ![](https://img.shields.io/badge/-GPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 327 / 0 / 327 | ![](https://img.shields.io/badge/-8d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B14-2eb872?style=flat-square) |
-| 87 | [**`pentagi`**](#pentagi) | 36,822 | Cybersecurity | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 100 / 0 / 100 | ![](https://img.shields.io/badge/-16d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B58-2eb872?style=flat-square) |
-| 88 | [**`graphiti`**](#graphiti) | 33,870 | Agent Memory | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 614 / 0 / 614 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B53-2eb872?style=flat-square) |
-| 89 | [**`gpt-researcher`**](#gpt-researcher) | 31,310 | Research | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 154 / 0 / 154 | ![](https://img.shields.io/badge/-4d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B17-2eb872?style=flat-square) |
-| 90 | [**`SkillSpector`**](#skillspector) | 30,483 | Cybersecurity | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 375 / 0 / 375 | ![](https://img.shields.io/badge/-5d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B98-2eb872?style=flat-square) |
-| 91 | [**`picoclaw`**](#picoclaw) | 30,221 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 37 / 0 / 37 | ![](https://img.shields.io/badge/-27d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 92 | [**`owl`**](#owl) | 20,212 | Multi-Agent |  | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 125 / 0 / 125 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
-| 93 | [**`openfang`**](#openfang) | 18,295 | Agent Platform | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 140 / 0 / 140 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/--4-95a5a6?style=flat-square) |
-| 94 | [**`camel`**](#camel) | 18,161 | Multi-Agent | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 749 / 0 / 749 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B6-2eb872?style=flat-square) |
-| 95 | [**`FreeToken`**](#freetoken) | 18,143 | LLM Runtime | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 521 / 0 / 521 | ![](https://img.shields.io/badge/-5d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B10-2eb872?style=flat-square) |
-| 96 | [**`DeepCode`**](#deepcode) | 16,950 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 110 / 0 / 110 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
-| 97 | [**`semantica`**](#semantica) | 15,169 | Agent Memory | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 134 / 0 / 134 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B3-2eb872?style=flat-square) |
-| 98 | [**`mini-swe-agent`**](#mini-swe-agent) | 10,851 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 209 / 0 / 209 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B41-2eb872?style=flat-square) |
-| 99 | [**`oasis`**](#oasis) | 5,559 | Swarm | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 61 / 0 / 61 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B2-2eb872?style=flat-square) |
-| 100 | [**`transformerlab-app`**](#transformerlab-app) | 5,195 | Machine Learning | ![](https://img.shields.io/badge/-AGPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-10d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 101 | [**`OpenAgentsControl`**](#openagentscontrol) | 5,008 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 69 / 0 / 69 | ![](https://img.shields.io/badge/-29d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
-| 102 | [**`skills`**](#skills) | 4,604 | Skills | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 25 / 0 / 25 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B10-2eb872?style=flat-square) |
-| 103 | [**`anthropic-sdk-python`**](#anthropic-sdk-python) | 4,218 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 305 / 0 / 305 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B4-2eb872?style=flat-square) |
-| 104 | [**`skills`**](#skills) | 3,769 | Skills | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Shell-3178c6?style=flat-square) | 68 / 0 / 68 | ![](https://img.shields.io/badge/-6d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B6-2eb872?style=flat-square) |
-| 105 | [**`atomic-agent`**](#atomic-agent) | 3,664 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 38 / 0 / 38 | ![](https://img.shields.io/badge/-5d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B3-2eb872?style=flat-square) |
-| 106 | [**`MTPLX`**](#mtplx) | 3,058 | LLM Runtime | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 70 / 0 / 70 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B2-2eb872?style=flat-square) |
-| 107 | [**`moltis`**](#moltis) | 3,033 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 122 / 0 / 122 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 108 | [**`waku-agent`**](#waku-agent) | 2,516 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 50 / 0 / 50 | ![](https://img.shields.io/badge/-5d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B4-2eb872?style=flat-square) |
-| 109 | [**`TokenWise`**](#tokenwise) | 2,309 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 16 / 0 / 16 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/--1-95a5a6?style=flat-square) |
-| 110 | [**`ADR`**](#adr) | 2,195 | Cybersecurity | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 52 / 0 / 52 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B4-2eb872?style=flat-square) |
-| 111 | [**`Adala`**](#adala) | 1,653 | Data Labeling | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 44 / 0 / 44 | ![](https://img.shields.io/badge/-16d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
-| 112 | [**`Agents`**](#agents) | 1,133 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 112 / 0 / 112 | ![](https://img.shields.io/badge/-5d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
-| 113 | [**`agent-second-brain`**](#agent-second-brain) | 543 | Knowledge Management | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 8 / 0 / 8 | ![](https://img.shields.io/badge/-11d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
-| 114 | [**`playwright-skill`**](#playwright-skill) | 440 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-JavaScript-3178c6?style=flat-square) | 1 / 0 / 1 | ![](https://img.shields.io/badge/-9d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 115 | [**`agent-control-standard`**](#agent-control-standard) | 314 | Cybersecurity | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 305 / 0 / 305 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
-| 116 | [**`test-automation-skills-agents`**](#test-automation-skills-agents) | 281 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Java-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-11d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 117 | [**`gollem`**](#gollem) | 203 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 5 / 0 / 5 | ![](https://img.shields.io/badge/-7d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 118 | [**`topsha`**](#topsha) | 149 | Computer Control | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 2 / 0 / 2 | ![](https://img.shields.io/badge/-25d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 119 | [**`Sipp`**](#sipp) | 133 | LLM Runtime | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-26d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B2-2eb872?style=flat-square) |
-| 120 | [**`MiroFish`**](#mirofish) | 88,710 | Swarm | ![](https://img.shields.io/badge/-AGPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 282 / 0 / 282 | ![](https://img.shields.io/badge/-69d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B55-2eb872?style=flat-square) |
-| 121 | [**`CLI-Anything`**](#cli-anything) | 75,628 | Tool Integration | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 446 / 0 / 446 | ![](https://img.shields.io/badge/-33d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B222-2eb872?style=flat-square) |
-| 122 | [**`MetaGPT`**](#metagpt) | 71,852 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 179 / 0 / 179 | ![](https://img.shields.io/badge/-336d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B4-2eb872?style=flat-square) |
-| 123 | [**`autogen`**](#autogen) | 62,042 | Multi-Agent | ![](https://img.shields.io/badge/-CC--BY--4.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1168 / 0 / 1168 | ![](https://img.shields.io/badge/-41d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/--3-95a5a6?style=flat-square) |
-| 124 | [**`aider`**](#aider) | 50,585 | Coding | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 2081 / 0 / 2081 | ![](https://img.shields.io/badge/-215d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B18-2eb872?style=flat-square) |
-| 125 | [**`UI-TARS-desktop`**](#ui-tars-desktop) | 39,601 | Computer Control | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 490 / 0 / 490 | ![](https://img.shields.io/badge/-76d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/--2-95a5a6?style=flat-square) |
-| 126 | [**`DeepSeek-Reasonix`**](#deepseek-reasonix) | 35,877 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 738 / 0 / 738 | ![](https://img.shields.io/badge/-41d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/--14-95a5a6?style=flat-square) |
-| 127 | [**`ChatDev`**](#chatdev) | 35,008 | Multi-Agent | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 136 / 0 / 136 | ![](https://img.shields.io/badge/-47d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B8-2eb872?style=flat-square) |
-| 128 | [**`letta`**](#letta) | 25,812 | Agent Memory | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-N/A-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-66d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B9-2eb872?style=flat-square) |
-| 129 | [**`babyagi`**](#babyagi) | 22,364 | Task Automation |  | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 29 / 0 / 29 | ![](https://img.shields.io/badge/-327d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/--1-95a5a6?style=flat-square) |
-| 130 | [**`swarm`**](#swarm) | 22,359 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 42 / 0 / 42 | ![](https://img.shields.io/badge/-252d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B5-2eb872?style=flat-square) |
-| 131 | [**`DeepResearch`**](#deepresearch) | 20,237 | Research | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 107 / 0 / 107 | ![](https://img.shields.io/badge/-299d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B9-2eb872?style=flat-square) |
-| 132 | [**`hexstrike-ai`**](#hexstrike-ai) | 16,593 | Cybersecurity | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 142 / 0 / 142 | ![](https://img.shields.io/badge/-142d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B128-2eb872?style=flat-square) |
-| 133 | [**`AutoResearchClaw`**](#autoresearchclaw) | 15,111 | Research | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 30 / 0 / 30 | ![](https://img.shields.io/badge/-127d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B5-2eb872?style=flat-square) |
-| 134 | [**`llmware`**](#llmware) | 14,824 | RAG | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 104 / 0 / 104 | ![](https://img.shields.io/badge/-83d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/--2-95a5a6?style=flat-square) |
-| 135 | [**`ironclaw`**](#ironclaw) | 12,729 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 1568 / 0 / 1568 | ![](https://img.shields.io/badge/-44d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
-| 136 | [**`ml-intern`**](#ml-intern) | 10,739 | Machine Learning | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-62d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/--3-95a5a6?style=flat-square) |
-| 137 | [**`T3MP3ST`**](#t3mp3st) | 7,553 | Cybersecurity | ![](https://img.shields.io/badge/-AGPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 22 / 0 / 22 | ![](https://img.shields.io/badge/-106d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B25-2eb872?style=flat-square) |
-| 138 | [**`ClawTeam`**](#clawteam) | 5,566 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 35 / 0 / 35 | ![](https://img.shields.io/badge/-228d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 139 | [**`tinyagi`**](#tinyagi) | 3,639 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 72 / 0 / 72 | ![](https://img.shields.io/badge/-268d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/--2-95a5a6?style=flat-square) |
-| 140 | [**`LocalAGI`**](#localagi) | 2,022 | Agent Platform | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 69 / 0 / 69 | ![](https://img.shields.io/badge/-52d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/--1-95a5a6?style=flat-square) |
-| 141 | [**`sgr-agent-core`**](#sgr-agent-core) | 1,133 | Reasoning | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 28 / 0 / 28 | ![](https://img.shields.io/badge/-98d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 142 | [**`LabClaw`**](#labclaw) | 1,097 | Research |  | ![](https://img.shields.io/badge/-N/A-3178c6?style=flat-square) | 4 / 0 / 4 | ![](https://img.shields.io/badge/-279d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 143 | [**`pool`**](#pool) | 460 | Coding |  | ![](https://img.shields.io/badge/-N/A-3178c6?style=flat-square) | 38 / 0 / 38 | ![](https://img.shields.io/badge/-127d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 144 | [**`NeuralDeskApp`**](#neuraldeskapp) | 332 | Agent Framework |  | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 21 / 0 / 21 | ![](https://img.shields.io/badge/-222d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 145 | [**`codebuddy`**](#codebuddy) | 142 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 18 / 0 / 18 | ![](https://img.shields.io/badge/-118d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 146 | [**`Choir`**](#choir) | 120 | Multi-Agent | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 4 / 0 / 4 | ![](https://img.shields.io/badge/-67d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 147 | [**`unit-tests-skills`**](#unit-tests-skills) | 77 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Shell-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-91d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 148 | [**`robotframework-agentskills`**](#robotframework-agentskills) | 41 | Skills | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1 / 0 / 1 | ![](https://img.shields.io/badge/-46d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 149 | [**`playwright-py-skill`**](#playwright-py-skill) | 5 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 13 / 0 / 13 | ![](https://img.shields.io/badge/-45d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 150 | [**`cypress-agent-skill`**](#cypress-agent-skill) | 4 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Shell-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-291d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 151 | [**`SkillOS`**](#skillos) | 1 | Governance | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-327d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 152 | [**`qa-patrol`**](#qa-patrol) | 1 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-N/A-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-310d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 153 | [**`playwright-audit-skill`**](#playwright-audit-skill) | 1 | Skills |  | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-278d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
-| 154 | [**`AgentGPT`**](#agentgpt) | 36,259 | Agent Platform | ![](https://img.shields.io/badge/-GPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 219 / 0 / 219 | ![](https://img.shields.io/badge/-604d-e74c3c?style=flat-square) | ![](https://img.shields.io/badge/--4-95a5a6?style=flat-square) |
-| 155 | [**`storm`**](#storm) | 32,088 | Research | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 133 / 0 / 133 | ![](https://img.shields.io/badge/-449d-e74c3c?style=flat-square) | ![](https://img.shields.io/badge/-%2B6-2eb872?style=flat-square) |
-| 156 | [**`SuperAGI`**](#superagi) | 17,759 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 271 / 0 / 271 | ![](https://img.shields.io/badge/-700d-e74c3c?style=flat-square) | ![](https://img.shields.io/badge/--6-95a5a6?style=flat-square) |
+| 1 | [**`openclaw`**](#openclaw) | 396,751 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 10024 / 0 / 10024 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B110-2eb872?style=flat-square) |
+| 2 | [**`superpowers`**](#superpowers) | 343,302 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Shell-3178c6?style=flat-square) | 254 / 0 / 254 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B808-2eb872?style=flat-square) |
+| 3 | [**`hermes-agent`**](#hermes-agent) | 275,970 | Agent Framework |  | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 58895 / 0 / 58895 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B408-2eb872?style=flat-square) |
+| 4 | [**`opencode`**](#opencode) | 235,996 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 4001 / 0 / 4001 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B574-2eb872?style=flat-square) |
+| 5 | [**`n8n`**](#n8n) | 215,415 | Workflow Automation |  | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 1161 / 0 / 1161 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B397-2eb872?style=flat-square) |
+| 6 | [**`ollama`**](#ollama) | 191,293 | LLM Runtime | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 5344 / 0 / 5344 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B183-2eb872?style=flat-square) |
+| 7 | [**`AutoGPT`**](#autogpt) | 188,716 | Agent Platform |  | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 790 / 0 / 790 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B35-2eb872?style=flat-square) |
+| 8 | [**`dify`**](#dify) | 163,670 | Workflow Automation |  | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1724 / 0 / 1724 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B104-2eb872?style=flat-square) |
+| 9 | [**`open-webui`**](#open-webui) | 161,975 | Chat Interface |  | ![](https://img.shields.io/badge/-Svelte-3178c6?style=flat-square) | 296 / 0 / 296 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B183-2eb872?style=flat-square) |
+| 10 | [**`claude-code`**](#claude-code) | 160,339 | Coding |  | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 12801 / 0 / 12801 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B172-2eb872?style=flat-square) |
+| 11 | [**`langchain`**](#langchain) | 151,158 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 873 / 0 / 873 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B45-2eb872?style=flat-square) |
+| 12 | [**`llama.cpp`**](#llama.cpp) | 140,563 | LLM Runtime | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-C++-3178c6?style=flat-square) | 3401 / 0 / 3401 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B266-2eb872?style=flat-square) |
+| 13 | [**`pi`**](#pi) | 129,374 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 344 / 0 / 344 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B732-2eb872?style=flat-square) |
+| 14 | [**`paperclip`**](#paperclip) | 124,166 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 6946 / 0 / 6946 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B363-2eb872?style=flat-square) |
+| 15 | [**`vllm`**](#vllm) | 99,538 | LLM Runtime | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 14113 / 0 / 14113 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B165-2eb872?style=flat-square) |
+| 16 | [**`worldmonitor`**](#worldmonitor) | 96,151 | Intelligence Monitoring | ![](https://img.shields.io/badge/-AGPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 394 / 0 / 394 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B98-2eb872?style=flat-square) |
+| 17 | [**`ragflow`**](#ragflow) | 95,859 | RAG | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 1219 / 0 / 1219 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B50-2eb872?style=flat-square) |
+| 18 | [**`deer-flow`**](#deer-flow) | 86,763 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1182 / 0 / 1182 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B47-2eb872?style=flat-square) |
+| 19 | [**`strix`**](#strix) | 82,061 | Cybersecurity | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 785 / 0 / 785 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B288-2eb872?style=flat-square) |
+| 20 | [**`DeepTutor`**](#deeptutor) | 69,071 | Education | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 589 / 0 / 589 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B254-2eb872?style=flat-square) |
+| 21 | [**`crewAI`**](#crewai) | 62,225 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1741 / 0 / 1741 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B74-2eb872?style=flat-square) |
+| 22 | [**`multica`**](#multica) | 61,660 | Multi-Agent |  | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 2466 / 0 / 2466 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B247-2eb872?style=flat-square) |
+| 23 | [**`airi`**](#airi) | 52,575 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 307 / 0 / 307 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B34-2eb872?style=flat-square) |
+| 24 | [**`nanobot`**](#nanobot) | 50,980 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 658 / 0 / 658 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B39-2eb872?style=flat-square) |
+| 25 | [**`AstrBot`**](#astrbot) | 48,795 | Agent Framework | ![](https://img.shields.io/badge/-AGPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1380 / 0 / 1380 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B80-2eb872?style=flat-square) |
+| 26 | [**`LibreChat`**](#librechat) | 48,570 | Chat Interface | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 811 / 0 / 811 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B69-2eb872?style=flat-square) |
+| 27 | [**`agno`**](#agno) | 43,617 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 2174 / 0 / 2174 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B33-2eb872?style=flat-square) |
+| 28 | [**`oh-my-pi`**](#oh-my-pi) | 41,939 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 2247 / 0 / 2247 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B106-2eb872?style=flat-square) |
+| 29 | [**`QwenPaw`**](#qwenpaw) | 38,722 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1315 / 0 / 1315 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B46-2eb872?style=flat-square) |
+| 30 | [**`onyx`**](#onyx) | 33,916 | Chat Interface |  | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 754 / 0 / 754 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B16-2eb872?style=flat-square) |
+| 31 | [**`graphiti`**](#graphiti) | 33,885 | Agent Memory | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 616 / 0 / 616 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B68-2eb872?style=flat-square) |
+| 32 | [**`deepagents`**](#deepagents) | 32,229 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 266 / 0 / 266 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B56-2eb872?style=flat-square) |
+| 33 | [**`smolagents`**](#smolagents) | 30,967 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 652 / 0 / 652 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B21-2eb872?style=flat-square) |
+| 34 | [**`mlflow`**](#mlflow) | 30,062 | MLOps | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1302 / 0 / 1302 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B688-2eb872?style=flat-square) |
+| 35 | [**`crush`**](#crush) | 29,851 | Coding |  | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 621 / 0 / 621 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B36-2eb872?style=flat-square) |
+| 36 | [**`kilocode`**](#kilocode) | 28,402 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 1217 / 0 / 1217 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B20-2eb872?style=flat-square) |
+| 37 | [**`skills`**](#skills) | 27,415 | Skills | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 56 / 0 / 56 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B589-2eb872?style=flat-square) |
+| 38 | [**`haystack`**](#haystack) | 27,325 | RAG | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 230 / 0 / 230 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B21-2eb872?style=flat-square) |
+| 39 | [**`openwork`**](#openwork) | 24,874 | Coding |  | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 470 / 0 / 470 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B15-2eb872?style=flat-square) |
+| 40 | [**`ag-ui`**](#ag-ui) | 23,909 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 772 / 0 / 772 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B112-2eb872?style=flat-square) |
+| 41 | [**`OpenJarvis`**](#openjarvis) | 23,761 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 168 / 0 / 168 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B311-2eb872?style=flat-square) |
+| 42 | [**`opik`**](#opik) | 23,713 | Observability | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Java-3178c6?style=flat-square) | 177 / 0 / 177 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B17-2eb872?style=flat-square) |
+| 43 | [**`prime-agent`**](#prime-agent) | 23,311 | Coding |  | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 156 / 0 / 156 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B22-2eb872?style=flat-square) |
+| 44 | [**`adk-python`**](#adk-python) | 22,813 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 740 / 0 / 740 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B16-2eb872?style=flat-square) |
+| 45 | [**`pydantic-ai`**](#pydantic-ai) | 21,918 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 3118 / 0 / 3118 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B39-2eb872?style=flat-square) |
+| 46 | [**`agent-zero`**](#agent-zero) | 20,226 | Agent Framework |  | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 64 / 0 / 64 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B16-2eb872?style=flat-square) |
+| 47 | [**`eliza`**](#eliza) | 20,009 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 11617 / 0 / 11617 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B4-2eb872?style=flat-square) |
+| 48 | [**`OpenSandbox`**](#opensandbox) | 18,609 | Sandbox | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 342 / 0 / 342 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B31-2eb872?style=flat-square) |
+| 49 | [**`DeepCode`**](#deepcode) | 16,951 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 111 / 0 / 111 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B2-2eb872?style=flat-square) |
+| 50 | [**`qm`**](#qm) | 16,709 | Agent Platform | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 1454 / 0 / 1454 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B11-2eb872?style=flat-square) |
+| 51 | [**`agent-orchestrator`**](#agent-orchestrator) | 16,176 | Multi-Agent | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 2609 / 0 / 2609 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B58-2eb872?style=flat-square) |
+| 52 | [**`eigent`**](#eigent) | 16,065 | Agent Platform | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 272 / 0 / 272 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B4-2eb872?style=flat-square) |
+| 53 | [**`E2B`**](#e2b) | 15,361 | Sandbox | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 157 / 0 / 157 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B24-2eb872?style=flat-square) |
+| 54 | [**`BrowserOS`**](#browseros) | 14,807 | Browser Agent | ![](https://img.shields.io/badge/-AGPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 189 / 0 / 189 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B19-2eb872?style=flat-square) |
+| 55 | [**`MiMo-Code`**](#mimo-code) | 13,801 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 1220 / 0 / 1220 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/--9-95a5a6?style=flat-square) |
+| 56 | [**`presidio`**](#presidio) | 12,487 | Cybersecurity | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 465 / 0 / 465 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B26-2eb872?style=flat-square) |
+| 57 | [**`PraisonAI`**](#praisonai) | 10,622 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 224 / 0 / 224 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B7-2eb872?style=flat-square) |
+| 58 | [**`local-deep-research`**](#local-deep-research) | 9,885 | Research | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 2591 / 0 / 2591 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B17-2eb872?style=flat-square) |
+| 59 | [**`OpenResearch`**](#openresearch) | 9,024 | Research | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 83 / 0 / 83 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B55-2eb872?style=flat-square) |
+| 60 | [**`bb`**](#bb) | 7,055 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 1455 / 0 / 1455 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B49-2eb872?style=flat-square) |
+| 61 | [**`basic-memory`**](#basic-memory) | 5,079 | Agent Memory | ![](https://img.shields.io/badge/-AGPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 27 / 0 / 27 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B18-2eb872?style=flat-square) |
+| 62 | [**`openscience`**](#openscience) | 4,512 | Research | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 13 / 0 / 13 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B5-2eb872?style=flat-square) |
+| 63 | [**`ms-agent`**](#ms-agent) | 4,450 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 107 / 0 / 107 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B2-2eb872?style=flat-square) |
+| 64 | [**`fx`**](#fx) | 4,413 | Coding | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Zig-3178c6?style=flat-square) | 578 / 0 / 578 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B7-2eb872?style=flat-square) |
+| 65 | [**`langroid`**](#langroid) | 4,161 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 52 / 0 / 52 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
+| 66 | [**`agent-toolkit-for-aws`**](#agent-toolkit-for-aws) | 3,864 | Skills | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 106 / 0 / 106 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B4-2eb872?style=flat-square) |
+| 67 | [**`SoL-Pi`**](#sol-pi) | 3,765 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 97 / 0 / 97 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B2-2eb872?style=flat-square) |
+| 68 | [**`goclaw`**](#goclaw) | 3,746 | Agent Framework |  | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 294 / 0 / 294 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B2-2eb872?style=flat-square) |
+| 69 | [**`skills`**](#skills) | 3,369 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 100 / 0 / 100 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 70 | [**`PolyStrata`**](#polystrata) | 3,133 | LLM Runtime | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-C++-3178c6?style=flat-square) | 100 / 0 / 100 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B67-2eb872?style=flat-square) |
+| 71 | [**`TokenWise`**](#tokenwise) | 2,309 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 16 / 0 / 16 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/--1-95a5a6?style=flat-square) |
+| 72 | [**`cccc`**](#cccc) | 1,386 | Multi-Agent | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 21 / 0 / 21 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
+| 73 | [**`qa-skills`**](#qa-skills) | 378 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-JavaScript-3178c6?style=flat-square) | 2 / 0 / 2 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B3-2eb872?style=flat-square) |
+| 74 | [**`langsmith-cli`**](#langsmith-cli) | 82 | Observability | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 57 / 0 / 57 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 75 | [**`taskade`**](#taskade) | 74 | Workspace |  | ![](https://img.shields.io/badge/-N/A-3178c6?style=flat-square) | 3 / 0 / 3 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 76 | [**`e2e-skills`**](#e2e-skills) | 31 | Skills | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 3 / 0 / 3 | ![](https://img.shields.io/badge/-Today-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 77 | [**`deepseek-harness`**](#deepseek-harness) | 299,822 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B885-2eb872?style=flat-square) |
+| 78 | [**`agent-skills`**](#agent-skills) | 126,617 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-JavaScript-3178c6?style=flat-square) | 141 / 0 / 141 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B290-2eb872?style=flat-square) |
+| 79 | [**`openinterpreter`**](#openinterpreter) | 69,124 | Computer Control | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 39 / 0 / 39 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B8-2eb872?style=flat-square) |
+| 80 | [**`llama_index`**](#llama_index) | 53,379 | RAG | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1888 / 0 / 1888 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B10-2eb872?style=flat-square) |
+| 81 | [**`langgraph`**](#langgraph) | 46,753 | Agent Orchestration | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 559 / 0 / 559 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B83-2eb872?style=flat-square) |
+| 82 | [**`openhuman`**](#openhuman) | 43,314 | Agent Framework | ![](https://img.shields.io/badge/-GPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 327 / 0 / 327 | ![](https://img.shields.io/badge/-9d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B25-2eb872?style=flat-square) |
+| 83 | [**`CopilotKit`**](#copilotkit) | 39,401 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 500 / 0 / 500 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B14-2eb872?style=flat-square) |
+| 84 | [**`pentagi`**](#pentagi) | 36,866 | Cybersecurity | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 100 / 0 / 100 | ![](https://img.shields.io/badge/-16d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B102-2eb872?style=flat-square) |
+| 85 | [**`gpt-researcher`**](#gpt-researcher) | 31,318 | Research | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 155 / 0 / 155 | ![](https://img.shields.io/badge/-5d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B25-2eb872?style=flat-square) |
+| 86 | [**`SkillSpector`**](#skillspector) | 30,547 | Cybersecurity | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 381 / 0 / 381 | ![](https://img.shields.io/badge/-6d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B162-2eb872?style=flat-square) |
+| 87 | [**`picoclaw`**](#picoclaw) | 30,223 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 36 / 0 / 36 | ![](https://img.shields.io/badge/-28d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B2-2eb872?style=flat-square) |
+| 88 | [**`DB-GPT`**](#db-gpt) | 20,448 | Data | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 604 / 0 / 604 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B10-2eb872?style=flat-square) |
+| 89 | [**`owl`**](#owl) | 20,212 | Multi-Agent |  | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 125 / 0 / 125 | ![](https://img.shields.io/badge/-3d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
+| 90 | [**`openfang`**](#openfang) | 18,295 | Agent Platform | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 140 / 0 / 140 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/--4-95a5a6?style=flat-square) |
+| 91 | [**`camel`**](#camel) | 18,163 | Multi-Agent | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 762 / 0 / 762 | ![](https://img.shields.io/badge/-3d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B8-2eb872?style=flat-square) |
+| 92 | [**`FreeToken`**](#freetoken) | 18,147 | LLM Runtime | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 524 / 0 / 524 | ![](https://img.shields.io/badge/-6d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B14-2eb872?style=flat-square) |
+| 93 | [**`semantica`**](#semantica) | 15,173 | Agent Memory | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 135 / 0 / 135 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B7-2eb872?style=flat-square) |
+| 94 | [**`NOCA`**](#noca) | 12,231 | Computer Control | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 103 / 0 / 103 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B0-95a5a6?style=flat-square) |
+| 95 | [**`mini-swe-agent`**](#mini-swe-agent) | 10,874 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 212 / 0 / 212 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B64-2eb872?style=flat-square) |
+| 96 | [**`agents-cli`**](#agents-cli) | 6,638 | Cloud Tooling | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 13 / 0 / 13 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B2-2eb872?style=flat-square) |
+| 97 | [**`oasis`**](#oasis) | 5,563 | Swarm | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 61 / 0 / 61 | ![](https://img.shields.io/badge/-3d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B6-2eb872?style=flat-square) |
+| 98 | [**`transformerlab-app`**](#transformerlab-app) | 5,195 | Machine Learning | ![](https://img.shields.io/badge/-AGPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-11d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 99 | [**`OpenAgentsControl`**](#openagentscontrol) | 5,009 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 69 / 0 / 69 | ![](https://img.shields.io/badge/-29d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B2-2eb872?style=flat-square) |
+| 100 | [**`agency-swarm`**](#agency-swarm) | 4,663 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 13 / 0 / 13 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 101 | [**`skills`**](#skills) | 4,609 | Skills | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 25 / 0 / 25 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B15-2eb872?style=flat-square) |
+| 102 | [**`OpenIntelligentUI`**](#openintelligentui) | 4,527 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 106 / 0 / 106 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B11-2eb872?style=flat-square) |
+| 103 | [**`anthropic-sdk-python`**](#anthropic-sdk-python) | 4,217 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 305 / 0 / 305 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B3-2eb872?style=flat-square) |
+| 104 | [**`skills`**](#skills) | 3,775 | Skills | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Shell-3178c6?style=flat-square) | 68 / 0 / 68 | ![](https://img.shields.io/badge/-7d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B12-2eb872?style=flat-square) |
+| 105 | [**`atomic-agent`**](#atomic-agent) | 3,665 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 38 / 0 / 38 | ![](https://img.shields.io/badge/-6d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B4-2eb872?style=flat-square) |
+| 106 | [**`beeai-framework`**](#beeai-framework) | 3,471 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 9 / 0 / 9 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
+| 107 | [**`MTPLX`**](#mtplx) | 3,060 | LLM Runtime | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 71 / 0 / 71 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B4-2eb872?style=flat-square) |
+| 108 | [**`moltis`**](#moltis) | 3,033 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 122 / 0 / 122 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 109 | [**`waku-agent`**](#waku-agent) | 2,518 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 50 / 0 / 50 | ![](https://img.shields.io/badge/-5d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B6-2eb872?style=flat-square) |
+| 110 | [**`ADR`**](#adr) | 2,204 | Cybersecurity | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 52 / 0 / 52 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B13-2eb872?style=flat-square) |
+| 111 | [**`Adala`**](#adala) | 1,653 | Data Labeling | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 44 / 0 / 44 | ![](https://img.shields.io/badge/-17d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
+| 112 | [**`Agents`**](#agents) | 1,133 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 112 / 0 / 112 | ![](https://img.shields.io/badge/-6d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
+| 113 | [**`agent-second-brain`**](#agent-second-brain) | 543 | Knowledge Management | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 8 / 0 / 8 | ![](https://img.shields.io/badge/-12d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
+| 114 | [**`playwright-skill`**](#playwright-skill) | 440 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-JavaScript-3178c6?style=flat-square) | 1 / 0 / 1 | ![](https://img.shields.io/badge/-10d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 115 | [**`llm-wiki-v2`**](#llm-wiki-v2) | 367 | RAG | ![](https://img.shields.io/badge/-AGPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 2 / 0 / 2 | ![](https://img.shields.io/badge/-1d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B3-2eb872?style=flat-square) |
+| 116 | [**`agent-control-standard`**](#agent-control-standard) | 314 | Cybersecurity | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 309 / 0 / 309 | ![](https://img.shields.io/badge/-2d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
+| 117 | [**`test-automation-skills-agents`**](#test-automation-skills-agents) | 281 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Java-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-12d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 118 | [**`gollem`**](#gollem) | 203 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 5 / 0 / 5 | ![](https://img.shields.io/badge/-7d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 119 | [**`topsha`**](#topsha) | 149 | Computer Control | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 2 / 0 / 2 | ![](https://img.shields.io/badge/-26d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 120 | [**`Sipp`**](#sipp) | 133 | LLM Runtime | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-27d-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-%2B2-2eb872?style=flat-square) |
+| 121 | [**`MiroFish`**](#mirofish) | 88,735 | Swarm | ![](https://img.shields.io/badge/-AGPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 282 / 0 / 282 | ![](https://img.shields.io/badge/-69d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B80-2eb872?style=flat-square) |
+| 122 | [**`CLI-Anything`**](#cli-anything) | 75,750 | Tool Integration | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 445 / 0 / 445 | ![](https://img.shields.io/badge/-34d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B344-2eb872?style=flat-square) |
+| 123 | [**`MetaGPT`**](#metagpt) | 71,853 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 178 / 0 / 178 | ![](https://img.shields.io/badge/-337d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B5-2eb872?style=flat-square) |
+| 124 | [**`autogen`**](#autogen) | 62,038 | Multi-Agent | ![](https://img.shields.io/badge/-CC--BY--4.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1168 / 0 / 1168 | ![](https://img.shields.io/badge/-42d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/--7-95a5a6?style=flat-square) |
+| 125 | [**`aider`**](#aider) | 50,600 | Coding | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 2083 / 0 / 2083 | ![](https://img.shields.io/badge/-216d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B33-2eb872?style=flat-square) |
+| 126 | [**`UI-TARS-desktop`**](#ui-tars-desktop) | 39,602 | Computer Control | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 490 / 0 / 490 | ![](https://img.shields.io/badge/-76d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/--1-95a5a6?style=flat-square) |
+| 127 | [**`DeepSeek-Reasonix`**](#deepseek-reasonix) | 35,869 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 738 / 0 / 738 | ![](https://img.shields.io/badge/-42d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/--22-95a5a6?style=flat-square) |
+| 128 | [**`ChatDev`**](#chatdev) | 35,011 | Multi-Agent | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 136 / 0 / 136 | ![](https://img.shields.io/badge/-48d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B11-2eb872?style=flat-square) |
+| 129 | [**`letta`**](#letta) | 25,819 | Agent Memory | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-N/A-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-67d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B16-2eb872?style=flat-square) |
+| 130 | [**`swarm`**](#swarm) | 22,365 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 42 / 0 / 42 | ![](https://img.shields.io/badge/-253d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B11-2eb872?style=flat-square) |
+| 131 | [**`babyagi`**](#babyagi) | 22,363 | Task Automation |  | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 29 / 0 / 29 | ![](https://img.shields.io/badge/-327d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/--2-95a5a6?style=flat-square) |
+| 132 | [**`DeepResearch`**](#deepresearch) | 20,239 | Research | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 107 / 0 / 107 | ![](https://img.shields.io/badge/-300d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B11-2eb872?style=flat-square) |
+| 133 | [**`hexstrike-ai`**](#hexstrike-ai) | 16,710 | Cybersecurity | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 143 / 0 / 143 | ![](https://img.shields.io/badge/-143d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B245-2eb872?style=flat-square) |
+| 134 | [**`AutoResearchClaw`**](#autoresearchclaw) | 15,115 | Research | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 30 / 0 / 30 | ![](https://img.shields.io/badge/-127d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B9-2eb872?style=flat-square) |
+| 135 | [**`llmware`**](#llmware) | 14,825 | RAG | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 104 / 0 / 104 | ![](https://img.shields.io/badge/-84d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/--1-95a5a6?style=flat-square) |
+| 136 | [**`ironclaw`**](#ironclaw) | 12,728 | Agent Framework | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Rust-3178c6?style=flat-square) | 1568 / 0 / 1568 | ![](https://img.shields.io/badge/-45d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 137 | [**`ml-intern`**](#ml-intern) | 10,739 | Machine Learning | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-63d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/--3-95a5a6?style=flat-square) |
+| 138 | [**`T3MP3ST`**](#t3mp3st) | 7,584 | Cybersecurity | ![](https://img.shields.io/badge/-AGPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 22 / 0 / 22 | ![](https://img.shields.io/badge/-107d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B56-2eb872?style=flat-square) |
+| 139 | [**`ClawTeam`**](#clawteam) | 5,566 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 35 / 0 / 35 | ![](https://img.shields.io/badge/-229d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 140 | [**`tinyagi`**](#tinyagi) | 3,640 | Multi-Agent | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 72 / 0 / 72 | ![](https://img.shields.io/badge/-269d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/--1-95a5a6?style=flat-square) |
+| 141 | [**`LocalAGI`**](#localagi) | 2,023 | Agent Platform | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Go-3178c6?style=flat-square) | 69 / 0 / 69 | ![](https://img.shields.io/badge/-53d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 142 | [**`sgr-agent-core`**](#sgr-agent-core) | 1,133 | Reasoning | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 28 / 0 / 28 | ![](https://img.shields.io/badge/-99d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 143 | [**`LabClaw`**](#labclaw) | 1,097 | Research |  | ![](https://img.shields.io/badge/-N/A-3178c6?style=flat-square) | 4 / 0 / 4 | ![](https://img.shields.io/badge/-280d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 144 | [**`pool`**](#pool) | 460 | Coding |  | ![](https://img.shields.io/badge/-N/A-3178c6?style=flat-square) | 38 / 0 / 38 | ![](https://img.shields.io/badge/-128d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 145 | [**`NeuralDeskApp`**](#neuraldeskapp) | 332 | Agent Framework |  | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 21 / 0 / 21 | ![](https://img.shields.io/badge/-223d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 146 | [**`codebuddy`**](#codebuddy) | 142 | Coding | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 18 / 0 / 18 | ![](https://img.shields.io/badge/-118d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 147 | [**`Choir`**](#choir) | 120 | Multi-Agent | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 4 / 0 / 4 | ![](https://img.shields.io/badge/-67d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 148 | [**`unit-tests-skills`**](#unit-tests-skills) | 78 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Shell-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-92d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-%2B1-2eb872?style=flat-square) |
+| 149 | [**`robotframework-agentskills`**](#robotframework-agentskills) | 41 | Skills | ![](https://img.shields.io/badge/-Apache--2.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 1 / 0 / 1 | ![](https://img.shields.io/badge/-46d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 150 | [**`playwright-py-skill`**](#playwright-py-skill) | 5 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 13 / 0 / 13 | ![](https://img.shields.io/badge/-46d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 151 | [**`cypress-agent-skill`**](#cypress-agent-skill) | 4 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Shell-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-292d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 152 | [**`SkillOS`**](#skillos) | 1 | Governance | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-328d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 153 | [**`qa-patrol`**](#qa-patrol) | 1 | Skills | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-N/A-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-311d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 154 | [**`playwright-audit-skill`**](#playwright-audit-skill) | 1 | Skills |  | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 0 / 0 / 0 | ![](https://img.shields.io/badge/-278d-f1c40f?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 155 | [**`AgentGPT`**](#agentgpt) | 36,259 | Agent Platform | ![](https://img.shields.io/badge/-GPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 219 / 0 / 219 | ![](https://img.shields.io/badge/-604d-e74c3c?style=flat-square) | ![](https://img.shields.io/badge/--4-95a5a6?style=flat-square) |
+| 156 | [**`storm`**](#storm) | 32,094 | Research | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 132 / 0 / 132 | ![](https://img.shields.io/badge/-450d-e74c3c?style=flat-square) | ![](https://img.shields.io/badge/-%2B12-2eb872?style=flat-square) |
+| 157 | [**`SuperAGI`**](#superagi) | 17,759 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 270 / 0 / 270 | ![](https://img.shields.io/badge/-701d-e74c3c?style=flat-square) | ![](https://img.shields.io/badge/--6-95a5a6?style=flat-square) |
 
 ## Тренды роста
 
@@ -173,7 +174,7 @@
 ### <a name="openclaw"></a>[openclaw](https://github.com/openclaw/openclaw)
 **ИИ, который действительно действует. Любая ОС. Любая платформа. Путь омара. 🦞**
 
-⭐ 396,694 · 🍴 83,279 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#openclaw/openclaw&Date)
+⭐ 396,751 · 🍴 83,289 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#openclaw/openclaw&Date)
 
 - ИИ, который действительно выполняет задачи
 - Работает на любой операционной системе
@@ -183,27 +184,17 @@
 ### <a name="superpowers"></a>[superpowers](https://github.com/obra/superpowers)
 **Агентный фреймворк навыков и методология разработки ПО, которые работают.**
 
-⭐ 343,002 · 🍴 30,359 · 🛠️ Shell · 🏷️ Skills · 📅 Today · [📈 История звезд](https://star-history.com/#obra/superpowers&Date)
+⭐ 343,302 · 🍴 30,391 · 🛠️ Shell · 🏷️ Skills · 📅 Today · [📈 История звезд](https://star-history.com/#obra/superpowers&Date)
 
 - Библиотека готовых навыков (skills) для автономных ИИ-агентов
 - Встроенная методология разработки: планирование, TDD, отладка
 - Покрывает полный цикл работы: мозговой штурм, план, реализация, тестирование
 - Модульная архитектура с возможностью добавления собственных навыков
 
-### <a name="deepseek-harness"></a>[deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)
-**DeepSeek Harness: всё есть плагин.**
-
-⭐ 299,458 · 🍴 37,739 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#deepseek-ai/deepseek-harness&Date)
-
-- Модульная архитектура, где каждый компонент реализован как плагин
-- Расширяемость системы за счёт подключения новых плагинов
-- Гибкая настройка функциональности под конкретные задачи
-- Простая интеграция сторонних инструментов и компонентов
-
 ### <a name="hermes-agent"></a>[hermes-agent](https://github.com/NousResearch/hermes-agent)
 **Агент, который растет вместе с вами.**
 
-⭐ 275,815 · 🍴 63,202 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#NousResearch/hermes-agent&Date)
+⭐ 275,970 · 🍴 63,284 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#NousResearch/hermes-agent&Date)
 
 - Масштабируемость под ваши задачи
 - Адаптация к росту пользователя
@@ -213,7 +204,7 @@
 ### <a name="opencode"></a>[opencode](https://github.com/anomalyco/opencode)
 **Агент для написания кода с открытым исходным кодом.**
 
-⭐ 235,745 · 🍴 32,549 · 🛠️ Rust · 🏷️ Coding · 📅 Today · [📈 История звезд](https://star-history.com/#anomalyco/opencode&Date)
+⭐ 235,996 · 🍴 32,602 · 🛠️ Rust · 🏷️ Coding · 📅 Today · [📈 История звезд](https://star-history.com/#anomalyco/opencode&Date)
 
 - Открытый исходный код
 - Автоматизация написания и редактирования кода
@@ -223,7 +214,7 @@
 ### <a name="n8n"></a>[n8n](https://github.com/n8n-io/n8n)
 **Fair-code платформа автоматизации рабочих процессов с нативными функциями ИИ. Визуальная разработка и кастомный код, self-host или облако, 400+ интеграций.**
 
-⭐ 215,233 · 🍴 61,971 · 🛠️ TypeScript · 🏷️ Workflow Automation · 📅 Today · [📈 История звезд](https://star-history.com/#n8n-io/n8n&Date)
+⭐ 215,415 · 🍴 61,985 · 🛠️ TypeScript · 🏷️ Workflow Automation · 📅 Today · [📈 История звезд](https://star-history.com/#n8n-io/n8n&Date)
 
 - Встроенные возможности ИИ
 - Сочетание визуального конструктора с написанием кастомного кода
@@ -233,7 +224,7 @@
 ### <a name="ollama"></a>[ollama](https://github.com/ollama/ollama)
 **Быстрый старт с Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma и другими моделями.**
 
-⭐ 191,230 · 🍴 19,847 · 🛠️ Go · 🏷️ LLM Runtime · 📅 Today · [📈 История звезд](https://star-history.com/#ollama/ollama&Date)
+⭐ 191,293 · 🍴 19,866 · 🛠️ Go · 🏷️ LLM Runtime · 📅 Today · [📈 История звезд](https://star-history.com/#ollama/ollama&Date)
 
 - Локальный запуск больших языковых моделей на вашем компьютере
 - Быстрое развертывание моделей одной простой командой
@@ -243,7 +234,7 @@
 ### <a name="autogpt"></a>[AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)
 **AutoGPT предоставляет вам команду ИИ-экспертов для исследований, контента, продаж и операционной деятельности. Используйте управляемую платформу или разверните решение самостоятельно на собственной инфраструктуре со своим доступом к моделям.**
 
-⭐ 188,701 · 🍴 45,758 · 🛠️ Python · 🏷️ Agent Platform · 📅 Today · [📈 История звезд](https://star-history.com/#Significant-Gravitas/AutoGPT&Date)
+⭐ 188,716 · 🍴 45,757 · 🛠️ Python · 🏷️ Agent Platform · 📅 Today · [📈 История звезд](https://star-history.com/#Significant-Gravitas/AutoGPT&Date)
 
 - Команда ИИ-экспертов для исследований, создания контента, продаж и операционных задач
 - Управляемая платформа для удобного запуска без настройки инфраструктуры
@@ -253,7 +244,7 @@
 ### <a name="dify"></a>[dify](https://github.com/langgenius/dify)
 **Создавайте агентные рабочие процессы и RAG-конвейеры с широкой поддержкой ИИ-моделей и инструментов в едином рабочем пространстве для совместной работы. Развертывание в облаке, VPC или на собственных серверах позволяет командам переходить от прототипа к продакшену без пересборки стека.**
 
-⭐ 163,615 · 🍴 25,954 · 🛠️ Python · 🏷️ Workflow Automation · 📅 Today · [📈 История звезд](https://star-history.com/#langgenius/dify&Date)
+⭐ 163,670 · 🍴 25,969 · 🛠️ Python · 🏷️ Workflow Automation · 📅 Today · [📈 История звезд](https://star-history.com/#langgenius/dify&Date)
 
 - Создание агентных рабочих процессов и RAG-конвейеров
 - Богатая поддержка ИИ-моделей и инструментов
@@ -263,7 +254,7 @@
 ### <a name="open-webui"></a>[open-webui](https://github.com/open-webui/open-webui)
 **Удобный интерфейс ИИ (поддержка Ollama, OpenAI API и др.)**
 
-⭐ 161,892 · 🍴 23,457 · 🛠️ Svelte · 🏷️ Chat Interface · 📅 Today · [📈 История звезд](https://star-history.com/#open-webui/open-webui&Date)
+⭐ 161,975 · 🍴 23,465 · 🛠️ Svelte · 🏷️ Chat Interface · 📅 Today · [📈 История звезд](https://star-history.com/#open-webui/open-webui&Date)
 
 - Удобный пользовательский интерфейс
 - Поддержка Ollama и OpenAI API
@@ -273,7 +264,7 @@
 ### <a name="claude-code"></a>[claude-code](https://github.com/anthropics/claude-code)
 **Claude Code — агентный инструмент для разработки в терминале, который понимает вашу кодовую базу и ускоряет написание кода, выполняя рутинные задачи, объясняя сложные фрагменты и управляя Git-процессами с помощью команд на естественном языке.**
 
-⭐ 160,270 · 🍴 24,844 · 🛠️ TypeScript · 🏷️ Coding · 📅 Today · [📈 История звезд](https://star-history.com/#anthropics/claude-code&Date)
+⭐ 160,339 · 🍴 24,847 · 🛠️ TypeScript · 🏷️ Coding · 📅 Today · [📈 История звезд](https://star-history.com/#anthropics/claude-code&Date)
 
 - Работа напрямую в терминале в качестве программного агента
 - Глубокое понимание контекста всей кодовой базы
@@ -283,7 +274,7 @@
 ### <a name="langchain"></a>[langchain](https://github.com/langchain-ai/langchain)
 **Платформа для инженерии агентов.**
 
-⭐ 151,134 · 🍴 25,377 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#langchain-ai/langchain&Date)
+⭐ 151,158 · 🍴 25,382 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#langchain-ai/langchain&Date)
 
 - Интеграция с различными языковыми моделями (LLM)
 - Создание сложных цепочек задач и рабочих процессов
@@ -293,7 +284,7 @@
 ### <a name="llama.cpp"></a>[llama.cpp](https://github.com/ggml-org/llama.cpp)
 **Инференс LLM на C/C++**
 
-⭐ 140,452 · 🍴 27,736 · 🛠️ C++ · 🏷️ LLM Runtime · 📅 Today · [📈 История звезд](https://star-history.com/#ggml-org/llama.cpp&Date)
+⭐ 140,563 · 🍴 27,784 · 🛠️ C++ · 🏷️ LLM Runtime · 📅 Today · [📈 История звезд](https://star-history.com/#ggml-org/llama.cpp&Date)
 
 - Высокая производительность благодаря реализации на C/C++
 - Поддержка широкого спектра оборудования (CPU, Apple Silicon, GPU)
@@ -303,27 +294,17 @@
 ### <a name="pi"></a>[pi](https://github.com/earendil-works/pi)
 **Инструментарий для ИИ-агентов: унифицированный API LLM, цикл агента, TUI и CLI для кодинг-агентов.**
 
-⭐ 129,069 · 🍴 16,774 · 🛠️ TypeScript · 🏷️ Coding · 📅 Today · [📈 История звезд](https://star-history.com/#badlogic/pi-mono&Date)
+⭐ 129,374 · 🍴 16,810 · 🛠️ TypeScript · 🏷️ Coding · 📅 Today · [📈 История звезд](https://star-history.com/#badlogic/pi-mono&Date)
 
 - Единый API для работы с различными языковыми моделями (LLM)
 - Автономный цикл работы ИИ-агента
 - Текстовый пользовательский интерфейс (TUI)
 - Интерфейс командной строки (CLI) для кодинг-агента
 
-### <a name="agent-skills"></a>[agent-skills](https://github.com/addyosmani/agent-skills)
-**Инженерные навыки промышленного уровня для ИИ-агентов написания кода.**
-
-⭐ 126,532 · 🍴 13,161 · 🛠️ JavaScript · 🏷️ Skills · 📅 Today · [📈 История звезд](https://star-history.com/#addyosmani/agent-skills&Date)
-
-- Производственно-готовые инженерные навыки для ИИ-агентов программирования
-- Стандартизированные рабочие процессы и лучшие практики разработки
-- Модульная и расширяемая система навыков
-- Повышение качества и надёжности кода, генерируемого ИИ
-
 ### <a name="paperclip"></a>[paperclip](https://github.com/paperclipai/paperclip)
 **Open-source приложение для управления агентами в рабочих процессах.**
 
-⭐ 124,012 · 🍴 20,710 · 🛠️ TypeScript · 🏷️ Multi-Agent · 📅 Today · [📈 История звезд](https://star-history.com/#paperclipai/paperclip&Date)
+⭐ 124,166 · 🍴 20,739 · 🛠️ TypeScript · 🏷️ Multi-Agent · 📅 Today · [📈 История звезд](https://star-history.com/#paperclipai/paperclip&Date)
 
 - Открытый исходный код
 - Управление ИИ-агентами
@@ -333,7 +314,7 @@
 ### <a name="vllm"></a>[vllm](https://github.com/vllm-project/vllm)
 **Высокопроизводительный и оптимизированный по памяти движок для инференса и обслуживания LLM.**
 
-⭐ 99,461 · 🍴 26,733 · 🛠️ Python · 🏷️ LLM Runtime · 📅 Today · [📈 История звезд](https://star-history.com/#vllm-project/vllm&Date)
+⭐ 99,538 · 🍴 26,772 · 🛠️ Python · 🏷️ LLM Runtime · 📅 Today · [📈 История звезд](https://star-history.com/#vllm-project/vllm&Date)
 
 - Высокая пропускная способность при выводе
 - Эффективное управление памятью с помощью алгоритма PagedAttention
@@ -343,7 +324,7 @@
 ### <a name="worldmonitor"></a>[worldmonitor](https://github.com/koala73/worldmonitor)
 **Open-source проект: дашборд глобальной стратегической разведаналитики в режиме реального времени, REST API и MCP-сервер — геополитика, конфликты, морские узкие места, рынки и страновые риски в реальном времени.**
 
-⭐ 96,113 · 🍴 14,717 · 🛠️ TypeScript · 🏷️ Intelligence Monitoring · 📅 Today · [📈 История звезд](https://star-history.com/#koala73/worldmonitor&Date)
+⭐ 96,151 · 🍴 14,726 · 🛠️ TypeScript · 🏷️ Intelligence Monitoring · 📅 Today · [📈 История звезд](https://star-history.com/#koala73/worldmonitor&Date)
 
 - Открытая платформа с открытым исходным кодом — глобальный аналитический дашборд в реальном времени
 - REST API и MCP-сервер для программного доступа к данным
@@ -353,7 +334,7 @@
 ### <a name="ragflow"></a>[ragflow](https://github.com/infiniflow/ragflow)
 **RAGFlow — агент-нативная база данных: движок генерации, дополненной поиском (RAG), переросший в инфраструктуру контекста.**
 
-⭐ 95,841 · 🍴 11,711 · 🛠️ Go · 🏷️ RAG · 📅 Today · [📈 История звезд](https://star-history.com/#infiniflow/ragflow&Date)
+⭐ 95,859 · 🍴 11,718 · 🛠️ Go · 🏷️ RAG · 📅 Today · [📈 История звезд](https://star-history.com/#infiniflow/ragflow&Date)
 
 - Агент-ориентированная база данных
 - Движок генерации, дополненной поиском (RAG)
@@ -363,7 +344,7 @@
 ### <a name="deer-flow"></a>[deer-flow](https://github.com/bytedance/deer-flow)
 **Каркас SuperAgent с открытым исходным кодом для решения длительных задач: проводит исследования, пишет код и создаёт контент. Опираясь на песочницы, память, инструменты, навыки, субагентов и шлюз сообщений, он справляется с задачами различного уровня сложности, выполнение которых занимает от минут до часов.**
 
-⭐ 86,747 · 🍴 12,368 · 🛠️ Python · 🏷️ Multi-Agent · 📅 Today · [📈 История звезд](https://star-history.com/#bytedance/deer-flow&Date)
+⭐ 86,763 · 🍴 12,377 · 🛠️ Python · 🏷️ Multi-Agent · 📅 Today · [📈 История звезд](https://star-history.com/#bytedance/deer-flow&Date)
 
 - Открытая платформа-оболочка SuperAgent для решения длительных задач
 - Проводит исследования, пишет код и создаёт контент
@@ -373,7 +354,7 @@
 ### <a name="strix"></a>[strix](https://github.com/usestrix/strix)
 **Open-source инструмент на базе ИИ для тестирования на проникновение, поиска и устранения уязвимостей в приложениях.**
 
-⭐ 81,940 · 🍴 9,607 · 🛠️ Python · 🏷️ Cybersecurity · 📅 Today · [📈 История звезд](https://star-history.com/#usestrix/strix&Date)
+⭐ 82,061 · 🍴 9,634 · 🛠️ Python · 🏷️ Cybersecurity · 📅 Today · [📈 История звезд](https://star-history.com/#usestrix/strix&Date)
 
 - Открытый исходный код
 - Использование искусственного интеллекта
@@ -381,19 +362,19 @@
 - Поиск и устранение уязвимостей
 
 ### <a name="deeptutor"></a>[DeepTutor](https://github.com/HKUDS/DeepTutor)
-**DeepTutor: Персонализированное обучение на протяжении всей жизни. Документация с открытым исходным кодом: https://deeptutor.info**
+**DeepTutor: Персонализированное обучение на протяжении всей жизни. Сайт проекта с открытым исходным кодом: https://deeptutor.info**
 
-⭐ 68,958 · 🍴 8,359 · 🛠️ Python · 🏷️ Education · 📅 Today · [📈 История звезд](https://star-history.com/#HKUDS/DeepTutor&Date)
+⭐ 69,071 · 🍴 8,375 · 🛠️ Python · 🏷️ Education · 📅 Today · [📈 История звезд](https://star-history.com/#HKUDS/DeepTutor&Date)
 
-- Пожизненное персонализированное обучение на основе ИИ
-- Адаптация учебного материала под индивидуальный уровень ученика
-- Непрерывное отслеживание и сопровождение учебного прогресса
-- Открытый исходный код и открытая документация
+- Персонализированное ИИ-репетиторство на протяжении всей жизни
+- Ответы на вопросы по загруженным документам и учебным материалам
+- Генерация квизов для самооценки и проверки знаний
+- Открытый исходный код и бесплатный доступ для всех пользователей
 
 ### <a name="crewai"></a>[crewAI](https://github.com/crewAIInc/crewAI)
 **Фреймворк для оркестрации ролевых автономных ИИ-агентов. Развивая коллективный интеллект, CrewAI обеспечивает бесшовное взаимодействие агентов для решения сложных задач.**
 
-⭐ 62,199 · 🍴 9,635 · 🛠️ Python · 🏷️ Multi-Agent · 📅 Today · [📈 История звезд](https://star-history.com/#crewAIInc/crewAI&Date)
+⭐ 62,225 · 🍴 9,640 · 🛠️ Python · 🏷️ Multi-Agent · 📅 Today · [📈 История звезд](https://star-history.com/#crewAIInc/crewAI&Date)
 
 - Оркестрация ролевых ИИ-агентов
 - Автономное поведение агентов
@@ -403,7 +384,7 @@
 ### <a name="multica"></a>[multica](https://github.com/multica-ai/multica)
 **Командное рабочее пространство для кодинг-агентов. Подключайте Antigravity, Claude Code, Codex и другие сервисы к единой общей доске. Самостоятельное развертывание.**
 
-⭐ 61,565 · 🍴 8,084 · 🛠️ Go · 🏷️ Multi-Agent · 📅 Today · [📈 История звезд](https://star-history.com/#multica-ai/multica&Date)
+⭐ 61,660 · 🍴 8,103 · 🛠️ Go · 🏷️ Multi-Agent · 📅 Today · [📈 История звезд](https://star-history.com/#multica-ai/multica&Date)
 
 - Единое рабочее пространство команды для ИИ-агентов программирования
 - Подключение Antigravity, Claude Code, Codex и других агентов к одной общей доске
@@ -413,7 +394,7 @@
 ### <a name="airi"></a>[airi](https://github.com/moeru-ai/airi)
 **💖🧸 Самостоятельно размещаемый Grok-компаньон в вашем полном владении: вместилище душ ваифу и кибер-существ, призванных перенести их в наши миры и достичь высот Neuro-sama. Поддерживает голосовой чат в реальном времени, игру в Minecraft и Factorio. Доступен на Web / macOS / Windows.**
 
-⭐ 52,563 · 🍴 5,321 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#moeru-ai/airi&Date)
+⭐ 52,575 · 🍴 5,320 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#moeru-ai/airi&Date)
 
 - Self-hosted виртуальный ИИ-компаньон, полностью принадлежащий вам
 - Голосовой чат в реальном времени
@@ -423,7 +404,7 @@
 ### <a name="nanobot"></a>[nanobot](https://github.com/HKUDS/nanobot)
 **Ваш лёгкий персональный агент с открытым исходным кодом.**
 
-⭐ 50,958 · 🍴 8,849 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#HKUDS/nanobot&Date)
+⭐ 50,980 · 🍴 8,851 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#HKUDS/nanobot&Date)
 
 - Легковесность и минимальное потребление ресурсов
 - Открытый исходный код
@@ -433,7 +414,7 @@
 ### <a name="astrbot"></a>[AstrBot](https://github.com/AstrBotDevs/AstrBot)
 **Создавайте нужного вам ИИ-агента в любом мессенджере. / Строительные блоки для вашего ИИ-агента в каждом чате. / AstrBot — это ИИ-агент-ассистент и фреймворк для разработки, объединяющий множество платформ обмена сообщениями, LLM, плагинов и функций ИИ. ✨**
 
-⭐ 48,753 · 🍴 3,872 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#AstrBotDevs/AstrBot&Date)
+⭐ 48,795 · 🍴 3,873 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#AstrBotDevs/AstrBot&Date)
 
 - Создание собственных AI-агентов для любого мессенджера
 - Поддержка множества IM-платформ и сервисов обмена сообщениями
@@ -443,7 +424,7 @@
 ### <a name="librechat"></a>[LibreChat](https://github.com/LibreChat-AI/LibreChat)
 **Платформа ИИ с открытым исходным кодом для самостоятельного развертывания. Единый доступ к OpenAI, Claude, Gemini, DeepSeek, локальным моделям и многим другим. Возможности: агенты, субагенты, MCP, навыки, артефакты, интерпретатор кода, веб-поиск, память, проекты, запланированные чаты, каналы агентов, мультимодальный чат, генерация голоса и изображений, а также безопасный многопользовательский доступ. Весь ИИ — для каждого.**
 
-⭐ 48,547 · 🍴 10,008 · 🛠️ TypeScript · 🏷️ Chat Interface · 📅 Today · [📈 История звезд](https://star-history.com/#danny-avila/LibreChat&Date)
+⭐ 48,570 · 🍴 10,014 · 🛠️ TypeScript · 🏷️ Chat Interface · 📅 Today · [📈 История звезд](https://star-history.com/#danny-avila/LibreChat&Date)
 
 - Платформа ИИ с открытым исходным кодом и самостоятельным хостингом
 - Единый доступ к OpenAI, Claude, Gemini, DeepSeek, локальным моделям и другим
@@ -453,7 +434,7 @@
 ### <a name="agno"></a>[agno](https://github.com/agno-agi/agno)
 **Платформа проактивных агентов**
 
-⭐ 43,609 · 🍴 6,497 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#agno-agi/agno&Date)
+⭐ 43,617 · 🍴 6,498 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#agno-agi/agno&Date)
 
 - Поддержка множества LLM-провайдеров в едином интерфейсе
 - Интеграция агентов с внешними инструментами и API
@@ -463,27 +444,17 @@
 ### <a name="oh-my-pi"></a>[oh-my-pi](https://github.com/can1357/oh-my-pi)
 **⌥ Кодинг-агент со встроенной IDE. Создан командой Stencil Labs.**
 
-⭐ 41,887 · 🍴 5,025 · 🛠️ TypeScript · 🏷️ Coding · 📅 Today · [📈 История звезд](https://star-history.com/#can1357/oh-my-pi&Date)
+⭐ 41,939 · 🍴 5,037 · 🛠️ TypeScript · 🏷️ Coding · 📅 Today · [📈 История звезд](https://star-history.com/#can1357/oh-my-pi&Date)
 
 - ИИ-агент для написания кода
 - Глубокая интеграция с IDE
 - Автоматизация задач разработки прямо в редакторе
 - Разработан компанией Stencil Labs
 
-### <a name="copilotkit"></a>[CopilotKit](https://github.com/CopilotKit/CopilotKit)
-**Фронтенд-стек для агентов и генеративного UI. React, Angular, мобильные платформы, Slack и многое другое. Разработчики протокола AG-UI.**
-
-⭐ 39,393 · 🍴 4,928 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#CopilotKit/CopilotKit&Date)
-
-- Frontend-стек для ИИ-агентов
-- Поддержка генеративного пользовательского интерфейса (Generative UI)
-- Совместимость с React, Angular, мобильными платформами и Slack
-- Разработка протокола AG-UI
-
 ### <a name="qwenpaw"></a>[QwenPaw](https://github.com/agentscope-ai/QwenPaw)
 **Ваш персональный ИИ-ассистент: простая установка, локальное или облачное развертывание, поддержка нескольких чат-платформ и легко расширяемый функционал.**
 
-⭐ 38,700 · 🍴 3,383 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#agentscope-ai/CoPaw&Date)
+⭐ 38,722 · 🍴 3,384 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#agentscope-ai/CoPaw&Date)
 
 - Персональный ИИ-ассистент
 - Простая установка
@@ -493,17 +464,27 @@
 ### <a name="onyx"></a>[onyx](https://github.com/onyx-dot-app/onyx)
 **Open Source ИИ-платформа: продвинутый чат с поддержкой любых LLM.**
 
-⭐ 33,910 · 🍴 4,847 · 🛠️ Python · 🏷️ Chat Interface · 📅 Today · [📈 История звезд](https://star-history.com/#onyx-dot-app/onyx&Date)
+⭐ 33,916 · 🍴 4,845 · 🛠️ Python · 🏷️ Chat Interface · 📅 Today · [📈 История звезд](https://star-history.com/#onyx-dot-app/onyx&Date)
 
 - Открытый исходный код
 - Продвинутый ИИ-чат
 - Поддержка любых LLM
 - Универсальная ИИ-платформа
 
+### <a name="graphiti"></a>[graphiti](https://github.com/getzep/graphiti)
+**Создание графов знаний реального времени для ИИ-агентов**
+
+⭐ 33,885 · 🍴 3,516 · 🛠️ Python · 🏷️ Agent Memory · 📅 Today · [📈 История звезд](https://star-history.com/#getzep/graphiti&Date)
+
+- Построение графов знаний в реальном времени для ИИ-агентов
+- Временная модель данных с отслеживанием времени и достоверности фактов
+- Инкрементальные обновления графа без пересчёта всей структуры
+- Гибридный поиск: семантический, по ключевым словам и через связи графа
+
 ### <a name="deepagents"></a>[deepagents](https://github.com/langchain-ai/deepagents)
 **Полнофункциональная среда для разработки агентов.**
 
-⭐ 32,213 · 🍴 4,590 · 🛠️ Python · 🏷️ Multi-Agent · 📅 Today · [📈 История звезд](https://star-history.com/#langchain-ai/deepagents&Date)
+⭐ 32,229 · 🍴 4,591 · 🛠️ Python · 🏷️ Multi-Agent · 📅 Today · [📈 История звезд](https://star-history.com/#langchain-ai/deepagents&Date)
 
 - Готовая инфраструктура для ИИ-агентов
 - Полный набор встроенных инструментов
@@ -513,107 +494,107 @@
 ### <a name="smolagents"></a>[smolagents](https://github.com/huggingface/smolagents)
 **🤗 smolagents: минималистичная библиотека для агентов, мыслящих кодом.**
 
-⭐ 30,950 · 🍴 3,386 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#huggingface/smolagents&Date)
+⭐ 30,967 · 🍴 3,388 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#huggingface/smolagents&Date)
 
 - Минималистичная и легковесная библиотека для создания ИИ-агентов
 - Агенты используют написание кода для логического вывода и решения задач
 - Глубокая интеграция с экосистемой Hugging Face
 - Простая архитектура без избыточных абстракций
 
-### <a name="crush"></a>[crush](https://github.com/charmbracelet/crush)
-**Элегантная агентная разработка для всех 💘**
-
-⭐ 29,832 · 🍴 2,445 · 🛠️ Go · 🏷️ Coding · 📅 Today · [📈 История звезд](https://star-history.com/#charmbracelet/crush&Date)
-
-- Агентная разработка кода
-- Гламурный и современный интерфейс
-- Доступность для пользователей любого уровня
-- Интеллектуальная автоматизация программирования
-
 ### <a name="mlflow"></a>[mlflow](https://github.com/mlflow/mlflow)
 **Открытая платформа для разработки ИИ-агентов, LLM и ML-моделей. MLflow позволяет командам любого масштаба отлаживать, оценивать, мониторить и оптимизировать ИИ-приложения промышленного уровня, контролируя затраты и управляя доступом к моделям и данным.**
 
-⭐ 29,713 · 🍴 6,811 · 🛠️ Python · 🏷️ MLOps · 📅 Today · [📈 История звезд](https://star-history.com/#mlflow/mlflow&Date)
+⭐ 30,062 · 🍴 6,830 · 🛠️ Python · 🏷️ MLOps · 📅 Today · [📈 История звезд](https://star-history.com/#mlflow/mlflow&Date)
 
 - Отладка, оценка, мониторинг и оптимизация ИИ-приложений
 - Поддержка агентов, LLM и ML-моделей
 - Контроль затрат на разработку и эксплуатацию
 - Управление доступом к моделям и данным
 
+### <a name="crush"></a>[crush](https://github.com/charmbracelet/crush)
+**Элегантная агентная разработка для всех 💘**
+
+⭐ 29,851 · 🍴 2,444 · 🛠️ Go · 🏷️ Coding · 📅 Today · [📈 История звезд](https://star-history.com/#charmbracelet/crush&Date)
+
+- Агентная разработка кода
+- Гламурный и современный интерфейс
+- Доступность для пользователей любого уровня
+- Интеллектуальная автоматизация программирования
+
 ### <a name="kilocode"></a>[kilocode](https://github.com/Kilo-Org/kilocode)
 **Kilo — универсальная платформа для агентной разработки. Создавайте, выпускайте и итерируйте быстрее с самым популярным open-source агентом для написания кода.**
 
-⭐ 28,396 · 🍴 3,495 · 🛠️ TypeScript · 🏷️ Coding · 📅 Today · [📈 История звезд](https://star-history.com/#kilo-org/kilocode&Date)
+⭐ 28,402 · 🍴 3,498 · 🛠️ TypeScript · 🏷️ Coding · 📅 Today · [📈 История звезд](https://star-history.com/#kilo-org/kilocode&Date)
 
 - Универсальная платформа для агентной инженерии
 - Ускоренная разработка, поставка и итерация кода
 - Самый популярный ИИ-агент с открытым исходным кодом
 - Автоматизация процессов написания и улучшения кода
 
-### <a name="haystack"></a>[haystack](https://github.com/deepset-ai/haystack)
-**Open-source фреймворк оркестрации ИИ для разработки готовых к продакшену LLM-приложений на базе контекстной инженерии. Проектируйте модульные конвейеры и рабочие процессы агентов с явным контролем поиска, маршрутизации, памяти и генерации. Оптимизировано для масштабируемых агентов, RAG, мультимодальных решений, семантического поиска и диалоговых систем.**
-
-⭐ 27,321 · 🍴 3,650 · 🛠️ Python · 🏷️ RAG · 📅 Today · [📈 История звезд](https://star-history.com/#deepset-ai/haystack&Date)
-
-- Создание готовых к продакшену LLM-приложений
-- Модульные конвейеры и рабочие процессы агентов
-- Явный контроль над поиском, маршрутизацией и генерацией
-- Поддержка RAG, мультимодальности и семантического поиска
-
 ### <a name="skills"></a>[skills](https://github.com/google/skills)
 **Навыки агентов для продуктов и технологий Google**
 
-⭐ 27,180 · 🍴 2,257 · 🛠️ Python · 🏷️ Skills · 📅 Today · [📈 История звезд](https://star-history.com/#google/skills&Date)
+⭐ 27,415 · 🍴 2,271 · 🛠️ Python · 🏷️ Skills · 📅 Today · [📈 История звезд](https://star-history.com/#google/skills&Date)
 
 - Интеграция с продуктами и сервисами Google
 - Автоматизация задач с помощью ИИ-агентов
 - Модульность и расширяемость навыков
 - Поддержка технологий Google Cloud и Workspace
 
+### <a name="haystack"></a>[haystack](https://github.com/deepset-ai/haystack)
+**Open-source фреймворк оркестрации ИИ для разработки готовых к продакшену LLM-приложений на базе контекстной инженерии. Проектируйте модульные конвейеры и рабочие процессы агентов с явным контролем поиска, маршрутизации, памяти и генерации. Оптимизировано для масштабируемых агентов, RAG, мультимодальных решений, семантического поиска и диалоговых систем.**
+
+⭐ 27,325 · 🍴 3,657 · 🛠️ Python · 🏷️ RAG · 📅 Today · [📈 История звезд](https://star-history.com/#deepset-ai/haystack&Date)
+
+- Создание готовых к продакшену LLM-приложений
+- Модульные конвейеры и рабочие процессы агентов
+- Явный контроль над поиском, маршрутизацией и генерацией
+- Поддержка RAG, мультимодальности и семантического поиска
+
 ### <a name="openwork"></a>[openwork](https://github.com/different-ai/openwork)
-**Open-source альтернатива Claude Cowork (на базе opencode)**
+**Альтернатива Anthropic Work Suite (Claude Cowork, Duet, Claude Tag) с открытым исходным кодом**
 
-⭐ 24,869 · 🍴 2,557 · 🛠️ TypeScript · 🏷️ Coding · 📅 Today · [📈 История звезд](https://star-history.com/#different-ai/openwork&Date)
+⭐ 24,874 · 🍴 2,555 · 🛠️ TypeScript · 🏷️ Coding · 📅 Today · [📈 История звезд](https://star-history.com/#different-ai/openwork&Date)
 
-- Открытый исходный код
-- Альтернатива Claude Cowork
-- Работает на базе opencode
-- Среда для совместной разработки
+- Полностью открытый исходный код с возможностью свободной модификации
+- Функции совместной работы человека и ИИ как альтернатива Claude Cowork и Duet
+- Самостоятельный хостинг и полный контроль над данными и приватностью
+- Бесплатный доступ без подписок, лицензий и привязки к проприетарной платформе
 
 ### <a name="ag-ui"></a>[ag-ui](https://github.com/ag-ui-protocol/ag-ui)
 **AG-UI: протокол взаимодействия агента и пользователя. Интеграция агентов во фронтенд-приложения.**
 
-⭐ 23,875 · 🍴 2,021 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#ag-ui-protocol/ag-ui&Date)
+⭐ 23,909 · 🍴 2,026 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#ag-ui-protocol/ag-ui&Date)
 
 - Протокол взаимодействия агента и пользователя
 - Интеграция ИИ-агентов во фронтенд-приложения
 - Стандартизация коммуникации между агентом и UI
 - Создание интерактивных интерфейсов для работы с агентами
 
-### <a name="opik"></a>[opik](https://github.com/comet-ml/opik)
-**Отладка, оценка и мониторинг LLM-приложений, RAG-систем и агентных воркфлоу с помощью комплексной трассировки, автоматизированной оценки и готовых к эксплуатации дашбордов.**
-
-⭐ 23,705 · 🍴 2,082 · 🛠️ Java · 🏷️ Observability · 📅 Today · [📈 История звезд](https://star-history.com/#comet-ml/opik&Date)
-
-- Комплексная трассировка и отладка
-- Автоматизированная оценка LLM-приложений
-- Мониторинг и дашборды для продакшена
-- Поддержка RAG-систем и агентных воркфлоу
-
 ### <a name="openjarvis"></a>[OpenJarvis](https://github.com/open-jarvis/OpenJarvis)
 **Персональный ИИ на персональных устройствах**
 
-⭐ 23,619 · 🍴 5,880 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#open-jarvis/OpenJarvis&Date)
+⭐ 23,761 · 🍴 5,922 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#open-jarvis/OpenJarvis&Date)
 
 - Персональный искусственный интеллект
 - Работа на личных устройствах
 - Полная конфиденциальность данных
 - Локальная обработка информации
 
+### <a name="opik"></a>[opik](https://github.com/comet-ml/opik)
+**Отладка, оценка и мониторинг LLM-приложений, RAG-систем и агентных воркфлоу с помощью комплексной трассировки, автоматизированной оценки и готовых к эксплуатации дашбордов.**
+
+⭐ 23,713 · 🍴 2,083 · 🛠️ Java · 🏷️ Observability · 📅 Today · [📈 История звезд](https://star-history.com/#comet-ml/opik&Date)
+
+- Комплексная трассировка и отладка
+- Автоматизированная оценка LLM-приложений
+- Мониторинг и дашборды для продакшена
+- Поддержка RAG-систем и агентных воркфлоу
+
 ### <a name="prime-agent"></a>[prime-agent](https://github.com/PrimeIntellect-ai/prime-agent)
 **Самоулучшающийся RLM-агент для рабочих процессов программирования и длительных автономных задач.**
 
-⭐ 23,302 · 🍴 2,553 · 🛠️ Rust · 🏷️ Coding · 📅 Today · [📈 История звезд](https://star-history.com/#PrimeIntellect-ai/prime-agent&Date)
+⭐ 23,311 · 🍴 2,555 · 🛠️ Rust · 🏷️ Coding · 📅 Today · [📈 История звезд](https://star-history.com/#PrimeIntellect-ai/prime-agent&Date)
 
 - Самоулучшающийся RLM-агент
 - Поддержка рабочих процессов программирования
@@ -623,7 +604,7 @@
 ### <a name="adk-python"></a>[adk-python](https://github.com/google/adk-python)
 **Code-first инструментарий на Python с открытым исходным кодом для разработки, оценки и развертывания сложных ИИ-агентов, обеспечивающий гибкость и полный контроль.**
 
-⭐ 22,805 · 🍴 4,606 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#google/adk-python&Date)
+⭐ 22,813 · 🍴 4,613 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#google/adk-python&Date)
 
 - Открытый исходный код
 - Подход code-first на языке Python
@@ -633,27 +614,17 @@
 ### <a name="pydantic-ai"></a>[pydantic-ai](https://github.com/pydantic/pydantic-ai)
 **Как Python работает с ИИ. Агенты, голос в реальном времени, генерация изображений, эмбеддинги. Каждая модель, каждый интерфейс — со сквозной типизацией.**
 
-⭐ 21,899 · 🍴 3,575 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#pydantic/pydantic-ai&Date)
+⭐ 21,918 · 🍴 3,584 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#pydantic/pydantic-ai&Date)
 
 - ИИ-агенты для Python
 - Голосовой режим в реальном времени
 - Генерация изображений и эмбеддинги
 - Сквозная типизация и поддержка всех моделей
 
-### <a name="db-gpt"></a>[DB-GPT](https://github.com/eosphoros-ai/DB-GPT)
-**Р Продукт с открытым исходным кодом для управляемых агентов данных**
-
-⭐ 20,445 · 🍴 3,077 · 🛠️ Python · 🏷️ Data · 📅 Today · [📈 История звезд](https://star-history.com/#eosphoros-ai/DB-GPT&Date)
-
-- Text2SQL — генерация SQL-запросов из запросов на естественном языке
-- Конфиденциальность данных благодаря локальному развёртыванию и поддержке приватных моделей
-- Встроенный модуль RAG для интеллектуального поиска и ответов на основе базы знаний
-- Мультиагентный фреймворк с оркестрацией рабочих процессов (AWEL) для управляемых агентов данных
-
 ### <a name="agent-zero"></a>[agent-zero](https://github.com/agent0ai/agent-zero)
 **ИИ-фреймворк Agent Zero**
 
-⭐ 20,217 · 🍴 3,932 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#agent0ai/agent-zero&Date)
+⭐ 20,226 · 🍴 3,933 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#agent0ai/agent-zero&Date)
 
 - Универсальный фреймворк для создания автономных ИИ-агентов
 - Динамическое создание и использование инструментов в реальном времени
@@ -663,7 +634,7 @@
 ### <a name="eliza"></a>[eliza](https://github.com/elizaOS/eliza)
 **Агентная операционная система с открытым исходным кодом**
 
-⭐ 20,009 · 🍴 5,913 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#elizaOS/eliza&Date)
+⭐ 20,009 · 🍴 5,912 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#elizaOS/eliza&Date)
 
 - Поддержка нескольких платформ (Discord, Twitter, Telegram)
 - Расширяемая система плагинов и кастомных действий
@@ -673,17 +644,27 @@
 ### <a name="opensandbox"></a>[OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)
 **Безопасная, быстрая и расширяемая среда выполнения в песочнице для ИИ-агентов.**
 
-⭐ 18,599 · 🍴 1,878 · 🛠️ Go · 🏷️ Sandbox · 📅 Today · [📈 История звезд](https://star-history.com/#alibaba/OpenSandbox&Date)
+⭐ 18,609 · 🍴 1,881 · 🛠️ Go · 🏷️ Sandbox · 📅 Today · [📈 История звезд](https://star-history.com/#alibaba/OpenSandbox&Date)
 
 - Безопасная среда выполнения
 - Высокая скорость работы
 - Расширяемая архитектура
 - Оптимизация для ИИ-агентов
 
+### <a name="deepcode"></a>[DeepCode](https://github.com/HKUDS/DeepCode)
+**DeepCode: Открытое агентное программирование (каркас агента, инженерия циклов и мультиагентная оркестрация)**
+
+⭐ 16,951 · 🍴 2,217 · 🛠️ Python · 🏷️ Coding · 📅 Today · [📈 История звезд](https://star-history.com/#HKUDS/DeepCode&Date)
+
+- Открытый агентный кодинг
+- Каркас агентов (Agent Harness)
+- Инженерия циклов (Loop Engineering)
+- Оркестрация мультиагентов
+
 ### <a name="qm"></a>[qm](https://github.com/yc-software/qm)
 **Мультиплеерный каркас агентов для команд**
 
-⭐ 16,706 · 🍴 2,073 · 🛠️ TypeScript · 🏷️ Agent Platform · 📅 Today · [📈 История звезд](https://star-history.com/#yc-software/qm&Date)
+⭐ 16,709 · 🍴 2,073 · 🛠️ TypeScript · 🏷️ Agent Platform · 📅 Today · [📈 История звезд](https://star-history.com/#yc-software/qm&Date)
 
 - Мультиплеерные сессии для совместной работы команды в реальном времени
 - Запуск и оркестрация нескольких ИИ-агентов в едином интерфейсе
@@ -693,7 +674,7 @@
 ### <a name="agent-orchestrator"></a>[agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator)
 **Планируйте, запускайте и контролируйте флоты агентов — от задачи до влитого PR. Десктопные приложения (macOS, Windows, Linux) + приложения для iPhone и Android. Поддерживает Claude Code, Codex и более 35 агентов для программирования.**
 
-⭐ 16,153 · 🍴 2,198 · 🛠️ TypeScript · 🏷️ Multi-Agent · 📅 Today · [📈 История звезд](https://star-history.com/#ComposioHQ/agent-orchestrator&Date)
+⭐ 16,176 · 🍴 2,200 · 🛠️ TypeScript · 🏷️ Multi-Agent · 📅 Today · [📈 История звезд](https://star-history.com/#ComposioHQ/agent-orchestrator&Date)
 
 - Планирование, запуск и контроль групп агентов от постановки задачи до слияния PR
 - Десктопные приложения для macOS, Windows и Linux
@@ -703,7 +684,7 @@
 ### <a name="eigent"></a>[eigent](https://github.com/eigent-ai/eigent)
 **Eigent: бесплатная альтернатива Claude Cowork с открытым исходным кодом**
 
-⭐ 16,062 · 🍴 1,894 · 🛠️ TypeScript · 🏷️ Agent Platform · 📅 Today · [📈 История звезд](https://star-history.com/#eigent-ai/eigent&Date)
+⭐ 16,065 · 🍴 1,894 · 🛠️ TypeScript · 🏷️ Agent Platform · 📅 Today · [📈 История звезд](https://star-history.com/#eigent-ai/eigent&Date)
 
 - Открытый исходный код
 - Полностью бесплатное использование
@@ -713,7 +694,7 @@
 ### <a name="e2b"></a>[E2B](https://github.com/e2b-dev/E2B)
 **Открытая безопасная среда с реальными инструментами для агентов корпоративного уровня.**
 
-⭐ 15,358 · 🍴 1,234 · 🛠️ Python · 🏷️ Sandbox · 📅 Today · [📈 История звезд](https://star-history.com/#e2b-dev/E2B&Date)
+⭐ 15,361 · 🍴 1,237 · 🛠️ Python · 🏷️ Sandbox · 📅 Today · [📈 История звезд](https://star-history.com/#e2b-dev/E2B&Date)
 
 - Открытый исходный код
 - Безопасная и изолированная среда
@@ -723,7 +704,7 @@
 ### <a name="browseros"></a>[BrowserOS](https://github.com/browseros-ai/BrowserOS)
 **🌐 Браузер, созданный для ваших агентов!**
 
-⭐ 14,796 · 🍴 1,619 · 🛠️ Rust · 🏷️ Browser Agent · 📅 Today · [📈 История звезд](https://star-history.com/#browseros-ai/BrowserOS&Date)
+⭐ 14,807 · 🍴 1,619 · 🛠️ Rust · 🏷️ Browser Agent · 📅 Today · [📈 История звезд](https://star-history.com/#browseros-ai/BrowserOS&Date)
 
 - Браузер, созданный специально для работы с ИИ-агентами
 - Автоматизация веб-задач под управлением агентов
@@ -733,7 +714,7 @@
 ### <a name="mimo-code"></a>[MiMo-Code](https://github.com/XiaomiMiMo/MiMo-Code)
 **MiMo Code: Совместная эволюция моделей и агентов.**
 
-⭐ 13,803 · 🍴 1,486 · 🛠️ TypeScript · 🏷️ Coding · 📅 Today · [📈 История звезд](https://star-history.com/#XiaomiMiMo/MiMo-Code&Date)
+⭐ 13,801 · 🍴 1,488 · 🛠️ TypeScript · 🏷️ Coding · 📅 Today · [📈 История звезд](https://star-history.com/#XiaomiMiMo/MiMo-Code&Date)
 
 - Совместная эволюция моделей и агентов
 - Синергия между языковыми моделями и автономными системами
@@ -743,7 +724,7 @@
 ### <a name="presidio"></a>[presidio](https://github.com/data-privacy-stack/presidio)
 **Опенсорс-фреймворк для обнаружения, удаления, маскирования и анонимизации конфиденциальных данных (PII) в тексте, изображениях и структурированных данных. Поддерживает NLP-технологии, поиск по шаблонам и настраиваемые пайплайны.**
 
-⭐ 12,481 · 🍴 1,565 · 🛠️ Python · 🏷️ Cybersecurity · 📅 Today · [📈 История звезд](https://star-history.com/#data-privacy-stack/presidio&Date)
+⭐ 12,487 · 🍴 1,568 · 🛠️ Python · 🏷️ Cybersecurity · 📅 Today · [📈 История звезд](https://star-history.com/#data-privacy-stack/presidio&Date)
 
 - Выявление, редактирование, маскирование и анонимизация персональных данных (PII) с открытым исходным кодом
 - Поддержка обработки текста, изображений и структурированных данных
@@ -753,7 +734,7 @@
 ### <a name="praisonai"></a>[PraisonAI](https://github.com/MervinPraison/PraisonAI)
 **Python-фреймворк с открытым исходным кодом для команд ИИ-агентов. Запускайте их в Telegram, Discord, Slack или WhatsApp, по расписанию с лимитами расходов или полностью офлайн на своём компьютере.**
 
-⭐ 10,617 · 🍴 1,755 · 🛠️ Python · 🏷️ Multi-Agent · 📅 Today · [📈 История звезд](https://star-history.com/#MervinPraison/PraisonAI&Date)
+⭐ 10,622 · 🍴 1,758 · 🛠️ Python · 🏷️ Multi-Agent · 📅 Today · [📈 История звезд](https://star-history.com/#MervinPraison/PraisonAI&Date)
 
 - Открытый Python-фреймворк с открытым исходным кодом для создания команд ИИ-агентов
 - Запуск агентов в мессенджерах: Telegram, Discord, Slack или WhatsApp
@@ -763,7 +744,7 @@
 ### <a name="local-deep-research"></a>[local-deep-research](https://github.com/LearningCircuit/local-deep-research)
 **~95% в SimpleQA (например, Qwen3.6-27B на 3090). Поддержка всех локальных и облачных LLM (llama.cpp, Ollama, Google...). 10+ поисковых систем: arXiv, PubMed, личные документы. Полная локальность и шифрование.**
 
-⭐ 9,877 · 🍴 1,060 · 🛠️ Python · 🏷️ Research · 📅 Today · [📈 История звезд](https://star-history.com/#LearningCircuit/local-deep-research&Date)
+⭐ 9,885 · 🍴 1,062 · 🛠️ Python · 🏷️ Research · 📅 Today · [📈 История звезд](https://star-history.com/#LearningCircuit/local-deep-research&Date)
 
 - Высокая точность ответов (~95% в тесте SimpleQA)
 - Поддержка любых локальных и облачных LLM (Ollama, llama.cpp, Google и др.)
@@ -773,7 +754,7 @@
 ### <a name="openresearch"></a>[OpenResearch](https://github.com/alphaXiv/OpenResearch)
 **Превратите агентов для программирования в исследовательских агентов**
 
-⭐ 8,989 · 🍴 658 · 🛠️ Rust · 🏷️ Research · 📅 Today · [📈 История звезд](https://star-history.com/#alphaXiv/OpenResearch&Date)
+⭐ 9,024 · 🍴 661 · 🛠️ Rust · 🏷️ Research · 📅 Today · [📈 История звезд](https://star-history.com/#alphaXiv/OpenResearch&Date)
 
 - Превращает агентов для программирования в исследовательских агентов
 - Автоматизированный поиск и сбор информации из различных источников
@@ -783,57 +764,27 @@
 ### <a name="bb"></a>[bb](https://github.com/get-bb/bb)
 **IDE для агентов, которая создаёт себя сама**
 
-⭐ 7,032 · 🍴 1,000 · 🛠️ TypeScript · 🏷️ Multi-Agent · 📅 Today · [📈 История звезд](https://star-history.com/#get-bb/bb&Date)
+⭐ 7,055 · 🍴 1,001 · 🛠️ TypeScript · 🏷️ Multi-Agent · 📅 Today · [📈 История звезд](https://star-history.com/#get-bb/bb&Date)
 
 - Среда разработки, которая создаёт и улучшает себя сама
 - Встроенные инструменты для создания ИИ-агентов
 - Автоматическая генерация и рефакторинг кода
 - Автономные агенты, пишущие и тестирующие собственный код
 
-### <a name="agents-cli"></a>[agents-cli](https://github.com/google/agents-cli)
-**CLI и навыки, превращающие любого ИИ-ассистента в эксперта по созданию, оценке и развертыванию ИИ-агентов в Google Cloud.**
-
-⭐ 6,639 · 🍴 770 · 🛠️ Python · 🏷️ Cloud Tooling · 📅 Today · [📈 История звезд](https://star-history.com/#google/agents-cli&Date)
-
-- Создание интеллектуальных агентов
-- Оценка и тестирование агентов
-- Развертывание в Google Cloud
-- Интеграция с ИИ-помощниками для написания кода
-
 ### <a name="basic-memory"></a>[basic-memory](https://github.com/basicmachines-co/basic-memory)
 **Диалоги с ИИ, которые действительно помнят. Больше никогда не объясняйте свой проект ИИ заново. Присоединяйтесь к нашему Discord: https://discord.gg/tyvKNccgqN**
 
-⭐ 5,073 · 🍴 422 · 🛠️ Python · 🏷️ Agent Memory · 📅 Today · [📈 История звезд](https://star-history.com/#basicmachines-co/basic-memory&Date)
+⭐ 5,079 · 🍴 423 · 🛠️ Python · 🏷️ Agent Memory · 📅 Today · [📈 История звезд](https://star-history.com/#basicmachines-co/basic-memory&Date)
 
 - Постоянная память ИИ между разговорами
 - Больше не нужно заново объяснять проект вашему ИИ
 - Сохранение контекста проекта для диалогов с ИИ
 - Поддержка сообщества через Discord
 
-### <a name="agency-swarm"></a>[agency-swarm](https://github.com/VRSEN/agency-swarm)
-**Надежный фреймворк мультиагентной оркестрации.**
-
-⭐ 4,662 · 🍴 1,064 · 🛠️ Python · 🏷️ Multi-Agent · 📅 Today · [📈 История звезд](https://star-history.com/#VRSEN/agency-swarm&Date)
-
-- Надежная оркестрация мультиагентных систем
-- Иерархическая структура управления и ролей
-- Эффективная коммуникация и передача контекста между агентами
-- Простота настройки и масштабирования рабочих процессов
-
-### <a name="openintelligentui"></a>[OpenIntelligentUI](https://github.com/CopilotKit/OpenIntelligentUI)
-**Фреймворк генеративного UI с открытым исходным кодом**
-
-⭐ 4,522 · 🍴 459 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#CopilotKit/OpenIntelligentUI&Date)
-
-- Открытый исходный код
-- Генеративная разработка пользовательских интерфейсов
-- Создание интерфейсов на основе ИИ
-- Гибкий и расширяемый фреймворк
-
 ### <a name="openscience"></a>[openscience](https://github.com/synthetic-sciences/openscience)
 **Рабочая среда ИИ с открытым исходным кодом для научных исследований**
 
-⭐ 4,510 · 🍴 566 · 🛠️ TypeScript · 🏷️ Research · 📅 Today · [📈 История звезд](https://star-history.com/#synthetic-sciences/OpenScience&Date)
+⭐ 4,512 · 🍴 566 · 🛠️ TypeScript · 🏷️ Research · 📅 Today · [📈 История звезд](https://star-history.com/#synthetic-sciences/OpenScience&Date)
 
 - Открытый исходный код
 - Инструменты на основе искусственного интеллекта
@@ -853,7 +804,7 @@
 ### <a name="fx"></a>[fx](https://github.com/vercel-labs/fx)
 **Агент для программирования в стиле Unix**
 
-⭐ 4,409 · 🍴 520 · 🛠️ Zig · 🏷️ Coding · 📅 Today · [📈 История звезд](https://star-history.com/#vercel-labs/fx&Date)
+⭐ 4,413 · 🍴 522 · 🛠️ Zig · 🏷️ Coding · 📅 Today · [📈 История звезд](https://star-history.com/#vercel-labs/fx&Date)
 
 - Работа из командной строки в стиле Unix
 - Совместимость с пайпами и другими Unix-инструментами
@@ -863,7 +814,7 @@
 ### <a name="langroid"></a>[langroid](https://github.com/langroid/langroid)
 **Раскрытие потенциала LLM через мультиагентное программирование**
 
-⭐ 4,161 · 🍴 445 · 🛠️ Python · 🏷️ Multi-Agent · 📅 Today · [📈 История звезд](https://star-history.com/#langroid/langroid&Date)
+⭐ 4,161 · 🍴 444 · 🛠️ Python · 🏷️ Multi-Agent · 📅 Today · [📈 История звезд](https://star-history.com/#langroid/langroid&Date)
 
 - Мультиагентная архитектура
 - Оркестрация и делегирование задач
@@ -873,7 +824,7 @@
 ### <a name="agent-toolkit-for-aws"></a>[agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws)
 **Официальные MCP-серверы, навыки и плагины, поддерживаемые AWS, помогающие ИИ-агентам разрабатывать решения на AWS**
 
-⭐ 3,863 · 🍴 542 · 🛠️ Python · 🏷️ Skills · 📅 Today · [📈 История звезд](https://star-history.com/#aws/agent-toolkit-for-aws&Date)
+⭐ 3,864 · 🍴 542 · 🛠️ Python · 🏷️ Skills · 📅 Today · [📈 История звезд](https://star-history.com/#aws/agent-toolkit-for-aws&Date)
 
 - Официальные MCP-серверы с поддержкой AWS
 - Готовые навыки (skills) для ИИ-агентов
@@ -883,7 +834,7 @@
 ### <a name="sol-pi"></a>[SoL-Pi](https://github.com/NVlabs/SoL-Pi)
 **SoL-Pi: масштабирование циклов автоисследований для эффективных агентных каркасов**
 
-⭐ 3,764 · 🍴 308 · 🛠️ Python · 🏷️ Coding · 📅 Today · [📈 История звезд](https://star-history.com/#NVlabs/SoL-Pi&Date)
+⭐ 3,765 · 🍴 308 · 🛠️ Python · 🏷️ Coding · 📅 Today · [📈 История звезд](https://star-history.com/#NVlabs/SoL-Pi&Date)
 
 - Автоматизированные исследовательские циклы (auto-research loops) для непрерывного улучшения ИИ-агентов
 - Масштабируемая архитектура для параллельного запуска множества исследовательских итераций
@@ -893,27 +844,17 @@
 ### <a name="goclaw"></a>[goclaw](https://github.com/nextlevelbuilder/goclaw)
 **GoClaw — это OpenClaw, переписанный на Go: мультиарендная изоляция, 5-уровневая безопасность и нативный параллелизм. Масштабируйте команды ИИ-агентов без ущерба для безопасности.**
 
-⭐ 3,746 · 🍴 1,121 · 🛠️ Go · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#nextlevelbuilder/goclaw&Date)
+⭐ 3,746 · 🍴 1,123 · 🛠️ Go · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#nextlevelbuilder/goclaw&Date)
 
 - Мультиарендная изоляция
 - 5-уровневая система безопасности
 - Нативная поддержка параллелизма
 - Масштабируемое развертывание команд ИИ-агентов
 
-### <a name="beeai-framework"></a>[beeai-framework](https://github.com/i-am-bee/beeai-framework)
-**Создавайте готовых к промышленной эксплуатации ИИ-агентов на Python и TypeScript.**
-
-⭐ 3,470 · 🍴 588 · 🛠️ Python · 🏷️ Agent Framework · 📅 Today · [📈 История звезд](https://star-history.com/#i-am-bee/beeai-framework&Date)
-
-- Поддержка разработки на Python и TypeScript
-- Создание готовых к промышленной эксплуатации ИИ-агентов
-- Единый инструментарий для многоязыковых сред
-- Масштабируемая архитектура для агентных систем
-
 ### <a name="skills"></a>[skills](https://github.com/microsoft/skills)
 **Навыки, MCP-серверы, пользовательские агенты и Agents.md для SDK — основа для кодинг-агентов**
 
-⭐ 3,369 · 🍴 397 · 🛠️ TypeScript · 🏷️ Skills · 📅 Today · [📈 История звезд](https://star-history.com/#microsoft/skills&Date)
+⭐ 3,369 · 🍴 398 · 🛠️ TypeScript · 🏷️ Skills · 📅 Today · [📈 История звезд](https://star-history.com/#microsoft/skills&Date)
 
 - Навыки
 - MCP-серверы
@@ -923,17 +864,27 @@
 ### <a name="polystrata"></a>[PolyStrata](https://github.com/simplexai-labs/PolyStrata)
 **Запускайте крупные ИИ-модели на собственном ПК: Qwen3.8-Flash-Next на движке Strata, а GLM 5.3 Flash, DeepSeek V4 Flash, LFM2.5, Qwen3.6, Ornith 1.5, Gemma 4, Tiel Coder и MiniCPM-V — на втором движке, написанном для PolyStrata. Установка в один клик для Windows и Linux, API OpenAI/Anthropic на localhost.**
 
-⭐ 3,097 · 🍴 428 · 🛠️ C++ · 🏷️ LLM Runtime · 📅 Today · [📈 История звезд](https://star-history.com/#VecSzn/PolyStrata&Date)
+⭐ 3,133 · 🍴 434 · 🛠️ C++ · 🏷️ LLM Runtime · 📅 Today · [📈 История звезд](https://star-history.com/#VecSzn/PolyStrata&Date)
 
 - Запуск больших ИИ-моделей локально на собственном ПК
 - Поддержка множества моделей (Qwen, GLM, DeepSeek, Gemma, MiniCPM-V и др.) на двух движках
 - Установка в один клик для Windows и Linux
 - OpenAI/Anthropic-совместимый API на localhost
 
+### <a name="tokenwise"></a>[TokenWise](https://github.com/HKUDS/TokenWise)
+**TokenWise: Самоэволюционирующий контекст с экономией токенов до 50%**
+
+⭐ 2,309 · 🍴 272 · 🛠️ TypeScript · 🏷️ Coding · 📅 Today · [📈 История звезд](https://star-history.com/#HKUDS/FastCode&Date)
+
+- Самоэволюционирующий контекст
+- Экономия токенов до 50%
+- Адаптивная оптимизация контекста
+- Интеллектуальное управление промптами
+
 ### <a name="cccc"></a>[cccc](https://github.com/ChesterRa/cccc)
 **Координируйте кодинг-агентов как в групповом чате — отчёты о прочтении, отслеживание доставки и удалённое управление с телефона. Установка одной командой pip, нулевая инфраструктура. Оркестратор промышленного уровня для работы 24/7.**
 
-⭐ 1,387 · 🍴 120 · 🛠️ Rust · 🏷️ Multi-Agent · 📅 Today · [📈 История звезд](https://star-history.com/#ChesterRa/cccc&Date)
+⭐ 1,386 · 🍴 120 · 🛠️ Rust · 🏷️ Multi-Agent · 📅 Today · [📈 История звезд](https://star-history.com/#ChesterRa/cccc&Date)
 
 - Координация агентов кодирования как в групповом чате
 - Уведомления о прочтении и отслеживание доставки сообщений
@@ -943,22 +894,12 @@
 ### <a name="qa-skills"></a>[qa-skills](https://github.com/petrkindlmann/qa-skills)
 **50 навыков QA и автоматизации тестирования для Claude Code, Codex, Cursor и любой среды выполнения стандарта Agent Skills.**
 
-⭐ 377 · 🍴 59 · 🛠️ JavaScript · 🏷️ Skills · 📅 Today · [📈 История звезд](https://star-history.com/#petrkindlmann/qa-skills&Date)
+⭐ 378 · 🍴 59 · 🛠️ JavaScript · 🏷️ Skills · 📅 Today · [📈 История звезд](https://star-history.com/#petrkindlmann/qa-skills&Date)
 
 - 50 готовых навыков для контроля качества (QA)
 - Навыки для автоматизации тестирования
 - Совместимость с Claude Code, Codex и Cursor
 - Поддержка любого рантайма стандарта Agent Skills
-
-### <a name="llm-wiki-v2"></a>[llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2)
-**LLM-вики для ваших документов и памяти ваших агентов — в виде связанных Markdown-заметок, которые можно открывать и редактировать. Небольшой классификатор определяет, куда поместить каждую запись и с чем её объединить; LLM только пишет. Категоризация требует на 63% меньше токенов LLM, чем если бы решение принимала сама модель. Ответы ссылаются на заметки. MCP-сервер, Python-библиотека, CLI. Любой провайдер или полностью локальная работа.**
-
-⭐ 365 · 🍴 51 · 🛠️ Python · 🏷️ RAG · 📅 Today · [📈 История звезд](https://star-history.com/#crow-hq/llm-wiki-v2&Date)
-
-- LLM-вики для ваших документов и памяти агентов в виде связанных Markdown-заметок, которые можно открывать и редактировать
-- Небольшой классификатор решает, куда поместить каждую запись и с чем её объединить, а LLM только пишет содержимое
-- Файлование расходует на 63% меньше токенов LLM по сравнению с решением о размещении самой LLM
-- Ответы цитируют заметки; доступны MCP-сервер, Python-библиотека и CLI, поддержка любого провайдера или полностью локальная работа
 
 ### <a name="langsmith-cli"></a>[langsmith-cli](https://github.com/langchain-ai/langsmith-cli)
 **CLI для взаимодействия с LangSmith, ориентированный на кодинг-агентов.**
@@ -971,14 +912,14 @@
 - Упрощение автоматизации рабочих процессов разработки
 
 ### <a name="taskade"></a>[taskade](https://github.com/taskade/taskade)
-**Taskade Genesis создаёт работающее приложение из одного промпта с помощью ИИ-агентов и автоматизаций. Документация, наборы приложений и примечания к релизам для каждого обновления Taskade.**
+**Taskade — это рабочее пространство на базе ИИ для управления проектами, ИИ-агентов и автоматизаций. Taskade Genesis — его no-code конструктор ИИ-приложений — создаёт работающее приложение из одного промпта. Этот репозиторий содержит публичную документацию, наборы приложений и примечания к релизам, а не исходный код продукта.**
 
 ⭐ 74 · 🍴 14 · 🛠️ N/A · 🏷️ Workspace · 📅 Today · [📈 История звезд](https://star-history.com/#taskade/taskade&Date)
 
-- Taskade Genesis создаёт живое приложение из одного промпта
-- ИИ-агенты для автоматизации рабочих процессов
-- Автоматизации задач и рабочих процессов
-- Документация, наборы приложений и примечания к выпускам для каждого обновления
+- Рабочее пространство с ИИ для управления проектами
+- ИИ-агенты для автоматизации задач
+- Автоматизации рабочих процессов
+- No-code конструктор приложений Taskade Genesis — создаёт работающее приложение из одного промпта
 
 ### <a name="e2e-skills"></a>[e2e-skills](https://github.com/voidmatcha/e2e-skills)
 **Найдите тесты Playwright и Cypress, которые проходят, хотя приложение не работает. Навыки для агентов, бесплатный сканер, GitHub Action.**
@@ -990,10 +931,30 @@
 - Бесплатный сканер
 - GitHub Action для интеграции в CI/CD
 
+### <a name="deepseek-harness"></a>[deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)
+**DeepSeek Harness: всё есть плагин.**
+
+⭐ 299,822 · 🍴 37,797 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 1d · [📈 История звезд](https://star-history.com/#deepseek-ai/deepseek-harness&Date)
+
+- Модульная архитектура, где каждый компонент реализован как плагин
+- Расширяемость системы за счёт подключения новых плагинов
+- Гибкая настройка функциональности под конкретные задачи
+- Простая интеграция сторонних инструментов и компонентов
+
+### <a name="agent-skills"></a>[agent-skills](https://github.com/addyosmani/agent-skills)
+**Инженерные навыки промышленного уровня для ИИ-агентов написания кода.**
+
+⭐ 126,617 · 🍴 13,170 · 🛠️ JavaScript · 🏷️ Skills · 📅 1d · [📈 История звезд](https://star-history.com/#addyosmani/agent-skills&Date)
+
+- Производственно-готовые инженерные навыки для ИИ-агентов программирования
+- Стандартизированные рабочие процессы и лучшие практики разработки
+- Модульная и расширяемая система навыков
+- Повышение качества и надёжности кода, генерируемого ИИ
+
 ### <a name="openinterpreter"></a>[openinterpreter](https://github.com/openinterpreter/openinterpreter)
 **Агент для программирования на базе открытых моделей, таких как Kimi K3.1 и GLM 5.3**
 
-⭐ 69,124 · 🍴 5,959 · 🛠️ Rust · 🏷️ Computer Control · 📅 1d · [📈 История звезд](https://star-history.com/#openinterpreter/open-interpreter&Date)
+⭐ 69,124 · 🍴 5,954 · 🛠️ Rust · 🏷️ Computer Control · 📅 2d · [📈 История звезд](https://star-history.com/#openinterpreter/open-interpreter&Date)
 
 - Агент для программирования с поддержкой открытых моделей
 - Совместимость с открытыми моделями Kimi K3.1 и GLM 5.3
@@ -1003,7 +964,7 @@
 ### <a name="llama_index"></a>[llama_index](https://github.com/run-llama/llama_index)
 **LlamaIndex — платформа обработки документов для ИИ**
 
-⭐ 53,371 · 🍴 8,910 · 🛠️ Python · 🏷️ RAG · 📅 1d · [📈 История звезд](https://star-history.com/#run-llama/llama_index&Date)
+⭐ 53,379 · 🍴 8,915 · 🛠️ Python · 🏷️ RAG · 📅 2d · [📈 История звезд](https://star-history.com/#run-llama/llama_index&Date)
 
 - Загрузка и индексация документов из множества источников данных
 - Поддержка RAG (генерации с дополненным поиском) для точных ответов на основе ваших данных
@@ -1013,7 +974,7 @@
 ### <a name="langgraph"></a>[langgraph](https://github.com/langchain-ai/langgraph)
 **Создавайте отказоустойчивых агентов.**
 
-⭐ 46,715 · 🍴 8,146 · 🛠️ Python · 🏷️ Agent Orchestration · 📅 1d · [📈 История звезд](https://star-history.com/#langchain-ai/langgraph&Date)
+⭐ 46,753 · 🍴 8,157 · 🛠️ Python · 🏷️ Agent Orchestration · 📅 2d · [📈 История звезд](https://star-history.com/#langchain-ai/langgraph&Date)
 
 - Поддержка циклических графов для итеративных процессов
 - Встроенное управление состоянием и персистентность
@@ -1023,37 +984,37 @@
 ### <a name="openhuman"></a>[openhuman](https://github.com/tinyhumansai/openhuman)
 **Самый быстрый, дешёвый и эффективный агентный фреймворк с открытым исходным кодом. Запускайте более 500 агентов на VPS за $10.**
 
-⭐ 43,303 · 🍴 4,251 · 🛠️ Rust · 🏷️ Agent Framework · 📅 8d · [📈 История звезд](https://star-history.com/#tinyhumansai/openhuman&Date)
+⭐ 43,314 · 🍴 4,251 · 🛠️ Rust · 🏷️ Agent Framework · 📅 9d · [📈 История звезд](https://star-history.com/#tinyhumansai/openhuman&Date)
 
 - Самый быстрый агентский фреймворк с открытым исходным кодом
 - Самый дешёвый и эффективный инструмент для запуска агентов
 - Возможность запуска более 500 агентов на VPS за $10
 - Полностью открытый исходный код
 
+### <a name="copilotkit"></a>[CopilotKit](https://github.com/CopilotKit/CopilotKit)
+**Фронтенд-стек для агентов и генеративного UI. React, Angular, мобильные платформы, Slack и многое другое. Разработчики протокола AG-UI.**
+
+⭐ 39,401 · 🍴 4,928 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 1d · [📈 История звезд](https://star-history.com/#CopilotKit/CopilotKit&Date)
+
+- Frontend-стек для ИИ-агентов
+- Поддержка генеративного пользовательского интерфейса (Generative UI)
+- Совместимость с React, Angular, мобильными платформами и Slack
+- Разработка протокола AG-UI
+
 ### <a name="pentagi"></a>[pentagi](https://github.com/vxcontrol/pentagi)
 **Полностью автономная система ИИ-агентов для выполнения сложных задач по тестированию на проникновение.**
 
-⭐ 36,822 · 🍴 6,102 · 🛠️ Go · 🏷️ Cybersecurity · 📅 16d · [📈 История звезд](https://star-history.com/#vxcontrol/pentagi&Date)
+⭐ 36,866 · 🍴 6,115 · 🛠️ Go · 🏷️ Cybersecurity · 📅 16d · [📈 История звезд](https://star-history.com/#vxcontrol/pentagi&Date)
 
 - Полная автономность в выполнении задач
 - Система на базе продвинутых ИИ-агентов
 - Проведение комплексного тестирования на проникновение
 - Автоматизация сложных сценариев кибербезопасности
 
-### <a name="graphiti"></a>[graphiti](https://github.com/getzep/graphiti)
-**Создание графов знаний реального времени для ИИ-агентов**
-
-⭐ 33,870 · 🍴 3,514 · 🛠️ Python · 🏷️ Agent Memory · 📅 2d · [📈 История звезд](https://star-history.com/#getzep/graphiti&Date)
-
-- Построение графов знаний в реальном времени для ИИ-агентов
-- Временная модель данных с отслеживанием времени и достоверности фактов
-- Инкрементальные обновления графа без пересчёта всей структуры
-- Гибридный поиск: семантический, по ключевым словам и через связи графа
-
 ### <a name="gpt-researcher"></a>[gpt-researcher](https://github.com/assafelovic/gpt-researcher)
 **Автономный агент для глубокого исследования любых данных с использованием любых LLM-провайдеров.**
 
-⭐ 31,310 · 🍴 4,368 · 🛠️ Python · 🏷️ Research · 📅 4d · [📈 История звезд](https://star-history.com/#assafelovic/gpt-researcher&Date)
+⭐ 31,318 · 🍴 4,369 · 🛠️ Python · 🏷️ Research · 📅 5d · [📈 История звезд](https://star-history.com/#assafelovic/gpt-researcher&Date)
 
 - Автономное проведение глубоких исследований
 - Работа с любыми источниками данных
@@ -1063,7 +1024,7 @@
 ### <a name="skillspector"></a>[SkillSpector](https://github.com/NVIDIA/SkillSpector)
 **Сканер безопасности для скиллов ИИ-агентов. Обнаруживает уязвимости, вредоносные паттерны, риски безопасности, промпт-инъекции, эксфильтрацию данных и риски цепочки поставок в скиллах Claude Code, Codex и MCP до их установки.**
 
-⭐ 30,483 · 🍴 2,805 · 🛠️ Python · 🏷️ Cybersecurity · 📅 5d · [📈 История звезд](https://star-history.com/#NVIDIA/SkillSpector&Date)
+⭐ 30,547 · 🍴 2,808 · 🛠️ Python · 🏷️ Cybersecurity · 📅 6d · [📈 История звезд](https://star-history.com/#NVIDIA/SkillSpector&Date)
 
 - Сканирование безопасности навыков ИИ-агентов перед установкой
 - Обнаружение уязвимостей и вредоносных паттернов в коде
@@ -1073,17 +1034,27 @@
 ### <a name="picoclaw"></a>[picoclaw](https://github.com/sipeed/picoclaw)
 **Компактный, быстрый и универсальный — автоматизируйте рутину, раскройте свой творческий потенциал.**
 
-⭐ 30,221 · 🍴 4,321 · 🛠️ Go · 🏷️ Agent Framework · 📅 27d · [📈 История звезд](https://star-history.com/#sipeed/picoclaw&Date)
+⭐ 30,223 · 🍴 4,321 · 🛠️ Go · 🏷️ Agent Framework · 📅 28d · [📈 История звезд](https://star-history.com/#sipeed/picoclaw&Date)
 
 - Компактный размер
 - Высокая скорость работы
 - Возможность развертывания где угодно
 - Автоматизация рутинных задач
 
+### <a name="db-gpt"></a>[DB-GPT](https://github.com/eosphoros-ai/DB-GPT)
+**Р Продукт с открытым исходным кодом для управляемых агентов данных**
+
+⭐ 20,448 · 🍴 3,078 · 🛠️ Python · 🏷️ Data · 📅 1d · [📈 История звезд](https://star-history.com/#eosphoros-ai/DB-GPT&Date)
+
+- Text2SQL — генерация SQL-запросов из запросов на естественном языке
+- Конфиденциальность данных благодаря локальному развёртыванию и поддержке приватных моделей
+- Встроенный модуль RAG для интеллектуального поиска и ответов на основе базы знаний
+- Мультиагентный фреймворк с оркестрацией рабочих процессов (AWEL) для управляемых агентов данных
+
 ### <a name="owl"></a>[owl](https://github.com/camel-ai/owl)
 **🦉 OWL: Оптимизированное обучение мультиагентного коллектива для универсальной поддержки в автоматизации реальных задач**
 
-⭐ 20,212 · 🍴 2,284 · 🛠️ Python · 🏷️ Multi-Agent · 📅 2d · [📈 История звезд](https://star-history.com/#camel-ai/owl&Date)
+⭐ 20,212 · 🍴 2,283 · 🛠️ Python · 🏷️ Multi-Agent · 📅 3d · [📈 История звезд](https://star-history.com/#camel-ai/owl&Date)
 
 - Мультиагентная координация для совместного решения сложных задач
 - Автоматизация реальных рабочих процессов и повседневных задач
@@ -1093,7 +1064,7 @@
 ### <a name="openfang"></a>[openfang](https://github.com/RightNow-AI/openfang)
 **Открытая операционная система для ИИ-агентов**
 
-⭐ 18,295 · 🍴 2,273 · 🛠️ Rust · 🏷️ Agent Platform · 📅 1d · [📈 История звезд](https://star-history.com/#RightNow-AI/openfang&Date)
+⭐ 18,295 · 🍴 2,274 · 🛠️ Rust · 🏷️ Agent Platform · 📅 2d · [📈 История звезд](https://star-history.com/#RightNow-AI/openfang&Date)
 
 - Открытый исходный код
 - Управление автономными ИИ-агентами
@@ -1103,7 +1074,7 @@
 ### <a name="camel"></a>[camel](https://github.com/camel-ai/camel)
 **🐫 CAMEL: Первый и лучший мультиагентный фреймворк. Поиск закона масштабирования агентов. https://www.camel-ai.org**
 
-⭐ 18,161 · 🍴 2,187 · 🛠️ Python · 🏷️ Multi-Agent · 📅 2d · [📈 История звезд](https://star-history.com/#camel-ai/camel&Date)
+⭐ 18,163 · 🍴 2,190 · 🛠️ Python · 🏷️ Multi-Agent · 📅 3d · [📈 История звезд](https://star-history.com/#camel-ai/camel&Date)
 
 - Первый фреймворк для мультиагентных систем
 - Лучшая платформа для разработки ИИ-агентов
@@ -1113,47 +1084,57 @@
 ### <a name="freetoken"></a>[FreeToken](https://github.com/FlashML-org/FreeToken)
 **FreeToken приносит обслуживание моделей в масштабе дата-центра на ваш настольный компьютер. Запускайте огромные модели локально — быстро и эффективно.**
 
-⭐ 18,143 · 🍴 1,797 · 🛠️ Python · 🏷️ LLM Runtime · 📅 5d · [📈 История звезд](https://star-history.com/#FlashML-org/FreeToken&Date)
+⭐ 18,147 · 🍴 1,799 · 🛠️ Python · 🏷️ LLM Runtime · 📅 6d · [📈 История звезд](https://star-history.com/#FlashML-org/FreeToken&Date)
 
 - Модели масштаба дата-центров прямо на вашем компьютере
 - Запуск огромных моделей локально
 - Высокая скорость работы
 - Эффективное использование ресурсов
 
-### <a name="deepcode"></a>[DeepCode](https://github.com/HKUDS/DeepCode)
-**DeepCode: Открытое агентное программирование (каркас агента, инженерия циклов и мультиагентная оркестрация)**
-
-⭐ 16,950 · 🍴 2,218 · 🛠️ Python · 🏷️ Coding · 📅 1d · [📈 История звезд](https://star-history.com/#HKUDS/DeepCode&Date)
-
-- Открытый агентный кодинг
-- Каркас агентов (Agent Harness)
-- Инженерия циклов (Loop Engineering)
-- Оркестрация мультиагентов
-
 ### <a name="semantica"></a>[semantica](https://github.com/semantica-agi/semantica)
 **Граф-нативный семантический слой для надёжного корпоративного ИИ**
 
-⭐ 15,169 · 🍴 1,822 · 🛠️ Python · 🏷️ Agent Memory · 📅 1d · [📈 История звезд](https://star-history.com/#semantica-agi/semantica&Date)
+⭐ 15,173 · 🍴 1,820 · 🛠️ Python · 🏷️ Agent Memory · 📅 1d · [📈 История звезд](https://star-history.com/#semantica-agi/semantica&Date)
 
 - Графово-нативное моделирование сущностей и связей корпоративных данных
 - Единый семантический слой, объединяющий разрозненные источники информации предприятия
 - Заземление LLM в проверенном бизнес-контексте для точных и достоверных ответов
 - Снижение галлюцинаций ИИ за счёт явного описания бизнес-логики и метаданных
 
+### <a name="noca"></a>[NOCA](https://github.com/NVIDIA/NOCA)
+**NVIDIA Open Computer Agent (NOCA): агент для работы с компьютером и интерфейс командной строки для рабочих процессов на рабочем столе, в браузере и в терминале на изолированных целевых машинах.**
+
+⭐ 12,231 · 🍴 1,033 · 🛠️ Python · 🏷️ Computer Control · 📅 1d · [📈 История звезд](https://star-history.com/#NVIDIA/NOCA&Date)
+
+- Агент для управления компьютером с помощью ИИ (computer-use)
+- Интерфейс командной строки (CLI) для автоматизации рабочих процессов
+- Поддержка работы с рабочим столом, браузером и терминалом
+- Выполнение задач на изолированных целевых машинах
+
 ### <a name="mini-swe-agent"></a>[mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent)
 **ИИ-агент на 100 строк, который решает issues на GitHub или помогает вам в командной строке. Радикально просто: без огромных конфигов и гигантского монорепозитория — но с результатом >74% на SWE-bench Verified!**
 
-⭐ 10,851 · 🍴 1,492 · 🛠️ Python · 🏷️ Coding · 📅 2d · [📈 История звезд](https://star-history.com/#swe-agent/mini-swe-agent&Date)
+⭐ 10,874 · 🍴 1,499 · 🛠️ Python · 🏷️ Coding · 📅 2d · [📈 История звезд](https://star-history.com/#swe-agent/mini-swe-agent&Date)
 
 - Компактный ИИ-агент всего на 100 строк кода
 - Решает задачи (issues) на GitHub
 - Помогает в работе в командной строке
 - Радикально прост: без огромных конфигураций, но набирает более 74% на SWE-bench verified
 
+### <a name="agents-cli"></a>[agents-cli](https://github.com/google/agents-cli)
+**CLI и навыки, превращающие любого ИИ-ассистента в эксперта по созданию, оценке и развертыванию ИИ-агентов в Google Cloud.**
+
+⭐ 6,638 · 🍴 771 · 🛠️ Python · 🏷️ Cloud Tooling · 📅 1d · [📈 История звезд](https://star-history.com/#google/agents-cli&Date)
+
+- Создание интеллектуальных агентов
+- Оценка и тестирование агентов
+- Развертывание в Google Cloud
+- Интеграция с ИИ-помощниками для написания кода
+
 ### <a name="oasis"></a>[oasis](https://github.com/camel-ai/oasis)
 **🏝️ OASIS: Открытые симуляции социального взаимодействия с миллионом агентов.**
 
-⭐ 5,559 · 🍴 683 · 🛠️ Python · 🏷️ Swarm · 📅 2d · [📈 История звезд](https://star-history.com/#camel-ai/oasis&Date)
+⭐ 5,563 · 🍴 682 · 🛠️ Python · 🏷️ Swarm · 📅 3d · [📈 История звезд](https://star-history.com/#camel-ai/oasis&Date)
 
 - Открытые симуляции социального взаимодействия агентов
 - Масштаб до одного миллиона автономных агентов
@@ -1163,7 +1144,7 @@
 ### <a name="transformerlab-app"></a>[transformerlab-app](https://github.com/transformerlab/transformerlab-app)
 **[Заархивировано, более не поддерживается] Исследовательская среда с открытым исходным кодом для исследователей в области ИИ: обучение, оценка и масштабирование моделей — от локального оборудования до GPU-кластеров.**
 
-⭐ 5,195 · 🍴 551 · 🛠️ Python · 🏷️ Machine Learning · 📅 10d · [📈 История звезд](https://star-history.com/#transformerlab/transformerlab-app&Date)
+⭐ 5,195 · 🍴 551 · 🛠️ Python · 🏷️ Machine Learning · 📅 11d · [📈 История звезд](https://star-history.com/#transformerlab/transformerlab-app&Date)
 
 - Исследовательская среда с открытым исходным кодом для ИИ-исследователей
 - Обучение моделей на локальном оборудовании
@@ -1173,37 +1154,57 @@
 ### <a name="openagentscontrol"></a>[OpenAgentsControl](https://github.com/darrenhinde/OpenAgentsControl)
 **Фреймворк ИИ-агентов для разработки с приоритетом планирования и выполнением на основе подтверждений. Мультиязычная поддержка (TypeScript, Python, Go, Rust) с автоматическим тестированием, ревью кода и валидацией для OpenCode.**
 
-⭐ 5,008 · 🍴 393 · 🛠️ TypeScript · 🏷️ Coding · 📅 29d · [📈 История звезд](https://star-history.com/#darrenhinde/OpenAgentsControl&Date)
+⭐ 5,009 · 🍴 392 · 🛠️ TypeScript · 🏷️ Coding · 📅 29d · [📈 История звезд](https://star-history.com/#darrenhinde/OpenAgentsControl&Date)
 
 - Разработка на основе предварительного планирования (plan-first development)
 - Выполнение задач с обязательным подтверждением пользователя (approval-based execution)
 - Поддержка нескольких языков программирования (TypeScript, Python, Go, Rust)
 - Встроенные инструменты автоматического тестирования, код-ревью и валидации
 
+### <a name="agency-swarm"></a>[agency-swarm](https://github.com/VRSEN/agency-swarm)
+**Надежный фреймворк мультиагентной оркестрации.**
+
+⭐ 4,663 · 🍴 1,064 · 🛠️ Python · 🏷️ Multi-Agent · 📅 1d · [📈 История звезд](https://star-history.com/#VRSEN/agency-swarm&Date)
+
+- Надежная оркестрация мультиагентных систем
+- Иерархическая структура управления и ролей
+- Эффективная коммуникация и передача контекста между агентами
+- Простота настройки и масштабирования рабочих процессов
+
 ### <a name="skills"></a>[skills](https://github.com/NVIDIA/skills)
 **Навыки агентов и плагины для продуктов NVIDIA — устанавливайте в Claude Code, Codex и другие агенты для написания кода, чтобы запускать сквозные рабочие процессы Physical AI, робототехники, симуляции, CUDA и RAG.**
 
-⭐ 4,604 · 🍴 651 · 🛠️ Python · 🏷️ Skills · 📅 2d · [📈 История звезд](https://star-history.com/#NVIDIA/skills&Date)
+⭐ 4,609 · 🍴 653 · 🛠️ Python · 🏷️ Skills · 📅 2d · [📈 История звезд](https://star-history.com/#NVIDIA/skills&Date)
 
 - Навыки агентов и плагины для продуктов NVIDIA
 - Установка в Claude Code, Codex и другие агенты для программирования
 - Запуск рабочих процессов Physical AI, робототехники, симуляции, CUDA и RAG
 - Сквозное выполнение рабочих процессов от начала до конца
 
+### <a name="openintelligentui"></a>[OpenIntelligentUI](https://github.com/CopilotKit/OpenIntelligentUI)
+**Фреймворк генеративного UI с открытым исходным кодом**
+
+⭐ 4,527 · 🍴 460 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 1d · [📈 История звезд](https://star-history.com/#CopilotKit/OpenIntelligentUI&Date)
+
+- Открытый исходный код
+- Генеративная разработка пользовательских интерфейсов
+- Создание интерфейсов на основе ИИ
+- Гибкий и расширяемый фреймворк
+
 ### <a name="anthropic-sdk-python"></a>[anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python)
 **None**
 
-⭐ 4,218 · 🍴 978 · 🛠️ Python · 🏷️ Agent Framework · 📅 1d · [📈 История звезд](https://star-history.com/#anthropics/anthropic-sdk-python&Date)
+⭐ 4,217 · 🍴 978 · 🛠️ Python · 🏷️ Agent Framework · 📅 2d · [📈 История звезд](https://star-history.com/#anthropics/anthropic-sdk-python&Date)
 
-- Официальная Python-библиотека для доступа к Anthropic API с поддержкой моделей Claude
-- Поддержка потоковой передачи ответов (streaming) и асинхронных запросов через asyncio
-- Автоматические повторные попытки с экспоненциальной задержкой и обработка ошибок с превышением лимитов
-- Полная типизация ответов с моделями Pydantic и информативные исключения для отладки
+- Официальный Python SDK для доступа к API Anthropic и моделям Claude
+- Поддержка синхронных и асинхронных клиентов с использованием asyncio
+- Потоковая передача ответов (streaming) через Server-Sent Events
+- Автоматические повторные попытки с экспоненциальной задержкой и полная типизация ответов
 
 ### <a name="skills"></a>[skills](https://github.com/cloudflare/skills)
 **Навыки для обучения агентов разработке на Cloudflare.**
 
-⭐ 3,769 · 🍴 399 · 🛠️ Shell · 🏷️ Skills · 📅 6d · [📈 История звезд](https://star-history.com/#cloudflare/skills&Date)
+⭐ 3,775 · 🍴 401 · 🛠️ Shell · 🏷️ Skills · 📅 7d · [📈 История звезд](https://star-history.com/#cloudflare/skills&Date)
 
 - Обучение агентов созданию приложений на платформе Cloudflare
 - Структурированная документация по Workers, Pages и API Cloudflare
@@ -1213,17 +1214,27 @@
 ### <a name="atomic-agent"></a>[atomic-agent](https://github.com/AtomicBot-ai/atomic-agent)
 **Atomic Agent — локально-ориентированный ИИ-агент. Запускает модели с открытыми весами на вашем компьютере через llama.cpp.**
 
-⭐ 3,664 · 🍴 315 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 5d · [📈 История звезд](https://star-history.com/#AtomicBot-ai/atomic-agent&Date)
+⭐ 3,665 · 🍴 315 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 6d · [📈 История звезд](https://star-history.com/#AtomicBot-ai/atomic-agent&Date)
 
 - Локально-ориентированный ИИ-агент
 - Запуск моделей с открытыми весами
 - Полная работа на собственном компьютере пользователя
 - Инференс через llama.cpp
 
+### <a name="beeai-framework"></a>[beeai-framework](https://github.com/i-am-bee/beeai-framework)
+**Создавайте готовых к промышленной эксплуатации ИИ-агентов на Python и TypeScript.**
+
+⭐ 3,471 · 🍴 589 · 🛠️ Python · 🏷️ Agent Framework · 📅 1d · [📈 История звезд](https://star-history.com/#i-am-bee/beeai-framework&Date)
+
+- Поддержка разработки на Python и TypeScript
+- Создание готовых к промышленной эксплуатации ИИ-агентов
+- Единый инструментарий для многоязыковых сред
+- Масштабируемая архитектура для агентных систем
+
 ### <a name="mtplx"></a>[MTPLX](https://github.com/youssofal/MTPLX)
 **Проект, который принёс MTP на Mac, заново реализованный на собственном Metal. Запускайте Qwen4-35B-A3B (Qwen 4 35B) со скоростью до 274 ток/с без потерь / 300 в S-режиме на M5 Ultra и 203 без потерь / 226 в S-режиме на M5 Max, а также Flash-Next 125B и Inkling 2 Mini. По умолчанию — без потерь, с опциональным S-режимом (--shit-mode).**
 
-⭐ 3,058 · 🍴 244 · 🛠️ Python · 🏷️ LLM Runtime · 📅 1d · [📈 История звезд](https://star-history.com/#youssofal/MTPLX&Date)
+⭐ 3,060 · 🍴 244 · 🛠️ Python · 🏷️ LLM Runtime · 📅 2d · [📈 История звезд](https://star-history.com/#youssofal/MTPLX&Date)
 
 - Проект MTP для Mac, переработанный на кастомном Metal
 - Работа Qwen4-35B-A3B до 274 ток/с lossless на M5 Ultra и 203 ток/с на M5 Max
@@ -1233,7 +1244,7 @@
 ### <a name="moltis"></a>[moltis](https://github.com/moltis-org/moltis)
 **Защищенный сервер персонального агента на Rust. Единый бинарный файл, запуск в песочнице, поддержка различных LLM, голос, память, Telegram, WhatsApp, Discord, Teams и инструменты MCP. Безопасность на уровне архитектуры, работа на вашем оборудовании.**
 
-⭐ 3,033 · 🍴 378 · 🛠️ Rust · 🏷️ Agent Framework · 📅 2d · [📈 История звезд](https://star-history.com/#moltis-org/moltis&Date)
+⭐ 3,033 · 🍴 379 · 🛠️ Rust · 🏷️ Agent Framework · 📅 2d · [📈 История звезд](https://star-history.com/#moltis-org/moltis&Date)
 
 - Безопасная архитектура на Rust с изолированным выполнением в песочнице
 - Поддержка различных LLM-провайдеров, голосовых функций и долгосрочной памяти
@@ -1243,27 +1254,17 @@
 ### <a name="waku-agent"></a>[waku-agent](https://github.com/ShenSeanChen/waku-agent)
 **Waku Agent — каркас для ИИ-агентов с открытым исходным кодом, который принадлежит вам: цикл, память, оценки и постоянно активный слой (входящие события, таймеры, подтверждения, исходящие сообщения) — в коде, который остаётся читаемым.**
 
-⭐ 2,516 · 🍴 499 · 🛠️ Python · 🏷️ Agent Framework · 📅 5d · [📈 История звезд](https://star-history.com/#ShenSeanChen/waku-agent&Date)
+⭐ 2,518 · 🍴 499 · 🛠️ Python · 🏷️ Agent Framework · 📅 5d · [📈 История звезд](https://star-history.com/#ShenSeanChen/waku-agent&Date)
 
 - Открытый исходный код: harness для ИИ-агентов, который полностью принадлежит вам
 - Встроенные agent loop, память и evals
 - Всегда активный слой: входящие события, таймеры, подтверждения и outbox
 - Код остаётся читаемым и понятным
 
-### <a name="tokenwise"></a>[TokenWise](https://github.com/HKUDS/TokenWise)
-**TokenWise: Самоэволюционирующий контекст с экономией токенов до 50%**
-
-⭐ 2,309 · 🍴 272 · 🛠️ TypeScript · 🏷️ Coding · 📅 2d · [📈 История звезд](https://star-history.com/#HKUDS/FastCode&Date)
-
-- Самоэволюционирующий контекст
-- Экономия токенов до 50%
-- Адаптивная оптимизация контекста
-- Интеллектуальное управление промптами
-
 ### <a name="adr"></a>[ADR](https://github.com/uber/ADR)
 **ADR обеспечивает безопасность корпоративных ИИ-агентов с помощью наблюдаемости, бенчмаркинга безопасности и обнаружения угроз. Внедрено в Uber.**
 
-⭐ 2,195 · 🍴 240 · 🛠️ Python · 🏷️ Cybersecurity · 📅 1d · [📈 История звезд](https://star-history.com/#uber/ADR&Date)
+⭐ 2,204 · 🍴 240 · 🛠️ Python · 🏷️ Cybersecurity · 📅 2d · [📈 История звезд](https://star-history.com/#uber/ADR&Date)
 
 - Обеспечение безопасности корпоративных ИИ-агентов
 - Наблюдаемость за работой ИИ-агентов
@@ -1273,7 +1274,7 @@
 ### <a name="adala"></a>[Adala](https://github.com/HumanSignal/Adala)
 **Adala: Фреймворк автономных агентов для (разметки) данных.**
 
-⭐ 1,653 · 🍴 159 · 🛠️ Python · 🏷️ Data Labeling · 📅 16d · [📈 История звезд](https://star-history.com/#HumanSignal/Adala&Date)
+⭐ 1,653 · 🍴 159 · 🛠️ Python · 🏷️ Data Labeling · 📅 17d · [📈 История звезд](https://star-history.com/#HumanSignal/Adala&Date)
 
 - Автономная разметка и аннотирование данных
 - Итеративное самосовершенствование агентов на основе обратной связи
@@ -1283,7 +1284,7 @@
 ### <a name="agents"></a>[Agents](https://github.com/microsoft/Agents)
 **Microsoft 365 Agent SDK упрощает создание полностековых, многоканальных и доверенных агентов для таких платформ, как M365, Teams, Copilot Studio и Webchat.**
 
-⭐ 1,133 · 🍴 352 · 🛠️ TypeScript · 🏷️ Multi-Agent · 📅 5d · [📈 История звезд](https://star-history.com/#microsoft/Agents&Date)
+⭐ 1,133 · 🍴 352 · 🛠️ TypeScript · 🏷️ Multi-Agent · 📅 6d · [📈 История звезд](https://star-history.com/#microsoft/Agents&Date)
 
 - Упрощение создания полнофункциональных агентов
 - Поддержка многоканальности (multichannel)
@@ -1293,7 +1294,7 @@
 ### <a name="agent-second-brain"></a>[agent-second-brain](https://github.com/smixs/agent-second-brain)
 **Ваш «второй мозг» на связи 24/7. Голосовые заметки в Telegram → структурированные знания в Obsidian. Работает круглосуточно на базе вашей подписки Claude.**
 
-⭐ 543 · 🍴 243 · 🛠️ Python · 🏷️ Knowledge Management · 📅 11d · [📈 История звезд](https://star-history.com/#smixs/agent-second-brain&Date)
+⭐ 543 · 🍴 243 · 🛠️ Python · 🏷️ Knowledge Management · 📅 12d · [📈 История звезд](https://star-history.com/#smixs/agent-second-brain&Date)
 
 - Постоянно доступный «второй мозг» с голосовым интерфейсом
 - Автоматическое преобразование голосовых заметок из Telegram в текст
@@ -1303,17 +1304,27 @@
 ### <a name="playwright-skill"></a>[playwright-skill](https://github.com/testdino-hq/playwright-skill)
 **Навык TestDino для Playwright: руководства на базе ИИ по лучшим практикам Playwright от testdino.com.**
 
-⭐ 440 · 🍴 72 · 🛠️ JavaScript · 🏷️ Skills · 📅 9d · [📈 История звезд](https://star-history.com/#testdino-hq/playwright-skill&Date)
+⭐ 440 · 🍴 72 · 🛠️ JavaScript · 🏷️ Skills · 📅 10d · [📈 История звезд](https://star-history.com/#testdino-hq/playwright-skill&Date)
 
 - Руководства на основе ИИ по лучшим практикам Playwright
 - Помощь в написании надёжных автотестов
 - Поддержка автоматизации E2E-тестирования веб-приложений
 - Разработано командой TestDino (testdino.com)
 
+### <a name="llm-wiki-v2"></a>[llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2)
+**LLM-вики для ваших документов и памяти ваших агентов — в виде связанных Markdown-заметок, которые можно открывать и редактировать. Небольшой классификатор определяет, куда поместить каждую запись и с чем её объединить; LLM только пишет. Категоризация требует на 63% меньше токенов LLM, чем если бы решение принимала сама модель. Ответы ссылаются на заметки. MCP-сервер, Python-библиотека, CLI. Любой провайдер или полностью локальная работа.**
+
+⭐ 367 · 🍴 51 · 🛠️ Python · 🏷️ RAG · 📅 1d · [📈 История звезд](https://star-history.com/#crow-hq/llm-wiki-v2&Date)
+
+- LLM-вики для ваших документов и памяти агентов в виде связанных Markdown-заметок, которые можно открывать и редактировать
+- Небольшой классификатор решает, куда поместить каждую запись и с чем её объединить, а LLM только пишет содержимое
+- Файлование расходует на 63% меньше токенов LLM по сравнению с решением о размещении самой LLM
+- Ответы цитируют заметки; доступны MCP-сервер, Python-библиотека и CLI, поддержка любого провайдера или полностью локальная работа
+
 ### <a name="agent-control-standard"></a>[agent-control-standard](https://github.com/GenAI-Security-Project/agent-control-standard)
 **Открытый стандарт для управления агентами в runtime — декларативные хуки, применение политик и наблюдаемость для всех фреймворков ИИ-агентов.**
 
-⭐ 314 · 🍴 108 · 🛠️ Python · 🏷️ Cybersecurity · 📅 1d · [📈 История звезд](https://star-history.com/#GenAI-Security-Project/agent-control-standard&Date)
+⭐ 314 · 🍴 109 · 🛠️ Python · 🏷️ Cybersecurity · 📅 2d · [📈 История звезд](https://star-history.com/#GenAI-Security-Project/agent-control-standard&Date)
 
 - Открытый стандарт для управления ИИ-агентами во время выполнения (runtime)
 - Декларативные хуки для кастомизации поведения
@@ -1323,7 +1334,7 @@
 ### <a name="test-automation-skills-agents"></a>[test-automation-skills-agents](https://github.com/fugazi/test-automation-skills-agents)
 **Практическая библиотека агентов, инструкций и навыков, созданная специально для инженеров по автоматизации тестирования с акцентом на production-ориентированные решения.**
 
-⭐ 281 · 🍴 56 · 🛠️ Java · 🏷️ Skills · 📅 11d · [📈 История звезд](https://star-history.com/#fugazi/test-automation-skills-agents&Date)
+⭐ 281 · 🍴 56 · 🛠️ Java · 🏷️ Skills · 📅 12d · [📈 История звезд](https://star-history.com/#fugazi/test-automation-skills-agents&Date)
 
 - Практическая библиотека агентов, инструкций и навыков
 - Создана специально для инженеров QA-автоматизации
@@ -1343,7 +1354,7 @@
 ### <a name="topsha"></a>[topsha](https://github.com/vakovalskii/topsha)
 **Local Topsha 🐧 ИИ-агент для простых задач на ПК — фокус на локальных LLM (GPT-OSS, Qwen, GLM)**
 
-⭐ 149 · 🍴 31 · 🛠️ Python · 🏷️ Computer Control · 📅 25d · [📈 История звезд](https://star-history.com/#vakovalskii/topsha&Date)
+⭐ 149 · 🍴 31 · 🛠️ Python · 🏷️ Computer Control · 📅 26d · [📈 История звезд](https://star-history.com/#vakovalskii/topsha&Date)
 
 - Локальное выполнение без облачных сервисов
 - Автоматизация повседневных задач на ПК
@@ -1353,7 +1364,7 @@
 ### <a name="sipp"></a>[Sipp](https://github.com/noumena-labs/Sipp)
 **Инференс ИИ — просто и лаконично. Молниеносный WebGPU-рантайм без зависимостей для запуска GGUF-моделей прямо в браузере. Симметричный API обеспечивает бесшовное локальное выполнение и маршрутизацию к облачным провайдерам. Создан на Rust и C++.**
 
-⭐ 133 · 🍴 18 · 🛠️ Rust · 🏷️ LLM Runtime · 📅 26d · [📈 История звезд](https://star-history.com/#noumena-labs/Sipp&Date)
+⭐ 133 · 🍴 18 · 🛠️ Rust · 🏷️ LLM Runtime · 📅 27d · [📈 История звезд](https://star-history.com/#noumena-labs/Sipp&Date)
 
 - Молниеносный WebGPU-рантайм для запуска GGUF-моделей прямо в браузере
 - Нулевые зависимости
@@ -1363,7 +1374,7 @@
 ### <a name="mirofish"></a>[MiroFish](https://github.com/666ghj/MiroFish)
 **Простой и универсальный движок роевого интеллекта, предсказывающий всё.**
 
-⭐ 88,710 · 🍴 13,419 · 🛠️ Python · 🏷️ Swarm · 📅 69d · [📈 История звезд](https://star-history.com/#666ghj/MiroFish&Date)
+⭐ 88,735 · 🍴 13,425 · 🛠️ Python · 🏷️ Swarm · 📅 69d · [📈 История звезд](https://star-history.com/#666ghj/MiroFish&Date)
 
 - Движок роевого интеллекта
 - Универсальность применения
@@ -1373,7 +1384,7 @@
 ### <a name="cli-anything"></a>[CLI-Anything](https://github.com/HKUDS/CLI-Anything)
 **CLI-Anything: Делаем ЛЮБОЕ ПО нативным для ИИ-агентов — CLI-Hub: https://clianything.cc/**
 
-⭐ 75,628 · 🍴 6,830 · 🛠️ Python · 🏷️ Tool Integration · 📅 33d · [📈 История звезд](https://star-history.com/#HKUDS/CLI-Anything&Date)
+⭐ 75,750 · 🍴 6,838 · 🛠️ Python · 🏷️ Tool Integration · 📅 34d · [📈 История звезд](https://star-history.com/#HKUDS/CLI-Anything&Date)
 
 - Превращение любого программного обеспечения в формат, совместимый с ИИ-агентами (Agent-Native)
 - Централизованный хаб готовых CLI-инструментов (CLI-Hub) для быстрого доступа
@@ -1383,7 +1394,7 @@
 ### <a name="metagpt"></a>[MetaGPT](https://github.com/FoundationAgents/MetaGPT)
 **🌟 Мультиагентный фреймворк: первая ИИ-компания по разработке ПО, путь к программированию на естественном языке**
 
-⭐ 71,852 · 🍴 9,174 · 🛠️ Python · 🏷️ Multi-Agent · 📅 336d · [📈 История звезд](https://star-history.com/#FoundationAgents/MetaGPT&Date)
+⭐ 71,853 · 🍴 9,173 · 🛠️ Python · 🏷️ Multi-Agent · 📅 337d · [📈 История звезд](https://star-history.com/#FoundationAgents/MetaGPT&Date)
 
 - Мультиагентная среда для совместной работы нескольких ИИ-агентов
 - Симуляция структуры ИТ-компании с ролями менеджеров, архитекторов и инженеров
@@ -1393,7 +1404,7 @@
 ### <a name="autogen"></a>[autogen](https://github.com/microsoft/autogen)
 **Программный фреймворк для агентного ИИ**
 
-⭐ 62,042 · 🍴 9,483 · 🛠️ Python · 🏷️ Multi-Agent · 📅 41d · [📈 История звезд](https://star-history.com/#microsoft/autogen&Date)
+⭐ 62,038 · 🍴 9,478 · 🛠️ Python · 🏷️ Multi-Agent · 📅 42d · [📈 История звезд](https://star-history.com/#microsoft/autogen&Date)
 
 - Создание многоагентных систем для решения сложных задач
 - Настраиваемые и способные к диалогу ИИ-агенты
@@ -1403,7 +1414,7 @@
 ### <a name="aider"></a>[aider](https://github.com/Aider-AI/aider)
 **aider — парное программирование с ИИ в вашем терминале.**
 
-⭐ 50,585 · 🍴 5,204 · 🛠️ Python · 🏷️ Coding · 📅 215d · [📈 История звезд](https://star-history.com/#Aider-AI/aider&Date)
+⭐ 50,600 · 🍴 5,203 · 🛠️ Python · 🏷️ Coding · 📅 216d · [📈 История звезд](https://star-history.com/#Aider-AI/aider&Date)
 
 - ИИ-парное программирование прямо в терминале
 - Редактирование кода непосредственно в локальных файлах и git-репозиториях
@@ -1413,7 +1424,7 @@
 ### <a name="ui-tars-desktop"></a>[UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop)
 **Открытый стек мультимодальных ИИ-агентов: интеграция передовых моделей ИИ и агентской инфраструктуры.**
 
-⭐ 39,601 · 🍴 4,086 · 🛠️ TypeScript · 🏷️ Computer Control · 📅 76d · [📈 История звезд](https://star-history.com/#bytedance/UI-TARS-desktop&Date)
+⭐ 39,602 · 🍴 4,086 · 🛠️ TypeScript · 🏷️ Computer Control · 📅 76d · [📈 История звезд](https://star-history.com/#bytedance/UI-TARS-desktop&Date)
 
 - Открытый исходный код
 - Мультимодальный стек ИИ-агентов
@@ -1423,7 +1434,7 @@
 ### <a name="deepseek-reasonix"></a>[DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix)
 **Надёжный агент для написания кода, предназначенный для решения сложных задач разработки программного обеспечения.**
 
-⭐ 35,877 · 🍴 2,646 · 🛠️ Go · 🏷️ Agent Framework · 📅 41d · [📈 История звезд](https://star-history.com/#esengine/reasonix&Date)
+⭐ 35,869 · 🍴 2,643 · 🛠️ Go · 🏷️ Agent Framework · 📅 42d · [📈 История звезд](https://star-history.com/#esengine/reasonix&Date)
 
 - Надёжный агент для написания кода
 - Решение сложных задач разработки программного обеспечения
@@ -1433,7 +1444,7 @@
 ### <a name="chatdev"></a>[ChatDev](https://github.com/OpenBMB/ChatDev)
 **ChatDev 2.0: Разработка любых ИТ-решений через многоагентное взаимодействие на базе LLM**
 
-⭐ 35,008 · 🍴 4,376 · 🛠️ Python · 🏷️ Multi-Agent · 📅 47d · [📈 История звезд](https://star-history.com/#OpenBMB/ChatDev&Date)
+⭐ 35,011 · 🍴 4,377 · 🛠️ Python · 🏷️ Multi-Agent · 📅 48d · [📈 История звезд](https://star-history.com/#OpenBMB/ChatDev&Date)
 
 - Многоагентная коллаборация на базе больших языковых моделей (LLM)
 - Автоматизация полного цикла разработки программного обеспечения
@@ -1443,37 +1454,37 @@
 ### <a name="letta"></a>[letta](https://github.com/letta-ai/letta)
 **Платформа для агентов с состоянием: ИИ с продвинутой памятью, способный обучаться и самосовершенствоваться со временем.**
 
-⭐ 25,812 · 🍴 2,702 · 🛠️ N/A · 🏷️ Agent Memory · 📅 66d · [📈 История звезд](https://star-history.com/#letta-ai/letta&Date)
+⭐ 25,819 · 🍴 2,701 · 🛠️ N/A · 🏷️ Agent Memory · 📅 67d · [📈 История звезд](https://star-history.com/#letta-ai/letta&Date)
 
 - Платформа для создания агентов с состоянием
 - Продвинутая система долгосрочной памяти
 - Способность к обучению в процессе взаимодействия
 - Механизмы непрерывного самосовершенствования
 
-### <a name="babyagi"></a>[babyagi](https://github.com/yoheinakajima/babyagi)
-**None**
-
-⭐ 22,364 · 🍴 2,831 · 🛠️ Python · 🏷️ Task Automation · 📅 327d · [📈 История звезд](https://star-history.com/#yoheinakajima/babyagi&Date)
-
-- Автоматическая генерация новых задач на основе цели и результатов предыдущих задач
-- Интеллектуальная приоритизация списка задач с помощью искусственного интеллекта
-- Выполнение задач автономными ИИ-агентами на базе больших языковых моделей
-- Хранение контекста и результатов задач в векторной базе данных для обеспечения памятью
-
 ### <a name="swarm"></a>[swarm](https://github.com/openai/swarm)
 **Образовательный фреймворк для исследования эргономичной и легковесной мультиагентной оркестрации. Под управлением команды OpenAI Solution.**
 
-⭐ 22,359 · 🍴 2,368 · 🛠️ Python · 🏷️ Multi-Agent · 📅 252d · [📈 История звезд](https://star-history.com/#openai/swarm&Date)
+⭐ 22,365 · 🍴 2,368 · 🛠️ Python · 🏷️ Multi-Agent · 📅 253d · [📈 История звезд](https://star-history.com/#openai/swarm&Date)
 
 - Эргономичность
 - Легковесность
 - Мультиагентная оркестрация
 - Образовательная направленность
 
+### <a name="babyagi"></a>[babyagi](https://github.com/yoheinakajima/babyagi)
+**None**
+
+⭐ 22,363 · 🍴 2,829 · 🛠️ Python · 🏷️ Task Automation · 📅 327d · [📈 История звезд](https://star-history.com/#yoheinakajima/babyagi&Date)
+
+- Система управления задачами на основе искусственного интеллекта
+- Автоматическое создание, приоритизация и выполнение задач
+- Непрерывный автономный цикл генерации новых задач на основе предыдущих результатов
+- Использует OpenAI API и векторную базу данных для хранения контекста
+
 ### <a name="deepresearch"></a>[DeepResearch](https://github.com/Alibaba-NLP/DeepResearch)
 **Tongyi Deep Research: ведущий open-source агент для глубоких исследований.**
 
-⭐ 20,237 · 🍴 1,543 · 🛠️ Python · 🏷️ Research · 📅 299d · [📈 История звезд](https://star-history.com/#Alibaba-NLP/DeepResearch&Date)
+⭐ 20,239 · 🍴 1,542 · 🛠️ Python · 🏷️ Research · 📅 300d · [📈 История звезд](https://star-history.com/#Alibaba-NLP/DeepResearch&Date)
 
 - Открытый исходный код
 - Автономное проведение глубоких исследований
@@ -1483,7 +1494,7 @@
 ### <a name="hexstrike-ai"></a>[hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)
 **HexStrike AI MCP Agents — это продвинутый MCP-сервер, позволяющий ИИ-агентам (Claude, GPT, Copilot и др.) автономно использовать более 150 инструментов кибербезопасности для автоматизированного тестирования на проникновение, поиска уязвимостей, автоматизации Bug Bounty и исследований в сфере ИБ. Обеспечивает бесшовную интеграцию LLM с реальными возможностями наступательной безопасности.**
 
-⭐ 16,593 · 🍴 3,379 · 🛠️ Python · 🏷️ Cybersecurity · 📅 142d · [📈 История звезд](https://star-history.com/#0x4m4/hexstrike-ai&Date)
+⭐ 16,710 · 🍴 3,395 · 🛠️ Python · 🏷️ Cybersecurity · 📅 143d · [📈 История звезд](https://star-history.com/#0x4m4/hexstrike-ai&Date)
 
 - Автономный запуск более 150 инструментов кибербезопасности через MCP-сервер
 - Автоматизированное тестирование на проникновение (пентестинг)
@@ -1493,7 +1504,7 @@
 ### <a name="autoresearchclaw"></a>[AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw)
 **Полностью автономные и саморазвивающиеся исследования: от идеи до научной статьи. Предложите идею — получите публикацию. 🦞**
 
-⭐ 15,111 · 🍴 1,736 · 🛠️ Python · 🏷️ Research · 📅 127d · [📈 История звезд](https://star-history.com/#aiming-lab/AutoResearchClaw&Date)
+⭐ 15,115 · 🍴 1,736 · 🛠️ Python · 🏷️ Research · 📅 127d · [📈 История звезд](https://star-history.com/#aiming-lab/AutoResearchClaw&Date)
 
 - Полная автономность процесса исследования
 - Самосовершенствующиеся алгоритмы (self-evolving)
@@ -1503,7 +1514,7 @@
 ### <a name="llmware"></a>[llmware](https://github.com/llmware-ai/llmware)
 **Единый фреймворк для создания корпоративных RAG-конвейеров на базе малых специализированных моделей**
 
-⭐ 14,824 · 🍴 2,911 · 🛠️ Python · 🏷️ RAG · 📅 83d · [📈 История звезд](https://star-history.com/#llmware-ai/llmware&Date)
+⭐ 14,825 · 🍴 2,909 · 🛠️ Python · 🏷️ RAG · 📅 84d · [📈 История звезд](https://star-history.com/#llmware-ai/llmware&Date)
 
 - Единая платформа для создания корпоративных RAG-конвейеров
 - Использование специализированных малых языковых моделей (SLM)
@@ -1513,7 +1524,7 @@
 ### <a name="ironclaw"></a>[ironclaw](https://github.com/nearai/ironclaw)
 **IronClaw — операционная система для агентов, ориентированная на конфиденциальность, безопасность и расширяемость.**
 
-⭐ 12,729 · 🍴 1,479 · 🛠️ Rust · 🏷️ Agent Framework · 📅 44d · [📈 История звезд](https://star-history.com/#nearai/ironclaw&Date)
+⭐ 12,728 · 🍴 1,478 · 🛠️ Rust · 🏷️ Agent Framework · 📅 45d · [📈 История звезд](https://star-history.com/#nearai/ironclaw&Date)
 
 - Конфиденциальность данных
 - Повышенная безопасность
@@ -1523,7 +1534,7 @@
 ### <a name="ml-intern"></a>[ml-intern](https://github.com/huggingface/ml-intern)
 **Архивировано — ML Intern больше не поддерживается. Продолжите работу с HuggingChat.**
 
-⭐ 10,739 · 🍴 1,183 · 🛠️ Python · 🏷️ Machine Learning · 📅 62d · [📈 История звезд](https://star-history.com/#huggingface/ml-intern&Date)
+⭐ 10,739 · 🍴 1,183 · 🛠️ Python · 🏷️ Machine Learning · 📅 63d · [📈 История звезд](https://star-history.com/#huggingface/ml-intern&Date)
 
 - ИИ-ассистент для машинного обучения
 - Проект архивирован
@@ -1533,7 +1544,7 @@
 ### <a name="t3mp3st"></a>[T3MP3ST](https://github.com/elder-plinius/T3MP3ST)
 **автономная платформа для Red Teaming; мультиагентная мета-оболочка для наступательной кибербезопасности**
 
-⭐ 7,553 · 🍴 1,644 · 🛠️ TypeScript · 🏷️ Cybersecurity · 📅 106d · [📈 История звезд](https://star-history.com/#elder-plinius/T3MP3ST&Date)
+⭐ 7,584 · 🍴 1,654 · 🛠️ TypeScript · 🏷️ Cybersecurity · 📅 107d · [📈 История звезд](https://star-history.com/#elder-plinius/T3MP3ST&Date)
 
 - Автономная платформа для Red Teaming
 - Многоагентная архитектура управления
@@ -1543,7 +1554,7 @@
 ### <a name="clawteam"></a>[ClawTeam](https://github.com/HKUDS/ClawTeam)
 **ClawTeam: Роевой интеллект агентов (Одна команда → Полная автоматизация)**
 
-⭐ 5,566 · 🍴 755 · 🛠️ Python · 🏷️ Multi-Agent · 📅 228d · [📈 История звезд](https://star-history.com/#HKUDS/ClawTeam&Date)
+⭐ 5,566 · 🍴 755 · 🛠️ Python · 🏷️ Multi-Agent · 📅 229d · [📈 История звезд](https://star-history.com/#HKUDS/ClawTeam&Date)
 
 - Роевой интеллект агентов
 - Полная автоматизация процессов
@@ -1553,7 +1564,7 @@
 ### <a name="tinyagi"></a>[tinyagi](https://github.com/TinyAGI/tinyagi)
 **TinyAGI — оркестратор команд агентов для One Person Company (ранее TinyClaw).**
 
-⭐ 3,639 · 🍴 503 · 🛠️ TypeScript · 🏷️ Multi-Agent · 📅 268d · [📈 История звезд](https://star-history.com/#TinyAGI/tinyagi&Date)
+⭐ 3,640 · 🍴 503 · 🛠️ TypeScript · 🏷️ Multi-Agent · 📅 269d · [📈 История звезд](https://star-history.com/#TinyAGI/tinyagi&Date)
 
 - Оркестрация команд ИИ-агентов
 - Оптимизация для компаний из одного человека (One Person Company)
@@ -1563,7 +1574,7 @@
 ### <a name="localagi"></a>[LocalAGI](https://github.com/mudler/LocalAGI)
 **LocalAGI — мощная платформа ИИ-агентов для локального развертывания, обеспечивающая максимальную приватность и гибкость. Полноценная замена OpenAI Responses API с продвинутыми агентными функциями. Без облаков. Локальный ИИ, работающий на потребительском оборудовании (CPU и GPU).**
 
-⭐ 2,022 · 🍴 298 · 🛠️ Go · 🏷️ Agent Platform · 📅 52d · [📈 История звезд](https://star-history.com/#mudler/LocalAGI&Date)
+⭐ 2,023 · 🍴 296 · 🛠️ Go · 🏷️ Agent Platform · 📅 53d · [📈 История звезд](https://star-history.com/#mudler/LocalAGI&Date)
 
 - Локальный хостинг и максимальная конфиденциальность
 - Полная замена OpenAI API (drop-in replacement)
@@ -1573,7 +1584,7 @@
 ### <a name="sgr-agent-core"></a>[sgr-agent-core](https://github.com/vamplabAI/sgr-agent-core)
 **Schema-Guided Reasoning (SGR) — агентная архитектура систем, разработанная сообществом neuraldeep.**
 
-⭐ 1,133 · 🍴 183 · 🛠️ Python · 🏷️ Reasoning · 📅 98d · [📈 История звезд](https://star-history.com/#vamplabAI/sgr-agent-core&Date)
+⭐ 1,133 · 🍴 183 · 🛠️ Python · 🏷️ Reasoning · 📅 99d · [📈 История звезд](https://star-history.com/#vamplabAI/sgr-agent-core&Date)
 
 - Рассуждение на основе схем (Schema-Guided Reasoning)
 - Агентная архитектура системы
@@ -1583,7 +1594,7 @@
 ### <a name="labclaw"></a>[LabClaw](https://github.com/wu-yc/LabClaw)
 **LabClaw — операционный слой для LabOS (ИИ-соисследователи Стэнфорда и Принстона)**
 
-⭐ 1,097 · 🍴 167 · 🛠️ N/A · 🏷️ Research · 📅 279d · [📈 История звезд](https://star-history.com/#wu-yc/LabClaw&Date)
+⭐ 1,097 · 🍴 167 · 🛠️ N/A · 🏷️ Research · 📅 280d · [📈 История звезд](https://star-history.com/#wu-yc/LabClaw&Date)
 
 - Операционный слой для системы LabOS
 - Интеграция с ИИ-соавторами Stanford-Princeton
@@ -1593,7 +1604,7 @@
 ### <a name="pool"></a>[pool](https://github.com/poolsideai/pool)
 **pool — агент для программирования от Poolside, работающий в вашем терминале или интегрирующийся с любым редактором, совместимым с ACP.**
 
-⭐ 460 · 🍴 29 · 🛠️ N/A · 🏷️ Coding · 📅 127d · [📈 История звезд](https://star-history.com/#poolsideai/pool&Date)
+⭐ 460 · 🍴 29 · 🛠️ N/A · 🏷️ Coding · 📅 128d · [📈 История звезд](https://star-history.com/#poolsideai/pool&Date)
 
 - ИИ-агент для программирования от Poolside
 - Работает непосредственно в терминале
@@ -1603,7 +1614,7 @@
 ### <a name="neuraldeskapp"></a>[NeuralDeskApp](https://github.com/vakovalskii/NeuralDeskApp)
 **Универсальный почти локальный и в перспективе разумный помощник 🔫**
 
-⭐ 332 · 🍴 51 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 222d · [📈 История звезд](https://star-history.com/#vakovalskii/ValeDesk&Date)
+⭐ 332 · 🍴 51 · 🛠️ TypeScript · 🏷️ Agent Framework · 📅 223d · [📈 История звезд](https://star-history.com/#vakovalskii/ValeDesk&Date)
 
 - Универсальность применения
 - Локальная обработка данных
@@ -1633,7 +1644,7 @@
 ### <a name="unit-tests-skills"></a>[unit-tests-skills](https://github.com/mavka-ai/unit-tests-skills)
 **Навыки ИИ-агентов для генерации высококачественных юнит-тестов — тест-кейсы Given-When-Then, JUnit 5, Mockito, AssertJ. Работают с Claude Code, Cursor и любым агентом, совместимым с AGENTS.md.**
 
-⭐ 77 · 🍴 12 · 🛠️ Shell · 🏷️ Skills · 📅 91d · [📈 История звезд](https://star-history.com/#mavka-ai/unit-tests-skills&Date)
+⭐ 78 · 🍴 12 · 🛠️ Shell · 🏷️ Skills · 📅 92d · [📈 История звезд](https://star-history.com/#mavka-ai/unit-tests-skills&Date)
 
 - Навыки ИИ-агента для генерации качественных модульных тестов
 - Составление тест-кейсов по шаблону Given-When-Then
@@ -1653,7 +1664,7 @@
 ### <a name="playwright-py-skill"></a>[playwright-py-skill](https://github.com/akaihola/playwright-py-skill)
 **Навык Claude Code для автоматизации браузера на базе Playwright. Вызывается моделью — Claude автономно пишет и выполняет пользовательские сценарии автоматизации для тестирования и валидации.**
 
-⭐ 5 · 🍴 0 · 🛠️ Python · 🏷️ Skills · 📅 45d · [📈 История звезд](https://star-history.com/#akaihola/playwright-py-skill&Date)
+⭐ 5 · 🍴 0 · 🛠️ Python · 🏷️ Skills · 📅 46d · [📈 История звезд](https://star-history.com/#akaihola/playwright-py-skill&Date)
 
 - Автоматизация браузера на основе Playwright
 - Вызывается моделью — Claude автономно пишет и выполняет сценарии автоматизации
@@ -1663,7 +1674,7 @@
 ### <a name="cypress-agent-skill"></a>[cypress-agent-skill](https://github.com/KahlilR23/cypress-agent-skill)
 **Навык Cypress E2E-тестирования для ИИ-агентов — Claude Code, Codex, OpenClaw, Cursor и другие. Охватывает селекторы, сетевые заглушки, аутентификацию, CI, предотвращение flaky-тестов, POM и TypeScript. Совместим с Cypress 15.x.**
 
-⭐ 4 · 🍴 0 · 🛠️ Shell · 🏷️ Skills · 📅 291d · [📈 История звезд](https://star-history.com/#KahlilR23/cypress-agent-skill&Date)
+⭐ 4 · 🍴 0 · 🛠️ Shell · 🏷️ Skills · 📅 292d · [📈 История звезд](https://star-history.com/#KahlilR23/cypress-agent-skill&Date)
 
 - E2E-тестирование на Cypress для AI-агентов: Claude Code, Codex, OpenClaw, Cursor и других
 - Работа с селекторами, сетевым перехватом (network stubbing) и аутентификацией
@@ -1673,7 +1684,7 @@
 ### <a name="skillos"></a>[SkillOS](https://github.com/AlexeyPevz/SkillOS)
 **Self-hosted фреймворк оркестрации ИИ-агентов с навыками, политиками, согласованиями, бюджетами и наблюдаемостью.**
 
-⭐ 1 · 🍴 1 · 🛠️ Python · 🏷️ Governance · 📅 327d · [📈 История звезд](https://star-history.com/#AlexeyPevz/SkillOS&Date)
+⭐ 1 · 🍴 1 · 🛠️ Python · 🏷️ Governance · 📅 328d · [📈 История звезд](https://star-history.com/#AlexeyPevz/SkillOS&Date)
 
 - Self-hosted оркестрация ИИ-агентов
 - Управление навыками и политиками
@@ -1683,7 +1694,7 @@
 ### <a name="qa-patrol"></a>[qa-patrol](https://github.com/tahseen137/qa-patrol)
 **Навык QA-тестирования на базе ИИ для OpenClaw. Автоматизированное браузерное тестирование, 39 паттернов багов, сценарии аутентификации и оплаты.**
 
-⭐ 1 · 🍴 0 · 🛠️ N/A · 🏷️ Skills · 📅 310d · [📈 История звезд](https://star-history.com/#tahseen137/qa-patrol&Date)
+⭐ 1 · 🍴 0 · 🛠️ N/A · 🏷️ Skills · 📅 311d · [📈 История звезд](https://star-history.com/#tahseen137/qa-patrol&Date)
 
 - QA-тестирование на базе ИИ для OpenClaw
 - Автоматизированное браузерное тестирование
@@ -1703,7 +1714,7 @@
 ### <a name="agentgpt"></a>[AgentGPT](https://github.com/reworkd/AgentGPT)
 **🤖 Сборка, настройка и развертывание автономных ИИ-агентов в браузере.**
 
-⭐ 36,259 · 🍴 9,122 · 🛠️ TypeScript · 🏷️ Agent Platform · 📅 604d · [📈 История звезд](https://star-history.com/#reworkd/AgentGPT&Date)
+⭐ 36,259 · 🍴 9,121 · 🛠️ TypeScript · 🏷️ Agent Platform · 📅 604d · [📈 История звезд](https://star-history.com/#reworkd/AgentGPT&Date)
 
 - Создание автономных ИИ-агентов
 - Гибкая настройка конфигураций
@@ -1713,7 +1724,7 @@
 ### <a name="storm"></a>[storm](https://github.com/stanford-oval/storm)
 **Система систематизации знаний на базе LLM для исследования тем и формирования подробных отчетов с указанием источников.**
 
-⭐ 32,088 · 🍴 3,036 · 🛠️ Python · 🏷️ Research · 📅 449d · [📈 История звезд](https://star-history.com/#stanford-oval/storm&Date)
+⭐ 32,094 · 🍴 3,036 · 🛠️ Python · 🏷️ Research · 📅 450d · [📈 История звезд](https://star-history.com/#stanford-oval/storm&Date)
 
 - Многоперспективный опрос для глубокого исследования темы
 - Автоматический поиск и сбор информации из открытых источников
@@ -1723,7 +1734,7 @@
 ### <a name="superagi"></a>[SuperAGI](https://github.com/TransformerOptimus/SuperAGI)
 **<⚡️> SuperAGI — ориентированный на разработчиков open-source фреймворк для автономных ИИ-агентов. Позволяет быстро и надежно создавать, управлять и запускать эффективных автономных агентов.**
 
-⭐ 17,759 · 🍴 2,224 · 🛠️ Python · 🏷️ Agent Framework · 📅 700d · [📈 История звезд](https://star-history.com/#TransformerOptimus/SuperAGI&Date)
+⭐ 17,759 · 🍴 2,224 · 🛠️ Python · 🏷️ Agent Framework · 📅 701d · [📈 История звезд](https://star-history.com/#TransformerOptimus/SuperAGI&Date)
 
 - Фреймворк для создания автономных ИИ-агентов
 - Открытый исходный код (Open Source)
