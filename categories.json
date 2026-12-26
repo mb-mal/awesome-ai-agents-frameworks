@@ -156,5 +156,6 @@
   "cloudflare/skills": "Skills",
   "NVIDIA/SkillSpector": "Cybersecurity",
   "NVIDIA/skills": "Skills",
-  "NVIDIA/NOCA": "Computer Control"
+  "NVIDIA/NOCA": "Computer Control",
+  "AL-Global-Org/martllm-mcp-local": "Tool Integration"
 }
