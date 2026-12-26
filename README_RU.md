@@ -163,6 +163,7 @@
 | 155 | [**`AgentGPT`**](#agentgpt) | 36,259 | Agent Platform | ![](https://img.shields.io/badge/-GPL--3.0-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | 219 / 0 / 219 | ![](https://img.shields.io/badge/-605d-e74c3c?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
 | 156 | [**`storm`**](#storm) | 32,095 | Research | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 132 / 0 / 132 | ![](https://img.shields.io/badge/-450d-e74c3c?style=flat-square) | ![](https://img.shields.io/badge/-%2B7-2eb872?style=flat-square) |
 | 157 | [**`SuperAGI`**](#superagi) | 17,759 | Agent Framework | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-Python-3178c6?style=flat-square) | 270 / 0 / 270 | ![](https://img.shields.io/badge/-701d-e74c3c?style=flat-square) | ![](https://img.shields.io/badge/-0-95a5a6?style=flat-square) |
+| 158 | [**`martllm-mcp-local`**](#martllm-mcp-local) | 0 | Tool Integration | ![](https://img.shields.io/badge/-MIT-2eb872?style=flat-square) | ![](https://img.shields.io/badge/-JavaScript-3178c6?style=flat-square) | 0 | 1d | new |
 
 ## Тренды роста
 
@@ -1741,3 +1742,12 @@
 - Ориентированность на разработчиков (Dev-first)
 - Быстрое и надежное управление и запуск агентов
 
+### <a name="martllm-mcp-local"></a>[martllm-mcp-local](https://github.com/AL-Global-Org/martllm-mcp-local)
+**"Локальный MCP-сервер для MartLLM — с потолком цены на каждый вызов медиа"**
+
+⭐ 0 · 🍴 0 · 🛠️ JavaScript · 🏷️ Tool Integration · 📅 1d · [📈 Star History](https://star-history.com/#AL-Global-Org/martllm-mcp-local&Date)
+
+- Показывает модели изображений, видео, музыки и аудио с самой низкой ценой предложения по каждой
+- Возвращает `cost_usd` и `max_cost_usd` до запуска вызова
+- Запускает генерацию и отказывает до списания, если потолок ниже цены
+- Исходники под MIT; размещённый эндпоинт не проксируется

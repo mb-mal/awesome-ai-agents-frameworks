@@ -156,6 +156,7 @@
     "cloudflare/skills",
     "NVIDIA/SkillSpector",
     "NVIDIA/skills",
-    "NVIDIA/NOCA"
+    "NVIDIA/NOCA",
+    "AL-Global-Org/martllm-mcp-local"
   ]
 }
