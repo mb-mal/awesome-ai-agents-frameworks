@@ -98,7 +98,7 @@
   "esengine/reasonix": "Agent Framework",
   "langchain-ai/langsmith-cli": "Observability",
   "LearningCircuit/local-deep-research": "Research",
-  "bytedance/UI-TARS-desktop": "Computer Control",
+  "bytedance/UI-TARS": "Computer Control",
   "danny-avila/LibreChat": "Chat Interface",
   "agent0ai/agent-zero": "Agent Framework",
   "pewdiepie-odysseus/odysseus": "Agent Framework",
